@@ -1,0 +1,948 @@
+[
+ {
+  "id": "setup",
+  "icon": null,
+  "roles": [
+   "Manager",
+   "Super Admin"
+  ],
+  "tryHref": "/dashboard/configuration",
+  "title": {
+   "en": "Set up your business",
+   "fr": "Configurer votre établissement"
+  },
+  "summary": {
+   "en": "Three answers and you can sell. Logo, payments and receipts come after.",
+   "fr": "Trois réponses et vous pouvez vendre. Logo, paiements et reçus ensuite."
+  },
+  "steps": [
+   {
+    "image": "/help/setup/1.webp",
+    "title": {
+     "en": "Name, country and kind of business",
+     "fr": "Nom, pays et type d'activité"
+    },
+    "body": {
+     "en": "Type your business name, pick your country (it sets the currency) and tap every kind of business you run. A lounge that also serves food picks both Lounge and Restaurant. Then press Start selling.",
+     "fr": "Saisissez le nom, choisissez le pays (il fixe la devise) et touchez chaque type d'activité que vous exercez. Un lounge qui sert aussi à manger choisit Lounge et Restaurant. Puis appuyez sur Commencer à vendre."
+    }
+   },
+   {
+    "image": "/help/setup/2.webp",
+    "title": {
+     "en": "You are ready to sell",
+     "fr": "Vous êtes prêt à vendre"
+    },
+    "body": {
+     "en": "That is all it takes. Make your first sale straight away, or open the dashboard. Everything else has sensible defaults you can change later.",
+     "fr": "C'est tout. Faites votre première vente tout de suite, ou ouvrez le tableau de bord. Le reste a des réglages par défaut que vous pourrez changer."
+    }
+   },
+   {
+    "image": "/help/setup/3.webp",
+    "title": {
+     "en": "Add your logo",
+     "fr": "Ajoutez votre logo"
+    },
+    "body": {
+     "en": "In Business settings, General, upload your logo and fill in your address and phone. They print on every receipt and report.",
+     "fr": "Dans Paramètres de l'établissement, Général, ajoutez votre logo, votre adresse et votre téléphone. Ils s'impriment sur chaque reçu et rapport."
+    }
+   },
+   {
+    "image": "/help/setup/4.webp",
+    "title": {
+     "en": "Choose how customers pay",
+     "fr": "Choisissez les moyens de paiement"
+    },
+    "body": {
+     "en": "Under Financial, keep the payment methods you take (Cash, MTN Mobile Money, Orange Money, Card) and add your own. Turn tax on only if you charge it.",
+     "fr": "Dans Finances, gardez les moyens de paiement acceptés (Espèces, MTN Mobile Money, Orange Money, Carte) et ajoutez les vôtres. Activez la taxe seulement si vous la facturez."
+    }
+   }
+  ]
+ },
+ {
+  "id": "sale",
+  "icon": null,
+  "roles": [
+   "Waiter",
+   "Cashier",
+   "Manager",
+   "Super Admin",
+   "Bartender"
+  ],
+  "tryHref": "/dashboard/pos",
+  "title": {
+   "en": "Make a sale",
+   "fr": "Faire une vente"
+  },
+  "summary": {
+   "en": "Pick a table, add items, send the order and take the payment.",
+   "fr": "Choisissez une table, ajoutez des articles, envoyez la commande et encaissez."
+  },
+  "steps": [
+   {
+    "image": "/help/sale/1.webp",
+    "title": {
+     "en": "Pick a table",
+     "fr": "Choisissez une table"
+    },
+    "body": {
+     "en": "Open Point of Sale. Free tables are white, busy ones show what they have spent so far. Tap the table, or Counter sale for a customer at the counter.",
+     "fr": "Ouvrez le Point de vente. Les tables libres sont blanches, les occupées affichent leur montant. Touchez la table, ou Vente au comptoir pour un client au comptoir."
+    }
+   },
+   {
+    "image": "/help/sale/2.webp",
+    "title": {
+     "en": "Tap what they order",
+     "fr": "Touchez ce qui est commandé"
+    },
+    "body": {
+     "en": "Tap a picture to add it. Use the category pills or the search box to find things quickly, or scan a barcode.",
+     "fr": "Touchez une photo pour l'ajouter. Utilisez les catégories ou la recherche pour aller vite, ou scannez un code-barres."
+    }
+   },
+   {
+    "image": "/help/sale/3.webp",
+    "title": {
+     "en": "Send the order",
+     "fr": "Envoyez la commande"
+    },
+    "body": {
+     "en": "Check the cart on the right, change quantities with + and −, then press Place Order. Food goes to the kitchen and drinks to the bar.",
+     "fr": "Vérifiez le panier à droite, changez les quantités avec + et −, puis appuyez sur Passer la commande. Les plats partent en cuisine, les boissons au bar."
+    }
+   },
+   {
+    "image": "/help/sale/4.webp",
+    "title": {
+     "en": "Charge when they are ready",
+     "fr": "Encaissez quand le client est prêt"
+    },
+    "body": {
+     "en": "Items already sent are marked sent. When the table asks for the bill, press Charge Order.",
+     "fr": "Les articles envoyés portent la mention envoyé. Quand la table demande l'addition, appuyez sur Encaisser."
+    }
+   },
+   {
+    "image": "/help/sale/5.webp",
+    "title": {
+     "en": "Choose how they pay",
+     "fr": "Choisissez le moyen de paiement"
+    },
+    "body": {
+     "en": "Pick Cash, Mobile Money or Card. For Mobile Money, type the transaction reference from the customer's message, then Confirm Payment.",
+     "fr": "Choisissez Espèces, Mobile Money ou Carte. Pour Mobile Money, saisissez la référence de la transaction reçue par le client, puis Confirmer le paiement."
+    }
+   },
+   {
+    "image": "/help/sale/6.webp",
+    "title": {
+     "en": "Print the receipt",
+     "fr": "Imprimez le reçu"
+    },
+    "body": {
+     "en": "Print the receipt on your 58 or 80 mm printer, save it as a PDF, or start the next sale.",
+     "fr": "Imprimez le reçu sur votre imprimante 58 ou 80 mm, enregistrez-le en PDF, ou passez à la vente suivante."
+    }
+   }
+  ]
+ },
+ {
+  "id": "delivery",
+  "icon": null,
+  "roles": [
+   "Waiter",
+   "Cashier",
+   "Manager",
+   "Super Admin",
+   "Bartender"
+  ],
+  "tryHref": "/dashboard/pos",
+  "title": {
+   "en": "Take delivery orders",
+   "fr": "Prendre des commandes à livrer"
+  },
+  "summary": {
+   "en": "Delivery zones and fees, the client's details at the till, the delivery receipt and the fees in your reports.",
+   "fr": "Zones et frais de livraison, coordonnées du client à la caisse, reçu de livraison et frais dans vos rapports."
+  },
+  "steps": [
+   {
+    "image": "/help/delivery/1.webp",
+    "imageFr": "/help/delivery/1.fr.webp",
+    "title": {
+     "en": "Set your delivery zones",
+     "fr": "Définissez vos zones de livraison"
+    },
+    "body": {
+     "en": "In Business settings, General, Delivery zones, add each area you deliver to with its fee, then press Save zones. A fee of 0 means free delivery. Hide a zone to stop offering it: past orders keep it. Only people allowed to change settings see this.",
+     "fr": "Dans Paramètres de l'entreprise, Général, Zones de livraison, ajoutez chaque zone desservie avec ses frais, puis appuyez sur Enregistrer les zones. Des frais à 0 signifient livraison gratuite. Masquez une zone pour ne plus la proposer : les anciennes commandes la gardent. Seules les personnes autorisées à modifier les paramètres voient cette carte."
+    }
+   },
+   {
+    "image": "/help/delivery/2.webp",
+    "imageFr": "/help/delivery/2.fr.webp",
+    "title": {
+     "en": "Start a delivery at the till",
+     "fr": "Commencez une livraison à la caisse"
+    },
+    "body": {
+     "en": "In Point of Sale, press Delivery. On a counter sale already started, the Delivery button under the cart does the same.",
+     "fr": "Dans le Point de vente, appuyez sur Livraison. Sur une vente au comptoir déjà commencée, le bouton Livraison sous le panier fait la même chose."
+    }
+   },
+   {
+    "image": "/help/delivery/3.webp",
+    "imageFr": "/help/delivery/3.fr.webp",
+    "title": {
+     "en": "Client, address and zone",
+     "fr": "Client, adresse et zone"
+    },
+    "body": {
+     "en": "Type the client's phone number first: if they ordered before, LoungeOS offers their name and address, press Use. Then pick the zone. Name, phone and address are required, and the zone too when you have zones.",
+     "fr": "Saisissez d'abord le téléphone du client : s'il a déjà commandé, LoungeOS propose son nom et son adresse, appuyez sur Utiliser. Puis choisissez la zone. Le nom, le téléphone et l'adresse sont obligatoires, la zone aussi quand vous en avez."
+    }
+   },
+   {
+    "image": "/help/delivery/4.webp",
+    "imageFr": "/help/delivery/4.fr.webp",
+    "title": {
+     "en": "Check the total and send",
+     "fr": "Vérifiez le total et envoyez"
+    },
+    "body": {
+     "en": "The fee has its own line under the subtotal and is included in Charge Order. It is never discounted or taxed. Press Send delivery to send the order to the kitchen and bar; it waits in Orders until the client pays. Lowering or removing the fee once sent needs a manager.",
+     "fr": "Les frais ont leur propre ligne sous le sous-total et sont inclus dans Encaisser. Ils ne sont jamais remisés ni taxés. Appuyez sur Envoyer la livraison pour l'envoyer en cuisine et au bar ; elle attend dans Commandes jusqu'au paiement. Baisser ou retirer les frais après l'envoi demande un responsable."
+    }
+   },
+   {
+    "image": "/help/delivery/5.webp",
+    "imageFr": "/help/delivery/5.fr.webp",
+    "title": {
+     "en": "The delivery receipt",
+     "fr": "Le reçu de livraison"
+    },
+    "body": {
+     "en": "The bill opens with a DELIVERY box: client, phone, address and zone. The delivery fee is a line before the total. Unpaid, it reads TO COLLECT so the rider knows what to bring back. It prints on 58 mm and 80 mm rolls.",
+     "fr": "L'addition commence par un encadré LIVRAISON : client, téléphone, adresse et zone. Les frais de livraison sont une ligne avant le total. Non payée, elle indique À ENCAISSER pour que le livreur sache combien rapporter. Elle s'imprime sur rouleaux de 58 mm et 80 mm."
+    }
+   },
+   {
+    "image": "/help/delivery/6.webp",
+    "imageFr": "/help/delivery/6.fr.webp",
+    "title": {
+     "en": "Orders from home",
+     "fr": "Commandes depuis la maison"
+    },
+    "body": {
+     "en": "On your online ordering page, guests who choose delivery pick their area and see its fee in their total before they send.",
+     "fr": "Sur votre page de commande en ligne, les clients qui choisissent la livraison indiquent leur zone et voient ses frais dans leur total avant d'envoyer."
+    }
+   },
+   {
+    "image": "/help/delivery/7.webp",
+    "imageFr": "/help/delivery/7.fr.webp",
+    "title": {
+     "en": "Take it on the till",
+     "fr": "Prenez-la à la caisse"
+    },
+    "body": {
+     "en": "The order arrives on the till with the area the guest chose. Call them if needed, then press Take on till: their name, phone, address and zone are filled in for you to check.",
+     "fr": "La commande arrive à la caisse avec la zone choisie par le client. Appelez-le si besoin, puis appuyez sur Prendre sur la caisse : son nom, son téléphone, son adresse et sa zone sont remplis, vous n'avez qu'à vérifier."
+    }
+   },
+   {
+    "image": "/help/delivery/8.webp",
+    "imageFr": "/help/delivery/8.fr.webp",
+    "title": {
+     "en": "Delivery fees in your reports",
+     "fr": "Les frais de livraison dans vos rapports"
+    },
+    "body": {
+     "en": "Reports shows the delivery fees collected and a Deliveries card with the orders and fees for each zone, also in the PDF and Excel downloads. In accounting, fees go to their own account, 4300 Delivery Revenue.",
+     "fr": "Rapports affiche les frais de livraison encaissés et une carte Livraisons avec les commandes et les frais de chaque zone, aussi dans les téléchargements PDF et Excel. En comptabilité, les frais vont sur leur propre compte, 4300 Delivery Revenue."
+    }
+   }
+  ]
+ },
+ {
+  "id": "kitchen",
+  "icon": null,
+  "roles": [
+   "Chef",
+   "Bartender",
+   "Cashier",
+   "Manager",
+   "Super Admin"
+  ],
+  "tryHref": "/dashboard/kitchen",
+  "title": {
+   "en": "Kitchen and bar screens",
+   "fr": "Écrans cuisine et bar"
+  },
+  "summary": {
+   "en": "Follow each order from waiting to ready, with notes from the table.",
+   "fr": "Suivez chaque commande d'en attente à prête, avec les notes de la table."
+  },
+  "steps": [
+   {
+    "image": "/help/kitchen/1.webp",
+    "title": {
+     "en": "New orders arrive on their own",
+     "fr": "Les commandes arrivent toutes seules"
+    },
+    "body": {
+     "en": "The kitchen screen shows only food. Each card has the table, how long ago it came in and the guests. Press Start Cooking when you begin.",
+     "fr": "L'écran cuisine n'affiche que les plats. Chaque carte indique la table, depuis quand et le nombre de clients. Appuyez sur Commencer la cuisson."
+    }
+   },
+   {
+    "image": "/help/kitchen/2.webp",
+    "title": {
+     "en": "Read the notes, then mark it ready",
+     "fr": "Lisez les notes, puis marquez comme prêt"
+    },
+    "body": {
+     "en": "Notes from the waiter show in red, like \"extra pepper on the side\". When the plates are out, press Mark as Ready so the waiter knows.",
+     "fr": "Les notes du serveur s'affichent en rouge, par exemple « piment à part ». Quand c'est servi, appuyez sur Marquer comme prêt pour prévenir le serveur."
+    }
+   },
+   {
+    "image": "/help/kitchen/3.webp",
+    "title": {
+     "en": "The bar works the same way",
+     "fr": "Le bar fonctionne de la même façon"
+    },
+    "body": {
+     "en": "Drinks from the same order go to the Bar screen. The table is ready when both kitchen and bar are done.",
+     "fr": "Les boissons de la même commande vont à l'écran Bar. La table est prête quand la cuisine et le bar ont fini."
+    }
+   }
+  ]
+ },
+ {
+  "id": "tabs",
+  "icon": null,
+  "roles": [
+   "Cashier",
+   "Manager",
+   "Super Admin"
+  ],
+  "tryHref": "/dashboard/customers",
+  "title": {
+   "en": "Split a bill or put it on a tab",
+   "fr": "Partager l'addition ou la mettre sur un compte"
+  },
+  "summary": {
+   "en": "Share the bill between guests, let regulars pay later, and collect what they owe.",
+   "fr": "Partagez l'addition, laissez les habitués payer plus tard et encaissez ce qu'ils doivent."
+  },
+  "steps": [
+   {
+    "image": "/help/tabs/1.webp",
+    "title": {
+     "en": "Open the table and press Split",
+     "fr": "Ouvrez la table et appuyez sur Partager"
+    },
+    "body": {
+     "en": "With the table open on the till, press Split under the cart.",
+     "fr": "La table ouverte sur la caisse, appuyez sur Partager sous le panier."
+    }
+   },
+   {
+    "image": "/help/tabs/2.webp",
+    "title": {
+     "en": "Choose how to split",
+     "fr": "Choisissez comment partager"
+    },
+    "body": {
+     "en": "Equal shares splits the total between the guests. Set amounts lets each person pay what they say. By item moves some items to their own bill.",
+     "fr": "Parts égales divise le total entre les clients. Montants libres laisse chacun payer ce qu'il annonce. Par article déplace des articles sur une addition à part."
+    }
+   },
+   {
+    "image": "/help/tabs/3.webp",
+    "title": {
+     "en": "Or let a regular pay later",
+     "fr": "Ou laissez un habitué payer plus tard"
+    },
+    "body": {
+     "en": "In the payment window, press Pay later and pick whose tab it goes on, or add a new customer. The sale counts today; the money is owed.",
+     "fr": "Dans la fenêtre de paiement, appuyez sur Payer plus tard et choisissez le compte du client, ou ajoutez-en un. La vente compte aujourd'hui ; l'argent reste dû."
+    }
+   },
+   {
+    "image": "/help/tabs/4.webp",
+    "title": {
+     "en": "See who owes what",
+     "fr": "Voyez qui doit combien"
+    },
+    "body": {
+     "en": "Customer tabs lists everyone who owes money, how much and since when. Press Take payment when they settle.",
+     "fr": "Comptes clients liste tous ceux qui doivent de l'argent, combien et depuis quand. Appuyez sur Encaisser quand ils règlent."
+    }
+   },
+   {
+    "image": "/help/tabs/5.webp",
+    "title": {
+     "en": "Record the payment",
+     "fr": "Enregistrez le paiement"
+    },
+    "body": {
+     "en": "Type what they pay (all or part) and how. It counts as money taken today, not as a new sale.",
+     "fr": "Saisissez le montant payé (tout ou partie) et le moyen. Il compte comme argent encaissé aujourd'hui, pas comme une nouvelle vente."
+    }
+   }
+  ]
+ },
+ {
+  "id": "receive",
+  "icon": null,
+  "roles": [
+   "Stock Manager",
+   "Manager",
+   "Super Admin",
+   "Accountant"
+  ],
+  "tryHref": "/dashboard/inventory/items?receive=1",
+  "title": {
+   "en": "Receive a delivery",
+   "fr": "Réceptionner une livraison"
+  },
+  "summary": {
+   "en": "Add what the supplier brought, with quantities and costs, in one go.",
+   "fr": "Ajoutez ce que le fournisseur a livré, quantités et coûts, en une fois."
+  },
+  "steps": [
+   {
+    "image": "/help/receive/1.webp",
+    "title": {
+     "en": "Press Receive stock",
+     "fr": "Appuyez sur Recevoir du stock"
+    },
+    "body": {
+     "en": "In Stock, Items, press Receive stock. Items running low are marked so you know what to order.",
+     "fr": "Dans Stock, Articles, appuyez sur Recevoir du stock. Les articles bientôt épuisés sont signalés."
+    }
+   },
+   {
+    "image": "/help/receive/2.webp",
+    "title": {
+     "en": "Tick what arrived",
+     "fr": "Cochez ce qui est arrivé"
+    },
+    "body": {
+     "en": "Search or scroll, tick every item on the delivery note, then press Next.",
+     "fr": "Cherchez ou faites défiler, cochez chaque article du bon de livraison, puis Suivant."
+    }
+   },
+   {
+    "image": "/help/receive/3.webp",
+    "title": {
+     "en": "Type quantities and costs",
+     "fr": "Saisissez quantités et coûts"
+    },
+    "body": {
+     "en": "Enter how many came in and the unit cost, add the delivery note number, then press Process Movement.",
+     "fr": "Saisissez la quantité reçue et le coût unitaire, ajoutez le numéro du bon de livraison, puis validez le mouvement."
+    }
+   },
+   {
+    "image": "/help/receive/4.webp",
+    "title": {
+     "en": "Stock is up to date",
+     "fr": "Le stock est à jour"
+    },
+    "body": {
+     "en": "The new quantities show at once, and each sale on the till takes from them.",
+     "fr": "Les nouvelles quantités s'affichent tout de suite, et chaque vente les diminue."
+    }
+   }
+  ]
+ },
+ {
+  "id": "product",
+  "icon": null,
+  "roles": [
+   "Manager",
+   "Super Admin",
+   "Stock Manager"
+  ],
+  "tryHref": "/dashboard/meals?new=1",
+  "title": {
+   "en": "Add a product with a photo",
+   "fr": "Ajouter un produit avec photo"
+  },
+  "summary": {
+   "en": "Name, price, category and a picture so staff find it at a glance.",
+   "fr": "Nom, prix, catégorie et une photo pour que l'équipe le trouve d'un coup d'œil."
+  },
+  "steps": [
+   {
+    "image": "/help/product/1.webp",
+    "title": {
+     "en": "Press Add Menu Item",
+     "fr": "Appuyez sur Ajouter un article"
+    },
+    "body": {
+     "en": "Open Products, Menu, and press Add Menu Item. You can also use + New at the top of any page.",
+     "fr": "Ouvrez Produits, Menu, puis Ajouter un article. Vous pouvez aussi utiliser + Nouveau en haut de chaque page."
+    }
+   },
+   {
+    "image": "/help/product/2.webp",
+    "title": {
+     "en": "Name it and add a photo",
+     "fr": "Nommez-le et ajoutez une photo"
+    },
+    "body": {
+     "en": "Type the name, then Add a photo from your phone or computer.",
+     "fr": "Saisissez le nom, puis Ajouter une photo depuis votre téléphone ou ordinateur."
+    }
+   },
+   {
+    "image": "/help/product/3.webp",
+    "title": {
+     "en": "Price and category",
+     "fr": "Prix et catégorie"
+    },
+    "body": {
+     "en": "Set the price and pick a category. Leave the quantity empty if you do not count it. Press Add Menu Item.",
+     "fr": "Indiquez le prix et choisissez une catégorie. Laissez la quantité vide si vous ne la comptez pas. Appuyez sur Ajouter."
+    }
+   },
+   {
+    "image": "/help/product/4.webp",
+    "title": {
+     "en": "It is on the till straight away",
+     "fr": "Il est sur la caisse tout de suite"
+    },
+    "body": {
+     "en": "The new product shows on the till with its picture, in its category.",
+     "fr": "Le nouveau produit apparaît sur la caisse avec sa photo, dans sa catégorie."
+    }
+   }
+  ]
+ },
+ {
+  "id": "staff",
+  "icon": null,
+  "roles": [
+   "Manager",
+   "Super Admin"
+  ],
+  "tryHref": "/dashboard/staff?new=1",
+  "title": {
+   "en": "Add your team with till PINs",
+   "fr": "Ajouter l'équipe avec un code caisse"
+  },
+  "summary": {
+   "en": "Each person gets a role and a PIN, so the till knows who sold what.",
+   "fr": "Chacun reçoit un rôle et un code, la caisse sait qui a vendu quoi."
+  },
+  "steps": [
+   {
+    "image": "/help/staff/1.webp",
+    "title": {
+     "en": "Press Add Staff Member",
+     "fr": "Appuyez sur Ajouter un membre"
+    },
+    "body": {
+     "en": "Open People, Staff, and press Add Staff Member.",
+     "fr": "Ouvrez Équipe, Personnel, puis Ajouter un membre."
+    }
+   },
+   {
+    "image": "/help/staff/2.webp",
+    "title": {
+     "en": "Name, phone and a till PIN",
+     "fr": "Nom, téléphone et code caisse"
+    },
+    "body": {
+     "en": "An email is optional when the person has a PIN. The PIN is 4 to 6 digits they type to sign in on the till.",
+     "fr": "L'e-mail est facultatif avec un code. Le code de 4 à 6 chiffres sert à se connecter sur la caisse."
+    }
+   },
+   {
+    "image": "/help/staff/3.webp",
+    "title": {
+     "en": "Role and floor",
+     "fr": "Rôle et salle"
+    },
+    "body": {
+     "en": "The role decides what they can open: a waiter sees the till and tables, an accountant sees the money. Pick the floor they serve, then save.",
+     "fr": "Le rôle décide de ce qu'ils peuvent ouvrir : un serveur voit la caisse et les tables, un comptable l'argent. Choisissez la salle, puis enregistrez."
+    }
+   },
+   {
+    "image": "/help/staff/4.webp",
+    "title": {
+     "en": "They sign in with a tap",
+     "fr": "Connexion d'un geste"
+    },
+    "body": {
+     "en": "On the till, each person taps their picture and types their PIN. Every sale and change is logged under their name.",
+     "fr": "Sur la caisse, chacun touche sa photo et tape son code. Chaque vente et modification est enregistrée à son nom."
+    }
+   }
+  ]
+ },
+ {
+  "id": "expense",
+  "icon": null,
+  "roles": [
+   "Manager",
+   "Super Admin",
+   "Accountant"
+  ],
+  "tryHref": "/dashboard/accounting/expenses?new=1",
+  "title": {
+   "en": "Record an expense",
+   "fr": "Enregistrer une dépense"
+  },
+  "summary": {
+   "en": "Money that left the business, so your profit is right.",
+   "fr": "L'argent sorti de l'entreprise, pour un bénéfice juste."
+  },
+  "steps": [
+   {
+    "image": "/help/expense/1.webp",
+    "title": {
+     "en": "Amount and who you paid",
+     "fr": "Montant et bénéficiaire"
+    },
+    "body": {
+     "en": "Open Expenses, Record expense. Type the amount and who you paid, such as the electricity company.",
+     "fr": "Ouvrez Dépenses, Enregistrer une dépense. Saisissez le montant et le bénéficiaire, par exemple la compagnie d'électricité."
+    }
+   },
+   {
+    "image": "/help/expense/2.webp",
+    "title": {
+     "en": "Category and where it came from",
+     "fr": "Catégorie et provenance"
+    },
+    "body": {
+     "en": "Pick a category (Utilities, Rent, Salaries…) and whether it was paid from cash, the bank or mobile money. Press Record expense.",
+     "fr": "Choisissez une catégorie (Eau et électricité, Loyer, Salaires…) et si elle a été payée en espèces, par banque ou mobile money. Appuyez sur Enregistrer."
+    }
+   },
+   {
+    "image": "/help/expense/3.webp",
+    "title": {
+     "en": "It counts in your reports",
+     "fr": "Elle compte dans vos rapports"
+    },
+    "body": {
+     "en": "The expense shows in the list and goes straight into the profit and loss and cash reports.",
+     "fr": "La dépense apparaît dans la liste et entre directement dans le compte de résultat et les rapports de trésorerie."
+    }
+   }
+  ]
+ },
+ {
+  "id": "cashier-day",
+  "icon": null,
+  "roles": [
+   "Cashier",
+   "Manager",
+   "Super Admin"
+  ],
+  "tryHref": "/dashboard",
+  "title": {
+   "en": "Check your sales and cash as a cashier",
+   "fr": "Suivre vos ventes et votre caisse (caissier)"
+  },
+  "summary": {
+   "en": "See the day's sales, every payment method and your own drawer, then count and close.",
+   "fr": "Voyez les ventes du jour, chaque moyen de paiement et votre propre caisse, puis comptez et clôturez."
+  },
+  "steps": [
+   {
+    "image": "/help/cashier-day/1.webp",
+    "imageFr": "/help/cashier-day/1.fr.webp",
+    "title": {
+     "en": "Open the dashboard",
+     "fr": "Ouvrez le tableau de bord"
+    },
+    "body": {
+     "en": "Cashiers now have Dashboard in the menu. At the top you see net sales, the number of sales, the average sale and the cash taken, compared with the same day last week.",
+     "fr": "Les caissiers ont maintenant Tableau de bord dans le menu. En haut, vous voyez les ventes nettes, le nombre de ventes, la vente moyenne et les espèces encaissées, comparés au même jour la semaine dernière."
+    }
+   },
+   {
+    "image": "/help/cashier-day/2.webp",
+    "imageFr": "/help/cashier-day/2.fr.webp",
+    "title": {
+     "en": "Your shift and your drawer",
+     "fr": "Votre service et votre caisse"
+    },
+    "body": {
+     "en": "On plans with Shifts & cash, under the title is your own shift: when it opened, and buttons to put cash in, take cash out, or count the drawer and close. Open a shift here if you have not yet.",
+     "fr": "Avec les formules qui incluent Services et caisse, sous le titre se trouve votre service : son heure d'ouverture et les boutons pour ajouter ou retirer des espèces, ou compter la caisse et clôturer. Ouvrez un service ici si ce n'est pas encore fait."
+    }
+   },
+   {
+    "image": "/help/cashier-day/3.webp",
+    "imageFr": "/help/cashier-day/3.fr.webp",
+    "title": {
+     "en": "Sales per day and by payment method",
+     "fr": "Ventes par jour et par moyen de paiement"
+    },
+    "body": {
+     "en": "Pick Today, Yesterday, Last 7 days, Last 30 days or any dates. The chart shows sales by hour or by day, and Money by payment method shows what Cash, Mobile Money and the others took, so you can match each one before handing over.",
+     "fr": "Choisissez Aujourd'hui, Hier, 7 derniers jours, 30 derniers jours ou n'importe quelles dates. Le graphique montre les ventes par heure ou par jour, et Argent par moyen de paiement montre ce qu'ont rapporté les espèces, le Mobile Money et les autres, pour tout vérifier avant de passer la main."
+    }
+   },
+   {
+    "image": "/help/cashier-day/4.webp",
+    "imageFr": "/help/cashier-day/4.fr.webp",
+    "title": {
+     "en": "When drawers are counted blind",
+     "fr": "Quand la caisse est comptée à l'aveugle"
+    },
+    "body": {
+     "en": "If your manager turned on Count blind in Shifts & cash, the cash figures say Counted blind: you count the drawer without knowing what it should hold, and the manager sees the difference. Card and Mobile Money still show. Costs and margins stay with managers.",
+     "fr": "Si votre responsable a activé le Comptage à l'aveugle dans Services et caisse, les montants en espèces indiquent Comptage à l'aveugle : vous comptez la caisse sans savoir ce qu'elle devrait contenir, et le responsable voit l'écart. Carte et Mobile Money restent affichés. Les coûts et les marges restent réservés aux responsables."
+    }
+   }
+  ]
+ },
+ {
+  "id": "day",
+  "icon": null,
+  "roles": [
+   "Manager",
+   "Super Admin",
+   "Accountant"
+  ],
+  "tryHref": "/dashboard",
+  "title": {
+   "en": "Read your day",
+   "fr": "Lire votre journée"
+  },
+  "summary": {
+   "en": "Sales, cash and what needs attention, then a PDF for your records.",
+   "fr": "Ventes, encaissements et points d'attention, puis un PDF pour vos archives."
+  },
+  "steps": [
+   {
+    "image": "/help/day/1.webp",
+    "title": {
+     "en": "Today at a glance",
+     "fr": "Aujourd'hui en un coup d'œil"
+    },
+    "body": {
+     "en": "The dashboard shows net sales, number of sales, average sale and cash taken, each compared with the same day last week.",
+     "fr": "Le tableau de bord affiche ventes nettes, nombre de ventes, panier moyen et encaissements, comparés au même jour la semaine dernière."
+    }
+   },
+   {
+    "image": "/help/day/2.webp",
+    "title": {
+     "en": "What needs attention",
+     "fr": "Ce qui demande votre attention"
+    },
+    "body": {
+     "en": "Low stock, tickets waiting too long and money owed on tabs, each with a button that takes you there.",
+     "fr": "Stock bas, tickets en attente trop longtemps et argent dû sur les comptes, chacun avec un bouton pour y aller."
+    }
+   },
+   {
+    "image": "/help/day/3.webp",
+    "title": {
+     "en": "A one-page summary",
+     "fr": "Un résumé d'une page"
+    },
+    "body": {
+     "en": "Summary PDF gives the day on one page to print or send to the owner.",
+     "fr": "Résumé PDF donne la journée sur une page à imprimer ou envoyer au propriétaire."
+    }
+   },
+   {
+    "image": "/help/day/4.webp",
+    "title": {
+     "en": "The full sales report",
+     "fr": "Le rapport des ventes complet"
+    },
+    "body": {
+     "en": "Reports breaks the day down by hour, product, staff and payment method. Download it as PDF, Excel or CSV.",
+     "fr": "Rapports détaille la journée par heure, produit, employé et moyen de paiement. Téléchargez-le en PDF, Excel ou CSV."
+    }
+   }
+  ]
+ },
+ {
+  "id": "device-blocked",
+  "icon": null,
+  "roles": [],
+  "title": {
+   "en": "One sign-in per till, and blocked devices",
+   "fr": "Une connexion par caisse, et appareils bloqués"
+  },
+  "summary": {
+   "en": "Why a copied till stops syncing, and what the \"can't be used here\" screen means.",
+   "fr": "Pourquoi une caisse copiée ne se synchronise plus, et ce que veut dire l'écran « ne peut pas être utilisé ici »."
+  },
+  "steps": [
+   {
+    "image": "/help/device-blocked/1.webp",
+    "imageFr": "/help/device-blocked/1.fr.webp",
+    "title": {
+     "en": "\"LoungeOS can't be used here\"",
+     "fr": "« LoungeOS ne peut pas être utilisé ici »"
+    },
+    "body": {
+     "en": "This screen means the LoungeOS team blocked this device or account, for example after a cracked or copied app was used. A blocked device can't sign in, sync, start a trial or count as a device. If you think it is a mistake, write to hello@loungeos.app and we will look at it. Also good to know: a till's sign-in only works on the computer it was made on. A copy of the LoungeOS folder on another PC stops syncing; sign that PC in to your account as its own till.",
+     "fr": "Cet écran veut dire que l'équipe LoungeOS a bloqué cet appareil ou ce compte, par exemple après l'utilisation d'une application piratée ou copiée. Un appareil bloqué ne peut ni se connecter, ni se synchroniser, ni démarrer un essai, ni compter comme appareil. Si vous pensez que c'est une erreur, écrivez à hello@loungeos.app et nous regarderons. Bon à savoir : la connexion d'une caisse ne marche que sur l'ordinateur où elle a été faite. Une copie du dossier LoungeOS sur un autre PC ne se synchronise plus ; connectez ce PC à votre compte comme une caisse à part."
+    }
+   }
+  ]
+ },
+ {
+  "id": "support-access",
+  "icon": null,
+  "roles": [
+   "Super Admin"
+  ],
+  "title": {
+   "en": "LoungeOS support access: you decide",
+   "fr": "Accès de l'assistance LoungeOS : vous décidez"
+  },
+  "summary": {
+   "en": "Approve or refuse the LoungeOS team, choose what they can open, see every visit and undo changes.",
+   "fr": "Acceptez ou refusez l'équipe LoungeOS, choisissez ce qu'elle peut ouvrir, voyez chaque visite et annulez les changements."
+  },
+  "steps": [
+   {
+    "image": "/help/support-access/1.webp",
+    "imageFr": "/help/support-access/1.fr.webp",
+    "title": {
+     "en": "Answer a request and choose the rule",
+     "fr": "Répondre à une demande et choisir la règle"
+    },
+    "body": {
+     "en": "Open Support (the life-buoy in the menu). When the LoungeOS team asks to help you, the request shows here and by email: who, what level (View only, Assist or Full) and why. Approve opens your business once, for up to an hour. Under it, choose Ask me each time, Allow without asking, or Never. A blue bar at the top tells you whenever someone from LoungeOS is in your business, with a button to end it.",
+     "fr": "Ouvrez Assistance (la bouée dans le menu). Quand l'équipe LoungeOS demande à vous aider, la demande s'affiche ici et par e-mail : qui, quel niveau (Lecture seule, Assistance ou Complet) et pourquoi. Accepter ouvre votre établissement une fois, pendant une heure au plus. En dessous, choisissez Me demander à chaque fois, Autoriser sans demander ou Jamais. Une barre bleue en haut vous prévient dès que quelqu'un de LoungeOS est dans votre établissement, avec un bouton pour y mettre fin."
+    }
+   },
+   {
+    "image": "/help/support-access/2.webp",
+    "imageFr": "/help/support-access/2.fr.webp",
+    "title": {
+     "en": "What they can open, and undo",
+     "fr": "Ce qu'ils peuvent ouvrir, et annuler"
+    },
+    "body": {
+     "en": "Tick the parts of your business support may open. Payroll and guest details stay closed unless you tick them. A part marked Set by LoungeOS stays open so we can keep your tills working. Past visits lists who came, why, what was done and every change: press Undo to put a setting, role, product or price back as it was. Tills get it at their next sync. You also get an email summary after each visit.",
+     "fr": "Cochez les parties de votre établissement que l'assistance peut ouvrir. La paie et les coordonnées des clients restent fermées sauf si vous les cochez. Une partie marquée Défini par LoungeOS reste ouverte pour garder vos caisses en marche. Visites passées montre qui est venu, pourquoi, ce qui a été fait et chaque changement : appuyez sur Annuler pour remettre un réglage, un rôle, un produit ou un prix comme avant. Les caisses le reçoivent à leur prochaine synchronisation. Vous recevez aussi un résumé par e-mail après chaque visite."
+    }
+   },
+   {
+    "image": "/help/support-access/3.webp",
+    "imageFr": "/help/support-access/3.fr.webp",
+    "title": {
+     "en": "Rules set by LoungeOS",
+     "fr": "Règles définies par LoungeOS"
+    },
+    "body": {
+     "en": "Sometimes LoungeOS sets a security rule for your business, for example two-step sign-in for managers, going back to the PIN screen after some minutes, or things only the owner can do. You see them under Security & devices and on the roles screen, marked Set by LoungeOS with the reason. To change one, write to hello@loungeos.app.",
+     "fr": "Parfois, LoungeOS définit une règle de sécurité pour votre établissement, par exemple la connexion en deux étapes pour les responsables, le retour à l'écran du code PIN après quelques minutes, ou des actions réservées au propriétaire. Vous les voyez dans Sécurité et appareils et sur l'écran des rôles, marquées Défini par LoungeOS avec la raison. Pour en changer une, écrivez à hello@loungeos.app."
+    }
+   }
+  ]
+ },
+ {
+  "id": "sales-emails",
+  "icon": null,
+  "roles": [
+   "Super Admin"
+  ],
+  "tryHref": "https://account.loungeos.app/dashboard/profile#sales-emails",
+  "title": {
+   "en": "Get your sales by email",
+   "fr": "Recevoir vos ventes par email"
+  },
+  "summary": {
+   "en": "Daily, weekly and monthly sales emails, at the time and on the day you choose, with the figures for your kind of business.",
+   "fr": "Les ventes du jour, de la semaine et du mois par email, à l'heure et le jour de votre choix, avec les chiffres de votre type d'activité."
+  },
+  "steps": [
+   {
+    "image": "/help/sales-emails/1.webp",
+    "imageFr": "/help/sales-emails/1.fr.webp",
+    "title": {
+     "en": "Turn on the emails you want",
+     "fr": "Activez les emails que vous voulez"
+    },
+    "body": {
+     "en": "On account.loungeos.app, open Profile and scroll to Sales report emails. Only the owner sees it. Switch on Daily sales, Weekly sales or Monthly sales, or all three. Daily sales comes with every plan; weekly and monthly come with the Business and Pro plans and during the free trial. Send me a test emails it to you at once, and Preview shows it in the browser.",
+     "fr": "Sur account.loungeos.app, ouvrez Profil et descendez jusqu'à Emails de rapport des ventes. Seul le propriétaire le voit. Activez Ventes du jour, Ventes de la semaine ou Ventes du mois, ou les trois. Les ventes du jour sont incluses dans toutes les formules ; la semaine et le mois dans les formules Business et Pro et pendant l'essai gratuit. M'envoyer un test vous l'envoie tout de suite, et Aperçu l'affiche dans le navigateur."
+    }
+   },
+   {
+    "image": "/help/sales-emails/2.webp",
+    "imageFr": "/help/sales-emails/2.fr.webp",
+    "title": {
+     "en": "Pick the time and the day",
+     "fr": "Choisissez l'heure et le jour"
+    },
+    "body": {
+     "en": "Each email has its own time. Daily: sent in the evening (from 16:00), it covers today up to that time; sent in the morning, it covers all of yesterday. Weekly: pick the day of the week; it covers the 7 days before. Monthly: pick a day from 1 to 28; it covers the month before. The green label shows when the next one goes out.",
+     "fr": "Chaque email a sa propre heure. Quotidien : envoyé le soir (à partir de 16:00), il couvre aujourd'hui jusqu'à cette heure ; envoyé le matin, il couvre toute la journée d'hier. Hebdomadaire : choisissez le jour de la semaine ; il couvre les 7 jours précédents. Mensuel : choisissez un jour de 1 à 28 ; il couvre le mois précédent. L'étiquette verte indique quand part le prochain."
+    }
+   },
+   {
+    "image": "/help/sales-emails/3.webp",
+    "imageFr": "/help/sales-emails/3.fr.webp",
+    "title": {
+     "en": "Time zone, businesses and who else gets it",
+     "fr": "Fuseau horaire, établissements et autres destinataires"
+    },
+    "body": {
+     "en": "The times follow the time zone you pick. With several businesses, tick the ones to include: each gets its own part, with the figures for its kind of business. With many businesses, they may come in two or three emails so nothing is cut off. Add up to 3 more addresses, for example your manager or accountant. Press Save. Emails arrive within 15 minutes of the time, and a period with no activity sends nothing.",
+     "fr": "Les heures suivent le fuseau horaire choisi. Avec plusieurs établissements, cochez ceux à inclure : chacun a sa propre partie, avec les chiffres de son type d'activité. Avec beaucoup d'établissements, ils peuvent arriver en deux ou trois emails pour que rien ne soit coupé. Ajoutez jusqu'à 3 autres adresses, par exemple votre gérant ou votre comptable. Appuyez sur Enregistrer. Les emails arrivent dans les 15 minutes, et une période sans activité n'envoie rien."
+    }
+   },
+   {
+    "image": "/help/sales-emails/4.webp",
+    "imageFr": "/help/sales-emails/4.fr.webp",
+    "title": {
+     "en": "What the email shows",
+     "fr": "Ce que montre l'email"
+    },
+    "body": {
+     "en": "Sales, orders and average order, compared with the same day last week (or the week or month before). Then sales by hour or by day, money by payment method, discounts, cancellations, refunds and expenses, best and least sold products, sales by staff member, cash drawers closed with any shortage, low stock and deliveries.",
+     "fr": "Ventes, commandes et panier moyen, comparés au même jour la semaine dernière (ou à la semaine ou au mois précédent). Puis les ventes par heure ou par jour, l'argent par moyen de paiement, les remises, annulations, remboursements et dépenses, les produits les plus et les moins vendus, les ventes par membre du personnel, les caisses clôturées avec les écarts, le stock bas et les livraisons."
+    }
+   },
+   {
+    "image": "/help/sales-emails/5.webp",
+    "imageFr": "/help/sales-emails/5.fr.webp",
+    "title": {
+     "en": "The monthly profit view",
+     "fr": "L'aperçu du bénéfice du mois"
+    },
+    "body": {
+     "en": "The monthly email adds sales by week, a profit view (sales minus the cost of goods sold, expenses and payroll paid), the best categories, customers who came back and the same month last year. The cost of goods uses each product's cost price, so fill it in on your products for a true figure. Every email has Stop this email at the bottom.",
+     "fr": "L'email du mois ajoute les ventes par semaine, un aperçu du bénéfice (ventes moins le coût des marchandises vendues, les dépenses et les salaires payés), les meilleures catégories, les clients revenus et le même mois l'an dernier. Le coût des marchandises utilise le prix de revient de chaque produit : renseignez-le sur vos produits pour un chiffre juste. Chaque email a Arrêter cet email en bas."
+    }
+   },
+   {
+    "image": "/help/sales-emails/6.webp",
+    "imageFr": "/help/sales-emails/6.fr.webp",
+    "title": {
+     "en": "Figures for your kind of business",
+     "fr": "Les chiffres de votre type d'activité"
+    },
+    "body": {
+     "en": "Each email also shows what matters for the business types chosen in Business settings, and a business with several types gets them all. Hotel: occupancy, room nights, average rate per night, revenue per available room, arrivals, departures and no-shows. Lounge, restaurant and hotel: people served and spend per person. Food and drinks: kitchen against bar, and tables, counter, rooms or delivery. Shops: items per sale and gross margin. Boutique: the sizes and colours that sold. Supermarket and hardware: what sold by weight or measure. Pharmacy and supermarket: batches expired or expiring within 30 days. Hardware and wholesale: what customers owe on their tabs and your best customers.",
+     "fr": "Chaque email montre aussi ce qui compte pour les types d'activité choisis dans Paramètres de l'entreprise, et un établissement qui a plusieurs types les reçoit tous. Hôtel : taux d'occupation, nuitées, prix moyen par nuitée, revenu par chambre disponible, arrivées, départs et non présentés. Lounge, restaurant et hôtel : personnes servies et dépense par personne. Restauration : cuisine contre bar, et tables, comptoir, chambres ou livraison. Boutiques et commerces : articles par vente et marge brute. Boutique de mode : les tailles et couleurs vendues. Supermarché et quincaillerie : ce qui s'est vendu au poids ou à la mesure. Pharmacie et supermarché : lots périmés ou qui périment sous 30 jours. Quincaillerie et commerce de gros : ce que vos clients vous doivent et vos meilleurs clients."
+    }
+   }
+  ]
+ }
+]
