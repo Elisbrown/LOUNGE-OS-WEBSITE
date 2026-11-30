@@ -4673,14 +4673,6 @@ body.menu-open .setup-help-pill {
   cursor: not-allowed;
 }
 
-.apply-hp {
-  position: absolute;
-  left: -9999px;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-}
-
 .apply-done {
   margin: 2.5rem 0 1rem;
   padding: 2rem;

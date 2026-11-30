@@ -841,8 +841,7 @@ def apply_form(key, lang):
     return f"""<form class="apply-form" id="apply" data-apply="{APPLY_URL}" data-lang="{lang}" data-deadline="{job['deadline']}" novalidate>
 <h2 id="apply-title">{t['title']}</h2>
 <p class="apply-deadline">{t['deadline']}: <time datetime="{job['deadline']}">{fmt_date(job['deadline'], lang)}</time></p>
-<input type="hidden" name="job" value="{key}" /><input type="hidden" name="lang" value="{lang}" />
-<div class="apply-hp" aria-hidden="true"><label for="ap-website">Website</label><input id="ap-website" name="website" tabindex="-1" autocomplete="off" /></div>
+<input type="hidden" name="job" value="{key}" /><input type="hidden" name="lang" value="{lang}" /><input type="hidden" name="elapsed" value="0" />
 <div class="apply-grid">
 {field("name", t["name"], auto="name", extra=' maxlength="120"')}
 {field("email", t["email"], "email", auto="email", extra=' maxlength="191"')}

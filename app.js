@@ -1052,6 +1052,7 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   var err = form.querySelector('.apply-error');
   var done = document.getElementById('apply-done');
   var closed = new Date(form.getAttribute('data-deadline') + 'T23:59:59+01:00') < new Date();
+  var opened = Date.now(); // the server refuses posts sent within seconds of opening (bots)
 
   function say(msg, field) {
     err.textContent = msg;
@@ -1087,6 +1088,7 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     }
     btn.disabled = true;
     btn.textContent = btn.getAttribute('data-sending');
+    form.elements.elapsed.value = String(Date.now() - opened);
     fetch(form.getAttribute('data-apply'), { method: 'POST', body: new FormData(form), mode: 'cors' })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
       .then(function (res) {
