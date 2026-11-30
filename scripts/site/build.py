@@ -267,6 +267,7 @@ MEGA = {
                 ("Company", [
                     ("info", "About", "Made by Sigalix in Cameroon", "/about/"),
                     ("message", "Contact", "Email, phone and WhatsApp", "/contact/"),
+                    ("users", "Careers", "Join the team", "/careers/"),
                     ("globe", "Français", "LoungeOS en français", "/fr/"),
                 ]),
             ], ("Talk to us on WhatsApp", "Questions before you start? We answer in English and French.", "https://wa.me/237679690703", "Chat on WhatsApp", "loungeos-help-pos-cart")),
@@ -333,6 +334,7 @@ MEGA = {
                 ("Entreprise", [
                     ("info", "À propos", "Conçu par Sigalix au Cameroun", "/about/"),
                     ("message", "Contact", "E-mail, téléphone et WhatsApp", "/contact/"),
+                    ("users", "Carrières", "Rejoignez l'équipe", "/fr/carrieres/"),
                     ("globe", "English", "LoungeOS in English", "/"),
                 ]),
             ], ("Écrivez-nous sur WhatsApp", "Une question avant de commencer ? Nous répondons en français et en anglais.", "https://wa.me/237679690703", "Discuter sur WhatsApp", "loungeos-help-fr-pos-cart")),
@@ -453,7 +455,7 @@ FOOTER = {
                            ("Cameroun (FR)", "/fr/cameroun/"), ("Côte d'Ivoire (FR)", "/fr/cote-divoire/"),
                            ("Sénégal (FR)", "/fr/senegal/")]),
             ("Resources", [("Blog", "/blog/"), ("FAQ", "/faq/"), ("Help centre", "/help/"),
-                           ("About", "/about/"),
+                           ("About", "/about/"), ("Careers", "/careers/"),
                            ("Contact", "/contact/"), ("Privacy Policy", "/privacy.html"),
                            ("Terms of Service", "/terms.html"), ("Accessibility", "/accessibility.html"),
                            ("Legal", "/legal.html")]),
@@ -481,7 +483,7 @@ FOOTER = {
                       ("Sénégal", "/fr/senegal/"), ("Cameroon (EN)", "/cameroon/"),
                       ("Nigeria (EN)", "/nigeria/"), ("Ghana (EN)", "/ghana/")]),
             ("Ressources", [("Blog", "/blog/"), ("Centre d'aide", "/fr/aide/"),
-                            ("À propos", "/about/"),
+                            ("À propos", "/about/"), ("Carrières", "/fr/carrieres/"),
                             ("Contact", "/contact/"), ("Confidentialité", "/fr/confidentialite/"),
                             ("Conditions", "/fr/conditions/"), ("Mentions légales", "/fr/mentions-legales/")]),
         ],
@@ -768,6 +770,115 @@ def page_cta_title(page):
     return None
 
 
+# ---------------------------------------------------------------- careers
+# Open roles. The job pages use `job: <key>` in their front matter (JobPosting
+# structured data) and `[[apply:<key>]]` for the application form, which posts
+# to account.loungeos.app/api/careers/apply (the same list of jobs lives in
+# loungeos-account src/lib/careers.ts). Applications are emailed to info@sigalix.com.
+APPLY_URL = "https://account.loungeos.app/api/careers/apply"
+JOBS = {
+    "business-development-lead": {
+        "title": {"en": "Business Development Lead", "fr": "Responsable du développement commercial"},
+        "posted": "2026-11-30",
+        "deadline": "2026-12-15",
+        "city": "Yaoundé",
+    },
+}
+
+APPLY_T = {
+    "en": {
+        "title": "Apply for this role", "name": "Full name", "email": "Email", "phone": "Phone or WhatsApp",
+        "city": "City", "optional": "optional",
+        "cv": "Your CV", "cv_help": "PDF or Word, up to 4 MB.",
+        "letter": "Motivation letter as a file", "letter_help": "PDF or Word, up to 3 MB, if you also have your letter as a file.",
+        "motivation": "Your motivation letter", "motivation_help": "Why this role, and what you would do in your first 3 months. At least 100 characters.",
+        "links": "2 or 3 social media pages or posts you have managed",
+        "links_help": "Links to Facebook, Instagram, TikTok or LinkedIn pages, posts or campaigns. The first one is required.",
+        "consent": 'I agree that Sigalix uses these details and files only to process my application, as described in the <a href="/privacy.html">privacy policy</a>.',
+        "send": "Send my application", "sending": "Sending…",
+        "done_title": "Application sent. Thank you!",
+        "done_text": "We have emailed you a confirmation. Shortlisted candidates are invited to an interview and a short practical test.",
+        "error": "We could not send your application. Please try again, or email it to info@sigalix.com.",
+        "deadline": "Deadline", "closed": "Applications for this role are closed.",
+    },
+    "fr": {
+        "title": "Postuler à ce poste", "name": "Nom complet", "email": "E-mail", "phone": "Téléphone ou WhatsApp",
+        "city": "Ville", "optional": "facultatif",
+        "cv": "Votre CV", "cv_help": "PDF ou Word, 4 Mo au plus.",
+        "letter": "Lettre de motivation en fichier", "letter_help": "PDF ou Word, 3 Mo au plus, si vous avez aussi votre lettre en fichier.",
+        "motivation": "Votre lettre de motivation", "motivation_help": "Pourquoi ce poste, et ce que vous feriez pendant vos 3 premiers mois. Au moins 100 caractères.",
+        "links": "2 ou 3 pages ou publications que vous avez gérées sur les réseaux sociaux",
+        "links_help": "Liens vers des pages, publications ou campagnes Facebook, Instagram, TikTok ou LinkedIn. Le premier est obligatoire.",
+        "consent": "J'accepte que Sigalix utilise ces informations et fichiers uniquement pour traiter ma candidature, comme décrit dans la <a href=\"/fr/confidentialite/\">politique de confidentialité</a>.",
+        "send": "Envoyer ma candidature", "sending": "Envoi…",
+        "done_title": "Candidature envoyée. Merci !",
+        "done_text": "Nous vous avons envoyé une confirmation par e-mail. Les candidats présélectionnés sont invités à un entretien et à un court test pratique.",
+        "error": "Nous n'avons pas pu envoyer votre candidature. Réessayez ou envoyez-la à info@sigalix.com.",
+        "deadline": "Date limite", "closed": "Les candidatures pour ce poste sont closes.",
+    },
+}
+
+
+def apply_form(key, lang):
+    if key not in JOBS:
+        raise SystemExit(f"[[apply:{key}]]: unknown job")
+    t = APPLY_T[lang]
+    job = JOBS[key]
+    opt = f' <span class="apply-opt">({t["optional"]})</span>'
+
+    def field(name, label, kind="text", req=True, auto="", extra="", help_=""):
+        a = f' autocomplete="{auto}"' if auto else ""
+        r = " required" if req else ""
+        h = f'<small id="ap-{name}-help">{help_}</small>' if help_ else ""
+        d = f' aria-describedby="ap-{name}-help"' if help_ else ""
+        return (f'<div class="apply-field"><label for="ap-{name}">{label}{"" if req else opt}</label>'
+                f'<input id="ap-{name}" name="{name}" type="{kind}"{r}{a}{d}{extra} />{h}</div>')
+
+    links = "".join(
+        f'<input id="ap-link{i}" name="link{i}" type="text" inputmode="url" autocapitalize="off" spellcheck="false" maxlength="500" placeholder="https://"'
+        f'{" required" if i == 1 else ""} aria-label="{t["links"]} {i}" aria-describedby="ap-links-help" />'
+        for i in (1, 2, 3))
+    return f"""<form class="apply-form" id="apply" data-apply="{APPLY_URL}" data-lang="{lang}" data-deadline="{job['deadline']}" novalidate>
+<h2 id="apply-title">{t['title']}</h2>
+<p class="apply-deadline">{t['deadline']}: <time datetime="{job['deadline']}">{fmt_date(job['deadline'], lang)}</time></p>
+<input type="hidden" name="job" value="{key}" /><input type="hidden" name="lang" value="{lang}" />
+<div class="apply-hp" aria-hidden="true"><label for="ap-website">Website</label><input id="ap-website" name="website" tabindex="-1" autocomplete="off" /></div>
+<div class="apply-grid">
+{field("name", t["name"], auto="name", extra=' maxlength="120"')}
+{field("email", t["email"], "email", auto="email", extra=' maxlength="191"')}
+{field("phone", t["phone"], "tel", auto="tel", extra=' maxlength="40"')}
+{field("city", t["city"], req=False, auto="address-level2", extra=' maxlength="80"')}
+</div>
+{field("cv", t["cv"], "file", extra=' accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" data-max="4194304"', help_=t["cv_help"])}
+<div class="apply-field"><label for="ap-motivation">{t['motivation']}</label><textarea id="ap-motivation" name="motivation" rows="7" required minlength="100" maxlength="6000" aria-describedby="ap-motivation-help"></textarea><small id="ap-motivation-help">{t['motivation_help']}</small></div>
+{field("letter", t["letter"], "file", req=False, extra=' accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" data-max="3145728"', help_=t["letter_help"])}
+<fieldset class="apply-field apply-links"><legend>{t['links']}</legend>{links}<small id="ap-links-help">{t['links_help']}</small></fieldset>
+<label class="apply-consent"><input type="checkbox" name="consent" value="yes" required /> <span>{t['consent']}</span></label>
+<p class="apply-error" role="alert" hidden></p>
+<button type="submit" class="btn btn-primary btn-lg" data-sending="{t['sending']}" data-error="{t['error']}" data-closed="{t['closed']}">{t['send']} {ARROW}</button>
+</form>
+<div class="apply-done" id="apply-done" role="status" tabindex="-1" hidden><h2>{t['done_title']}</h2><p>{t['done_text']}</p></div>"""
+
+
+def job_posting(page):
+    key = page["job"]
+    job = JOBS[key]
+    body = page.get("_html", "")
+    desc = body.split('<form class="apply-form"')[0].strip()
+    return {
+        "@type": "JobPosting", "@id": SITE + page["url"] + "#job",
+        "title": job["title"][page["lang"]], "description": desc,
+        "datePosted": job["posted"], "validThrough": job["deadline"] + "T23:59:59+01:00",
+        "employmentType": "FULL_TIME", "inLanguage": page["lang"],
+        "hiringOrganization": {"@type": "Organization", "name": "Sigalix", "sameAs": "https://sigalix.com",
+                               "logo": "https://sigalix.com/icon-512.png"},
+        "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": job["city"],
+                                                      "addressRegion": "Centre", "addressCountry": "CM"}},
+        "directApply": True, "url": SITE + page["url"],
+        "industry": "Software", "occupationalCategory": "Business development",
+    }
+
+
 def shortcodes(md, page, by_url):
     lang = page["lang"]
 
@@ -800,6 +911,7 @@ def shortcodes(md, page, by_url):
     md = re.sub(r"\[\[cards:(.+?)\]\]", cards, md)
     md = md.replace("[[cta]]", cta_box(lang, page_cta_title(page)))
     md = re.sub(r"\[\[include:(\w+)\]\]", lambda m: INCLUDES[m.group(1)](lang), md)
+    md = re.sub(r"\[\[apply:([\w-]+)\]\]", lambda m: apply_form(m.group(1), lang), md)
     return md
 
 
@@ -1555,6 +1667,9 @@ def build_page(page, by_url, pages):
                       "mainEntityOfPage": {"@id": SITE + url + "#webpage"},
                       "image": f"{SITE}/images/screens/{page.get('image', 'loungeos-pos-order-screen')}.webp",
                       "about": {"@id": SOFTWARE_ID}, "proficiencyLevel": "Beginner"})
+    if page.get("job"):
+        page["_html"] = body
+        graph.append(job_posting(page))
     graph.append(breadcrumb_node(url, crumbs))
     if faq:
         graph.append(faq_node(url, faq))
