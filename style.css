@@ -4556,6 +4556,11 @@ body.menu-open .setup-help-pill {
   scroll-margin-top: 90px;
 }
 
+.apply-form[hidden],
+.apply-done[hidden] {
+  display: none;
+}
+
 .prose .apply-form h2 {
   margin: 0;
 }
