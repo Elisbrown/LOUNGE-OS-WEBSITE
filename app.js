@@ -1039,3 +1039,68 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     document.body.appendChild(pill);
   }
 })();
+
+// --- Job application form (careers pages) ---
+// Sends the form, CV included, to account.loungeos.app, which emails it to
+// info@sigalix.com and sends the applicant a confirmation. Messages come from
+// the form's data attributes, so they follow the page language.
+(function () {
+  var form = document.querySelector('form[data-apply]');
+  if (!form) return;
+  var btn = form.querySelector('button[type="submit"]');
+  var label = btn.innerHTML;
+  var err = form.querySelector('.apply-error');
+  var done = document.getElementById('apply-done');
+  var closed = new Date(form.getAttribute('data-deadline') + 'T23:59:59+01:00') < new Date();
+
+  function say(msg, field) {
+    err.textContent = msg;
+    err.hidden = false;
+    var el = field && form.querySelector('[name="' + field + '"]');
+    if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); }
+  }
+  form.addEventListener('input', function (e) {
+    if (e.target.removeAttribute) e.target.removeAttribute('aria-invalid');
+  });
+  if (closed) {
+    btn.disabled = true;
+    say(btn.getAttribute('data-closed'));
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (closed) return;
+    err.hidden = true;
+    // The browser's own checks first (required fields, email, links)
+    if (!form.checkValidity()) {
+      var bad = form.querySelector(':invalid');
+      if (bad) { bad.setAttribute('aria-invalid', 'true'); bad.reportValidity(); }
+      return;
+    }
+    var files = form.querySelectorAll('input[type="file"]');
+    for (var i = 0; i < files.length; i++) {
+      var f = files[i].files && files[i].files[0];
+      if (f && f.size > Number(files[i].getAttribute('data-max'))) {
+        say(files[i].closest('.apply-field').querySelector('small').textContent, files[i].name);
+        return;
+      }
+    }
+    btn.disabled = true;
+    btn.textContent = btn.getAttribute('data-sending');
+    fetch(form.getAttribute('data-apply'), { method: 'POST', body: new FormData(form), mode: 'cors' })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.d.ok) throw res.d;
+        try { if (typeof window.gtag === 'function') window.gtag('event', 'job_application', { job: form.job.value, page_path: location.pathname }); } catch (x) {}
+        form.hidden = true;
+        done.hidden = false;
+        done.focus();
+        done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      })
+      .catch(function (d) {
+        btn.disabled = false;
+        btn.innerHTML = label;
+        say((d && d.error) || btn.getAttribute('data-error'), d && d.field);
+      });
+  });
+})();
