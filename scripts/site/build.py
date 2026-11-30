@@ -800,6 +800,23 @@ APPLY_T = {
         "done_text": "We have emailed you a confirmation. Shortlisted candidates are invited to an interview and a short practical test.",
         "error": "We could not send your application. Please try again, or email it to info@sigalix.com.",
         "deadline": "Deadline", "closed": "Applications for this role are closed.",
+        "v": {
+            "summary": "Please fix the highlighted fields below.",
+            "name": "Enter your first and last name.",
+            "email": "Enter a valid email address, like name@example.com.",
+            "phone": "Enter a phone or WhatsApp number with at least 8 digits, like +237 6XX XXX XXX.",
+            "cv": "Attach your CV.",
+            "type": "Use a PDF or Word file (.pdf, .doc or .docx).",
+            "size": "This file is too large. Keep it under {mb} MB.",
+            "motivation": "Your letter needs at least 100 characters ({n} so far).",
+            "link1": "Add a link to at least one page or post you have managed.",
+            "link": "This is not a valid link. Paste the full address, like https://facebook.com/yourpage.",
+            "same": "You have added this link already.",
+            "consent": "Tick the box to let us use your details for this application.",
+            "network": "We could not reach our server. Check your internet connection and try again.",
+            "busy": "Too many tries from your connection. Please wait an hour, or email your application to info@sigalix.com.",
+            "chars": "{n} / 100 characters minimum",
+        },
     },
     "fr": {
         "title": "Postuler à ce poste", "name": "Nom complet", "email": "E-mail", "phone": "Téléphone ou WhatsApp",
@@ -815,6 +832,23 @@ APPLY_T = {
         "done_text": "Nous vous avons envoyé une confirmation par e-mail. Les candidats présélectionnés sont invités à un entretien et à un court test pratique.",
         "error": "Nous n'avons pas pu envoyer votre candidature. Réessayez ou envoyez-la à info@sigalix.com.",
         "deadline": "Date limite", "closed": "Les candidatures pour ce poste sont closes.",
+        "v": {
+            "summary": "Veuillez corriger les champs signalés ci-dessous.",
+            "name": "Indiquez votre prénom et votre nom.",
+            "email": "Indiquez une adresse e-mail valide, par exemple nom@exemple.com.",
+            "phone": "Indiquez un numéro de téléphone ou WhatsApp d'au moins 8 chiffres, par exemple +237 6XX XXX XXX.",
+            "cv": "Joignez votre CV.",
+            "type": "Utilisez un fichier PDF ou Word (.pdf, .doc ou .docx).",
+            "size": "Ce fichier est trop lourd. Il doit faire moins de {mb} Mo.",
+            "motivation": "Votre lettre doit compter au moins 100 caractères ({n} pour l'instant).",
+            "link1": "Ajoutez le lien d'au moins une page ou publication que vous avez gérée.",
+            "link": "Ce lien n'est pas valide. Collez l'adresse complète, par exemple https://facebook.com/votrepage.",
+            "same": "Vous avez déjà ajouté ce lien.",
+            "consent": "Cochez la case pour nous permettre d'utiliser vos informations pour cette candidature.",
+            "network": "Impossible de joindre notre serveur. Vérifiez votre connexion internet et réessayez.",
+            "busy": "Trop de tentatives depuis votre connexion. Patientez une heure ou envoyez votre candidature à info@sigalix.com.",
+            "chars": "{n} / 100 caractères minimum",
+        },
     },
 }
 
@@ -838,11 +872,11 @@ def apply_form(key, lang):
         f'<input id="ap-link{i}" name="link{i}" type="text" inputmode="url" autocapitalize="off" spellcheck="false" maxlength="500" placeholder="https://"'
         f'{" required" if i == 1 else ""} aria-label="{t["links"]} {i}" aria-describedby="ap-links-help" />'
         for i in (1, 2, 3))
-    return f"""<form class="apply-form" id="apply" data-apply="{APPLY_URL}" data-lang="{lang}" data-deadline="{job['deadline']}" novalidate>
+    msgs = esc(json.dumps(t["v"], ensure_ascii=False))
+    return f"""<form class="apply-form" id="apply" data-apply="{APPLY_URL}" data-lang="{lang}" data-deadline="{job['deadline']}" data-msgs="{msgs}" novalidate>
 <h2 id="apply-title">{t['title']}</h2>
-<p class="apply-deadline">{t['deadline']}: <time datetime="{job['deadline']}">{fmt_date(job['deadline'], lang)}</time></p>
-<input type="hidden" name="job" value="{key}" /><input type="hidden" name="lang" value="{lang}" />
-<div class="apply-hp" aria-hidden="true"><label for="ap-website">Website</label><input id="ap-website" name="website" tabindex="-1" autocomplete="off" /></div>
+<p class="apply-deadline">{t['deadline']}{' :' if lang == 'fr' else ':'} <time datetime="{job['deadline']}">{fmt_date(job['deadline'], lang)}</time></p>
+<input type="hidden" name="job" value="{key}" /><input type="hidden" name="lang" value="{lang}" /><input type="hidden" name="elapsed" value="0" />
 <div class="apply-grid">
 {field("name", t["name"], auto="name", extra=' maxlength="120"')}
 {field("email", t["email"], "email", auto="email", extra=' maxlength="191"')}
