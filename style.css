@@ -4622,8 +4622,75 @@ body.menu-open .setup-help-pill {
   outline-offset: 2px;
 }
 
-.apply-field [aria-invalid="true"] {
+.apply-field [aria-invalid="true"],
+.apply-links [aria-invalid="true"] {
   border-color: #c4281c;
+  box-shadow: 0 0 0 1px #c4281c;
+}
+
+.prose .apply-form .apply-msg {
+  display: flex;
+  gap: 0.4rem;
+  align-items: flex-start;
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  font-weight: 500;
+  color: #c4281c;
+}
+
+.prose .apply-form .apply-msg[hidden] {
+  display: none;
+}
+
+.prose .apply-form .apply-msg::before {
+  content: "!";
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin-top: 0.1rem;
+  border-radius: 50%;
+  background: #c4281c;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.apply-consent .apply-msg {
+  flex-basis: 100%;
+}
+
+.apply-consent {
+  flex-wrap: wrap;
+}
+
+.apply-count {
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.apply-count.ok {
+  color: #1d7a3a;
+}
+
+.apply-field input[type="file"]::file-selector-button {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-right: 0.8rem;
+  padding: 0.45rem 1rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--text-primary);
+  color: #fff;
+  cursor: pointer;
+}
+
+.apply-field input[type="file"]::file-selector-button:hover {
+  background: #000;
 }
 
 .apply-field small {
@@ -4660,8 +4727,14 @@ body.menu-open .setup-help-pill {
   margin: 0;
   padding: 0.8rem 1rem;
   border-radius: var(--radius-sm);
-  background: #fdecea;
+  border: 1px solid rgba(196, 40, 28, 0.35);
+  background: #fdf1f0;
   color: #8a1c12;
+  font-weight: 500;
+}
+
+.prose .apply-form .apply-error[hidden] {
+  display: none;
 }
 
 .apply-form .btn {

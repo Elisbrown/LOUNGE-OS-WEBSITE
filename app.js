@@ -1025,7 +1025,8 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
 
   // Small button that is always there, just above the privacy (cookie) button
   // in the bottom-left corner. It opens the same card, even after "No thanks".
-  if (!document.querySelector('.setup-help-pill')) {
+  // Not on the careers pages: install help means nothing to job applicants
+  if (!document.querySelector('.setup-help-pill') && !/^\/(fr\/carrieres|careers)\//.test(location.pathname)) {
     var pill = document.createElement('button');
     pill.type = 'button';
     pill.className = 'setup-help-pill';
@@ -1041,28 +1042,130 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
 })();
 
 // --- Job application form (careers pages) ---
-// Sends the form, CV included, to account.loungeos.app, which emails it to
-// info@sigalix.com and sends the applicant a confirmation. Messages come from
-// the form's data attributes, so they follow the page language.
+// Checks every field as people fill it in and shows the problem under the
+// field, in the page's language (messages come from the form's data-msgs).
+// Then sends the form, CV included, to account.loungeos.app, which emails it
+// to info@sigalix.com and sends the applicant a confirmation.
 (function () {
   var form = document.querySelector('form[data-apply]');
   if (!form) return;
+  var M = {};
+  try { M = JSON.parse(form.getAttribute('data-msgs') || '{}'); } catch (e) {}
   var btn = form.querySelector('button[type="submit"]');
   var label = btn.innerHTML;
-  var err = form.querySelector('.apply-error');
+  var banner = form.querySelector('.apply-error');
   var done = document.getElementById('apply-done');
   var closed = new Date(form.getAttribute('data-deadline') + 'T23:59:59+01:00') < new Date();
   var opened = Date.now(); // the server refuses posts sent within seconds of opening (bots)
+  var touched = {};
+  var DOC = /\.(pdf|docx?)$/i;
 
-  function say(msg, field) {
-    err.textContent = msg;
-    err.hidden = false;
-    var el = field && form.querySelector('[name="' + field + '"]');
-    if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); }
+  function fmt(msg, vars) {
+    return String(msg || '').replace(/\{(\w+)\}/g, function (_, k) { return vars && vars[k] != null ? vars[k] : ''; });
   }
-  form.addEventListener('input', function (e) {
-    if (e.target.removeAttribute) e.target.removeAttribute('aria-invalid');
+  function slot(name) {
+    var id = 'ap-' + name + '-err';
+    var el = document.getElementById(id);
+    if (el) return el;
+    var input = form.elements[name];
+    if (!input) return null;
+    var box = input.closest('.apply-links') ? input : (input.closest('.apply-field') || input.closest('.apply-consent'));
+    el = document.createElement('p');
+    el.className = 'apply-msg';
+    el.id = id;
+    el.hidden = true;
+    if (box === input) input.insertAdjacentElement('afterend', el);
+    else box.appendChild(el);
+    var by = (input.getAttribute('aria-describedby') || '').split(' ').filter(Boolean);
+    if (by.indexOf(id) < 0) input.setAttribute('aria-describedby', by.concat(id).join(' '));
+    return el;
+  }
+  function mark(name, msg) {
+    var input = form.elements[name];
+    var el = slot(name);
+    if (!input || !el) return;
+    if (msg) {
+      el.textContent = msg;
+      el.hidden = false;
+      input.setAttribute('aria-invalid', 'true');
+    } else {
+      el.hidden = true;
+      el.textContent = '';
+      input.removeAttribute('aria-invalid');
+    }
+  }
+  function val(name) { return (form.elements[name] && form.elements[name].value || '').trim(); }
+  function link(v) {
+    if (!v) return '';
+    if (!/^https?:\/\//i.test(v)) v = 'https://' + v;
+    try {
+      var u = new URL(v);
+      if (!/^https?:$/.test(u.protocol) || !/^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/i.test(u.hostname) || u.username || u.password) return null;
+      return u.href;
+    } catch (e) { return null; }
+  }
+  function fileErr(name, required) {
+    var input = form.elements[name];
+    var f = input && input.files && input.files[0];
+    if (!f) return required ? M.cv : '';
+    if (!DOC.test(f.name)) return M.type;
+    var max = Number(input.getAttribute('data-max'));
+    if (f.size > max) return fmt(M.size, { mb: Math.round(max / 1048576) });
+    if (!f.size) return M.cv;
+    return '';
+  }
+  var CHECKS = {
+    name: function () { var v = val('name'); return v.length >= 3 && /\p{L}/u.test(v) && /\S\s+\S/.test(v) ? '' : M.name; },
+    email: function () { return /^[^\s@<>"(),;:]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/i.test(val('email')) ? '' : M.email; },
+    phone: function () { var v = val('phone'); return /^[+\d\s().-]+$/.test(v) && v.replace(/\D/g, '').length >= 8 && v.replace(/\D/g, '').length <= 15 ? '' : M.phone; },
+    city: function () { return ''; },
+    cv: function () { return fileErr('cv', true); },
+    letter: function () { return fileErr('letter', false); },
+    motivation: function () { var n = val('motivation').length; return n >= 100 ? '' : fmt(M.motivation, { n: n }); },
+    link1: function () { var v = val('link1'); if (!v) return M.link1; return link(v) ? '' : M.link; },
+    link2: function () { var v = val('link2'); if (!v) return ''; var l = link(v); if (!l) return M.link; return l === link(val('link1')) ? M.same : ''; },
+    link3: function () { var v = val('link3'); if (!v) return ''; var l = link(v); if (!l) return M.link; return (l === link(val('link1')) || l === link(val('link2'))) ? M.same : ''; },
+    consent: function () { return form.elements.consent.checked ? '' : M.consent; }
+  };
+  function check(name) { var msg = CHECKS[name](); mark(name, msg); return !msg; }
+
+  // Character count under the letter
+  var mot = form.elements.motivation;
+  var count = document.createElement('span');
+  count.className = 'apply-count';
+  count.setAttribute('aria-hidden', 'true');
+  mot.closest('.apply-field').querySelector('small').appendChild(count);
+  function recount() {
+    var n = mot.value.trim().length;
+    count.textContent = ' ' + fmt(M.chars, { n: n });
+    count.classList.toggle('ok', n >= 100);
+  }
+  recount();
+
+  Object.keys(CHECKS).forEach(function (name) {
+    var input = form.elements[name];
+    if (!input) return;
+    var kind = input.type === 'file' || input.type === 'checkbox' ? 'change' : 'blur';
+    input.addEventListener(kind, function () {
+      if (input.type !== 'file' && input.type !== 'checkbox' && !val(name) && !touched[name]) return;
+      touched[name] = true;
+      check(name);
+    });
+    input.addEventListener('input', function () {
+      if (name === 'motivation') recount();
+      if (touched[name]) check(name); // clears the message as soon as it is fixed
+      if (/^link/.test(name)) ['link1', 'link2', 'link3'].forEach(function (n) { if (n !== name && touched[n]) check(n); });
+    });
   });
+  // Tidy a link when leaving the field: add https:// if missing
+  ['link1', 'link2', 'link3'].forEach(function (n) {
+    form.elements[n].addEventListener('blur', function () {
+      var l = link(val(n));
+      if (l) form.elements[n].value = l;
+    });
+  });
+
+  function say(msg) { banner.textContent = msg; banner.hidden = !msg; }
   if (closed) {
     btn.disabled = true;
     say(btn.getAttribute('data-closed'));
@@ -1071,38 +1174,47 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (closed) return;
-    err.hidden = true;
-    // The browser's own checks first (required fields, email, links)
-    if (!form.checkValidity()) {
-      var bad = form.querySelector(':invalid');
-      if (bad) { bad.setAttribute('aria-invalid', 'true'); bad.reportValidity(); }
+    say('');
+    var first = null;
+    Object.keys(CHECKS).forEach(function (name) {
+      touched[name] = true;
+      if (!check(name) && !first) first = form.elements[name];
+    });
+    if (first) {
+      say(M.summary);
+      first.focus();
       return;
     }
-    var files = form.querySelectorAll('input[type="file"]');
-    for (var i = 0; i < files.length; i++) {
-      var f = files[i].files && files[i].files[0];
-      if (f && f.size > Number(files[i].getAttribute('data-max'))) {
-        say(files[i].closest('.apply-field').querySelector('small').textContent, files[i].name);
-        return;
-      }
-    }
+    ['link1', 'link2', 'link3'].forEach(function (n) { var l = link(val(n)); if (l) form.elements[n].value = l; });
     btn.disabled = true;
     btn.textContent = btn.getAttribute('data-sending');
     form.elements.elapsed.value = String(Date.now() - opened);
     fetch(form.getAttribute('data-apply'), { method: 'POST', body: new FormData(form), mode: 'cors' })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, status: r.status, d: d }; });
+      }, function () { return { ok: false, status: 0, d: { error: M.network } }; })
       .then(function (res) {
-        if (!res.ok || !res.d.ok) throw res.d;
-        try { if (typeof window.gtag === 'function') window.gtag('event', 'job_application', { job: form.job.value, page_path: location.pathname }); } catch (x) {}
+        if (!res.ok || !res.d.ok) throw res;
+        try { if (typeof window.gtag === 'function') window.gtag('event', 'job_application', { job: form.elements.job.value, page_path: location.pathname }); } catch (x) {}
         form.hidden = true;
         done.hidden = false;
         done.focus();
         done.scrollIntoView({ behavior: 'smooth', block: 'center' });
       })
-      .catch(function (d) {
+      .catch(function (res) {
         btn.disabled = false;
         btn.innerHTML = label;
-        say((d && d.error) || btn.getAttribute('data-error'), d && d.field);
+        var d = (res && res.d) || {};
+        var msg = res && res.status === 429 ? M.busy : d.error || btn.getAttribute('data-error');
+        var field = d.field && form.elements[d.field] ? d.field : null;
+        if (field) {
+          mark(field, msg);
+          say(M.summary);
+          form.elements[field].focus();
+        } else {
+          say(msg);
+          banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
       });
   });
 })();
