@@ -14,3 +14,9 @@
 - Hub pages /solutions/ and /fr/solutions/; business-type tiles on the homepage, French homepage and pricing pages; Solutions menu and footer list every type.
 - Each type page has a SoftwareApplication node with an audience and that type's offers. Prices come from the admin panel: live in the browser (app.js), and copied daily into scripts/site/prices.json by the SEO refresh Action (sync_prices.py), which rebuilds the pages when a price changes.
 - /fr/logiciel-gestion-bar-lounge/ now pairs with /lounge-pos/ (was /bar-pos/).
+
+## 2026-12-02: launch film on the home pages
+- The home page hero now plays the launch film instead of the device mockup: English film (youtu.be/1qPBLQ_GUu8) on / and every machine-translated language, French film (youtu.be/BTLibNgS078) on /fr/. Up to 1100px wide on desktop, full width on phones.
+- Lazy "facade": the page loads only a local poster (images/video/launch-poster*.webp, a frame from the film, 28 KB on phones). The player loads from youtube-nocookie.com only after the visitor presses play, so no YouTube scripts or cookies on page load. Without JavaScript the poster links to the film on YouTube.
+- VideoObject structured data on both pages (name, description, duration, upload date, thumbnail, embed URL) for video results in search. GA4 event video_play when someone starts the film.
+- Film data lives once in scripts/site/build.py (VIDEOS); the English hero and its schema are filled between the hero-video and video-ld markers in index.html, the French page takes `video: true` in its front matter.

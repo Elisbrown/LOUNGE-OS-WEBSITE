@@ -8,6 +8,7 @@ h1: "Le logiciel de caisse et de gestion pour tous les commerces"
 label: "LoungeOS · Logiciel de caisse et de gestion"
 lead: "Restaurants, bars, lounges, cafés, boîtes de nuit, hôtels, boutiques et supermarchés : encaissez, envoyez les commandes en cuisine et au bar, suivez vos stocks et vos dépenses, et tenez vos comptes. Dans le navigateur ou avec les applications Windows, Mac et Android ; sur Windows et Mac, la vente continue même sans internet."
 image: loungeos-tableau-de-bord-francais
+video: true
 image_alt: "Tableau de bord LoungeOS en français avec chiffre d'affaires en FCFA, commandes et tables actives"
 card_title: "LoungeOS en français"
 alternates:

@@ -103,6 +103,59 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
+# ---------------------------------------------------------------- launch film
+# One YouTube film per language: French pages get the French cut, every
+# other page (English and the machine-translated languages) the English one.
+# The hero shows a local poster and only loads the player from
+# youtube-nocookie.com when the visitor presses play (app.js, "video facade").
+VIDEOS = {
+    "en": {"id": "1qPBLQ_GUu8", "seconds": 175, "uploaded": "2026-11-15",
+           "name": "Meet LoungeOS: The POS That Runs Your Whole Business",
+           "description": ("Paper notebooks, lost orders, stock you can't count, and nobody knows who still owes "
+                           "what. LoungeOS puts your sales, stock, kitchen and reports in one app, on any phone, "
+                           "tablet or computer, even offline."),
+           "title": "Meet LoungeOS", "cta": "Watch the film", "play": "Play the LoungeOS film"},
+    "fr": {"id": "BTLibNgS078", "seconds": 164, "uploaded": "2026-11-15",
+           "name": "Découvrez LoungeOS : la caisse qui gère toute votre entreprise",
+           "description": ("Des cahiers, des commandes perdues, un stock impossible à compter, et personne ne sait "
+                           "qui doit encore quoi. LoungeOS réunit vos ventes, votre stock, votre cuisine et vos "
+                           "rapports dans une seule appli, sur téléphone, tablette ou ordinateur, même hors ligne."),
+           "title": "Découvrez LoungeOS", "cta": "Voir le film", "play": "Lancer le film LoungeOS"},
+}
+VIDEO_POSTER = "/images/video/launch-poster"
+PLAY_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+             '<path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.9-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z" '
+             'fill="currentColor"/></svg>')
+
+
+def video_html(lang):
+    v = VIDEOS["fr" if lang == "fr" else "en"]
+    m, sec = divmod(v["seconds"], 60)
+    length = f"{m}:{sec:02d}"
+    spoken = f"{m} min {sec:02d} s"
+    return (f'<div class="hero-video">'
+            f'<a class="video-facade" href="https://www.youtube.com/watch?v={v["id"]}" data-yt="{v["id"]}" '
+            f'data-title="{esc(v["name"])}" aria-label="{esc(v["play"])} ({spoken})">'
+            f'<img src="{VIDEO_POSTER}.webp" srcset="{VIDEO_POSTER}-800.webp 800w, {VIDEO_POSTER}.webp 1600w" '
+            f'sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="900" alt="" '
+            f'fetchpriority="high" decoding="async" />'
+            f'<span class="video-play">{PLAY_ICON}</span>'
+            f'<span class="video-caption" aria-hidden="true"><strong>{esc(v["title"])}</strong>'
+            f'<span>{esc(v["cta"])} · {length}</span></span>'
+            f'</a></div>')
+
+
+def video_ld(lang, page_url):
+    v = VIDEOS["fr" if lang == "fr" else "en"]
+    return {"@type": "VideoObject", "@id": page_url + "#video", "name": v["name"],
+            "description": v["description"], "inLanguage": lang,
+            "thumbnailUrl": [SITE + VIDEO_POSTER + ".webp", f"https://i.ytimg.com/vi/{v['id']}/maxresdefault.jpg"],
+            "uploadDate": v["uploaded"], "duration": f"PT{v['seconds'] // 60}M{v['seconds'] % 60}S",
+            "embedUrl": f"https://www.youtube-nocookie.com/embed/{v['id']}",
+            "contentUrl": f"https://www.youtube.com/watch?v={v['id']}",
+            "publisher": {"@id": SITE + "/#organization"}}
+
+
 # ---------------------------------------------------------------- data
 def with_version(text):
     """{{version}} -> the latest release, wrapped so app.js can refresh it live.
@@ -1610,7 +1663,9 @@ def hero_html(page, crumbs, minutes=None):
         <p class="trust-line">{t['trust']}</p>
         <p class="help-line">{t['setup_help']} {SUPPORT_LINK}</p>""" if not page.get("no_hero_cta") else ""
         media = ""
-        if page.get("image") and not page.get("no_hero_image"):
+        if page.get("video"):
+            media = video_html(lang)
+        elif page.get("image") and not page.get("no_hero_image"):
             media = f'<div class="page-hero-media">{img_tag(page["image"], page.get("image_alt", page["h1"]), hero=True, sizes="(max-width: 1100px) 100vw, 1100px")}</div>'
     return f"""      <header class="page-hero">
         {bc}
@@ -1680,6 +1735,8 @@ def build_page(page, by_url, pages):
         pnode["about"] = {"@id": SITE + url + "#app"}
         graph.append(industry_graph(page))
     graph.append(pnode)
+    if page.get("video"):
+        graph.append(video_ld(lang, SITE + url))
     if page["type"] == "blog":
         img = f"{SITE}/images/screens/{page.get('image', 'loungeos-pos-order-screen')}.webp"
         art = {"@type": "BlogPosting", "@id": SITE + url + "#article", "headline": page["h1"],
@@ -1926,6 +1983,14 @@ def main():
     h = open(home, encoding="utf-8").read()
     h2 = re.sub(r"(<!-- type-tiles:start -->).*?(\s*<!-- type-tiles:end -->)",
                 lambda m: m.group(1) + "\n" + type_tiles("en") + m.group(2), h, flags=re.S)
+    # ... the English launch film in the hero, and its structured data
+    h2 = re.sub(r"(<!-- hero-video:start -->).*?(<!-- hero-video:end -->)",
+                lambda m: m.group(1) + "\n        " + video_html("en") + "\n        " + m.group(2), h2, flags=re.S)
+    h2 = re.sub(r"(<!-- video-ld:start -->).*?(<!-- video-ld:end -->)",
+                lambda m: m.group(1) + '\n    <script type="application/ld+json">\n'
+                + json.dumps(dict({"@context": "https://schema.org"}, **video_ld("en", SITE + "/")),
+                             ensure_ascii=False, indent=2)
+                + "\n    </script>\n    " + m.group(2), h2, flags=re.S)
     # ... and the latest release's version
     h2 = re.sub(r'("softwareVersion":\s*")[^"]*(")', lambda m: m.group(1) + APP_VERSION + m.group(2), h2)
     h2 = re.sub(r"(<span data-app-version>)[^<]*(</span>)", lambda m: m.group(1) + APP_VERSION + m.group(2), h2)

@@ -1218,3 +1218,43 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
       });
   });
 })();
+
+/* ---------- 10. LAUNCH FILM (video facade) ----------
+   The hero shows a local poster. Only when the visitor presses play is the
+   YouTube player loaded, from the privacy-enhanced youtube-nocookie.com
+   domain, so no YouTube code or cookies load with the page. Without
+   JavaScript the link simply opens the film on YouTube. */
+(function () {
+  var facades = document.querySelectorAll('.video-facade[data-yt]');
+  if (!facades.length) return;
+  var warmed = false;
+  function warm() {
+    if (warmed) return;
+    warmed = true;
+    ['https://www.youtube-nocookie.com', 'https://i.ytimg.com'].forEach(function (u) {
+      var l = document.createElement('link');
+      l.rel = 'preconnect';
+      l.href = u;
+      document.head.appendChild(l);
+    });
+  }
+  Array.prototype.forEach.call(facades, function (a) {
+    var id = a.getAttribute('data-yt');
+    if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+    a.addEventListener('pointerenter', warm, { once: true });
+    a.addEventListener('focus', warm, { once: true });
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button > 0) return;
+      e.preventDefault();
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&hl=' + (document.documentElement.lang === 'fr' ? 'fr' : 'en');
+      f.title = a.getAttribute('data-title') || 'LoungeOS';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      a.parentNode.replaceChild(f, a);
+      f.focus();
+      try { if (typeof window.gtag === 'function') window.gtag('event', 'video_play', { video_id: id, page_path: location.pathname }); } catch (x) {}
+    });
+  });
+})();
