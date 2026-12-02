@@ -139,7 +139,8 @@ def video_html(lang):
             f'<img src="{VIDEO_POSTER}.webp" srcset="{VIDEO_POSTER}-800.webp 800w, {VIDEO_POSTER}.webp 1600w" '
             f'sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="900" alt="" '
             f'fetchpriority="high" decoding="async" />'
-            f'<span class="video-play">{PLAY_ICON}</span>'
+            f'<span class="video-play" aria-hidden="true"><span class="video-ripple"></span>'
+            f'<span class="video-ripple"></span><span class="video-play-core">{PLAY_ICON}</span></span>'
             f'<span class="video-caption" aria-hidden="true"><strong>{esc(v["title"])}</strong>'
             f'<span>{esc(v["cta"])} · {length}</span></span>'
             f'</a></div>')
