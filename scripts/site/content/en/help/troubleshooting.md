@@ -6,7 +6,7 @@ order: 4
 title: "LoungeOS Troubleshooting: Printing, Sign-in, Sync, Install"
 description: "Fixes for common LoungeOS problems: receipts not printing, forgotten PIN, till not syncing, install warnings on Windows, Mac and Android, kitchen routing."
 h1: "Troubleshooting"
-lead: "The problems owners ask about most, and what to do. Still stuck? WhatsApp +237 679 690 703."
+lead: "The problems owners ask about most, and what to do. Still stuck? WhatsApp +237 689 699 688."
 card_title: "Troubleshooting"
 card_desc: "Printing, PINs, sync, install warnings, kitchen routing, and how to reach support."
 image: loungeos-help-knowledge-base
@@ -93,7 +93,7 @@ Either the subscription ended (pay in your account and it opens within a minute)
 
 ## Contact support
 
-- WhatsApp or call: **+237 679 690 703**
+- WhatsApp or call: **+237 689 699 688**
 - Email: **support@loungeos.app**
 - In the app: **Help**, **Support** to open a ticket.
 

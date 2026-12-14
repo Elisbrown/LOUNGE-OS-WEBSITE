@@ -54,7 +54,7 @@ related:
 </div>
 </div>
 
-<p class="dl-note">14-day free trial, no payment up front. Need help installing? <a href="https://wa.me/237679690703" target="_blank" rel="noopener">WhatsApp +237 679 690 703</a>, in English or French.</p>
+<p class="dl-note">14-day free trial, no payment up front. Need help installing? <a href="https://wa.me/237689699688" target="_blank" rel="noopener">WhatsApp +237 689 699 688</a>, in English or French.</p>
 
 ## Get started in three steps
 

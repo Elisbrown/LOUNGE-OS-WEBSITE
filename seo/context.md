@@ -18,7 +18,7 @@ Ship mode: PR for review (owner merges; main deploys to loungeos.app on Hostinge
 - Shipped in 2.0.7 to 2.0.9 (Nov 2026): barcode scanning, split bills (item, equal shares, amounts), move orders, guests per order, Pay later customer tabs, cash drawer open, kitchen/bar tickets printing only changes, manager approval or PIN for cancels/refunds/reopen/price changes, daily sales report, photo search (free images), English/French documents. [project notes loungeos-documents-2-0-8, loungeos-till-2-0-7]
 - Not supported: weighed items, expiry dates and batches, hotel rooms/bookings/charge to room. [LoungeOS business-types.ts; project notes loungeos-feature-gaps]
 - Payment methods are the business's own (cash, MTN MoMo, Orange Money, card...). LoungeOS records them; it does not process POS payments. [project notes]
-- Contacts: info@sigalix.com, +237 689 699 688 (sales); support@loungeos.app, +237 679 690 703 (support); billing@sigalix.com. [content/en/core/contact.md]
+- Contacts: info@sigalix.com, +237 689 699 688 (sales); support@loungeos.app, +237 689 699 688 (support); billing@sigalix.com. [content/en/core/contact.md]
 
 ## Competitors (first pass, 2026-11-11, from web search)
 

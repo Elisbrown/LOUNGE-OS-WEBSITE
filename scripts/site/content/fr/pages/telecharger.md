@@ -55,7 +55,7 @@ related:
 </div>
 </div>
 
-<p class="dl-note">Essai gratuit de 14 jours, sans rien payer à l'avance. Besoin d'aide pour installer ? <a href="https://wa.me/237679690703" target="_blank" rel="noopener">WhatsApp +237 679 690 703</a>, en français ou en anglais.</p>
+<p class="dl-note">Essai gratuit de 14 jours, sans rien payer à l'avance. Besoin d'aide pour installer ? <a href="https://wa.me/237689699688" target="_blank" rel="noopener">WhatsApp +237 689 699 688</a>, en français ou en anglais.</p>
 
 ## Démarrer en trois étapes
 

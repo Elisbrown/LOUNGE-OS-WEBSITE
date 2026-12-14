@@ -76,7 +76,7 @@ Vous payez sur [account.loungeos.app](https://account.loungeos.app) par MTN Mobi
 
 ### Pouvez-vous m'aider à installer LoungeOS à Douala ou Yaoundé ?
 
-La plupart des établissements installent LoungeOS eux-mêmes : créez votre compte, répondez à l'assistant de configuration, puis installez l'application Windows ou Mac depuis la [page Télécharger](/fr/telecharger/) et connectez-vous avec le même compte. Pour de l'aide, contactez l'assistance à [support@loungeos.app](mailto:support@loungeos.app) ou au +237 679 690 703. Pour une démonstration, écrivez à [info@sigalix.com](mailto:info@sigalix.com) ou appelez le +237 689 699 688.
+La plupart des établissements installent LoungeOS eux-mêmes : créez votre compte, répondez à l'assistant de configuration, puis installez l'application Windows ou Mac depuis la [page Télécharger](/fr/telecharger/) et connectez-vous avec le même compte. Pour de l'aide, contactez l'assistance à [support@loungeos.app](mailto:support@loungeos.app) ou au +237 689 699 688. Pour une démonstration, écrivez à [info@sigalix.com](mailto:info@sigalix.com) ou appelez le +237 689 699 688.
 
 ### Faut-il la fibre pour utiliser LoungeOS ?
 

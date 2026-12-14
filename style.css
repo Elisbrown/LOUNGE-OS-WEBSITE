@@ -4598,6 +4598,7 @@ body.menu-open .setup-help-pill {
 }
 
 .apply-field input,
+.apply-field select,
 .apply-field textarea {
   width: 100%;
   font: inherit;
@@ -4621,6 +4622,7 @@ body.menu-open .setup-help-pill {
 }
 
 .apply-field input:focus-visible,
+.apply-field select:focus-visible,
 .apply-field textarea:focus-visible,
 .apply-consent input:focus-visible {
   outline: 2px solid var(--accent-blue);
@@ -4858,4 +4860,19 @@ body.menu-open .setup-help-pill {
   .video-facade:hover .video-play { transform: translate(-50%, -50%); }
   .video-ripple { animation: none; transform: scale(1.3); opacity: 0.5; }
   .video-ripple + .video-ripple { display: none; }
+}
+
+/* Contact form (contact pages): same look as the careers form */
+.contact-form {
+  margin-top: 1rem;
+}
+
+.apply-field select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 2.4rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23555' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+  cursor: pointer;
 }

@@ -49,7 +49,7 @@ LoungeOS is made by [Sigalix](https://sigalix.com), a custom software company, a
 | Headquarters | Cameroon |
 | Languages | English, French |
 | Pricing | 14-day free trial with Business features, then plans from US$10 / 6,000 FCFA a month. See [pricing](/pricing/) |
-| Support | support@loungeos.app · +237 679 690 703 |
+| Support | support@loungeos.app · +237 689 699 688 |
 | Sales and other questions | info@sigalix.com · +237 689 699 688 |
 | Billing | billing@sigalix.com |
 

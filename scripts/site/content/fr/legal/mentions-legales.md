@@ -21,7 +21,7 @@ LoungeOS et loungeos.app sont édités par **Sigalix**, société de développem
 - Numéro d'identifiant unique (NIU) : P040315994194C
 - Site : [sigalix.com](https://sigalix.com)
 - E-mail : [info@sigalix.com](mailto:info@sigalix.com) (général et juridique), [billing@sigalix.com](mailto:billing@sigalix.com) (facturation), [support@loungeos.app](mailto:support@loungeos.app) (assistance)
-- Téléphone et WhatsApp : +237 679 690 703
+- Téléphone et WhatsApp : +237 689 699 688
 
 ## Hébergement
 

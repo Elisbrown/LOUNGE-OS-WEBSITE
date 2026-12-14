@@ -87,7 +87,7 @@ No. The Windows and Mac apps keep selling without internet and sync automaticall
 
 ### Can you help me set up LoungeOS in Douala or Yaoundé?
 
-Most businesses set up LoungeOS themselves: create your account, answer the setup wizard, then install the Windows or Mac app from the [download page](/download/) and sign in with the same account. For help, contact support at [support@loungeos.app](mailto:support@loungeos.app) or +237 679 690 703. For a demo, write to [info@sigalix.com](mailto:info@sigalix.com) or call +237 689 699 688.
+Most businesses set up LoungeOS themselves: create your account, answer the setup wizard, then install the Windows or Mac app from the [download page](/download/) and sign in with the same account. For help, contact support at [support@loungeos.app](mailto:support@loungeos.app) or +237 689 699 688. For a demo, write to [info@sigalix.com](mailto:info@sigalix.com) or call +237 689 699 688.
 
 ### Is LoungeOS suitable for a snack-bar or cabaret?
 

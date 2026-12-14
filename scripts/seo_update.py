@@ -295,7 +295,7 @@ Key facts:
 - Offline: a Windows or Mac till keeps selling without internet and syncs automatically when it is back online. After 7 days without syncing it becomes read-only until it reconnects, with a warning during the last 2 days. Read-only means past orders, reports, printing and exports still work, but no new sales or edits. When a subscription ends, LoungeOS becomes read-only until it is renewed. Nothing is ever deleted.
 - Pricing: every plan starts with a 14-day free trial with Business features and no payment up front. Starter US$10/month (6,000 FCFA): 2 users, 2 devices, POS, tables, kitchen and bar screens, inventory, customer tabs, receipts, daily reports. Business US$25/month (15,000 FCFA): 5 users, 5 devices, adds expenses, accounting, weekly and monthly reports, QR code table ordering. Pro US$50/month (30,000 FCFA): unlimited users, 10+ devices, several branches with an all-branches overview, priority support. Shifts and cash control on Business and Pro; payroll and payslips on Pro. Coming soon: email alerts. Paying yearly gives 2 months free: US$100, US$250 or US$500 a year (60,000, 150,000 or 300,000 FCFA). Visitors in Cameroon see FCFA; everyone else sees US$. Payment by Mobile Money (MTN, Orange), card or PayPal at https://account.loungeos.app, charged in FCFA.
 - Not included today: integrated card processing, delivery-platform integrations, hotel PMS folio posting, e-invoicing/fiscal device connections.
-- Contact: info@sigalix.com (inquiries), billing@sigalix.com (billing), support@loungeos.app, +237 679 690 703.
+- Contact: info@sigalix.com (inquiries), billing@sigalix.com (billing), support@loungeos.app, +237 689 699 688.
 """
 
 

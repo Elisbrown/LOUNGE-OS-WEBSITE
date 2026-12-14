@@ -58,7 +58,7 @@ LoungeOS is point of sale and management software developed in Cameroon by Sigal
 - **Through cuts:** the Windows and Mac tills keep every function (orders, kitchen and bar screens, payments, refunds, customer tabs, stock) and sync when the connection is back. Staff phones can keep ordering over the venue's Wi-Fi.
 - **Money:** Cash, MTN Mobile Money, Orange Money and card ready, each able to require the transaction reference; two methods on one bill; [customer tabs](/features/customer-tabs/) for credit.
 - **Control:** manager PIN for cancellations, refunds and price changes, and an activity log.
-- **Price:** 6,000, 15,000 or 30,000 FCFA a month, 14-day free trial, paid by mobile money or card. Support on WhatsApp at +237 679 690 703.
+- **Price:** 6,000, 15,000 or 30,000 FCFA a month, 14-day free trial, paid by mobile money or card. Support on WhatsApp at +237 689 699 688.
 - **Also:** [QR table ordering](/features/qr-code-ordering/), [branches](/features/multi-branch/), accounting, and an [Android app](/features/mobile-app/) with notifications.
 
 **Limits:** no iPhone app yet (iPhone uses the web app), no integrated card processing, and no weighed items for supermarkets yet.

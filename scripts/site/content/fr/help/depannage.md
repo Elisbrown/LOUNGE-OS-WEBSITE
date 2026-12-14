@@ -7,7 +7,7 @@ order: 4
 title: "Dépannage LoungeOS : impression, connexion, synchronisation"
 description: "Solutions aux problèmes courants de LoungeOS : reçus qui ne s'impriment pas, code PIN oublié, caisse non synchronisée, installation."
 h1: "Dépannage"
-lead: "Les problèmes que les gérants nous signalent le plus, et quoi faire. Toujours bloqué ? WhatsApp +237 679 690 703."
+lead: "Les problèmes que les gérants nous signalent le plus, et quoi faire. Toujours bloqué ? WhatsApp +237 689 699 688."
 card_title: "Dépannage"
 card_desc: "Impression, codes PIN, synchronisation, installation, écrans cuisine, support."
 image: loungeos-help-fr-knowledge-base
@@ -94,7 +94,7 @@ Soit l'abonnement a pris fin (payez dans votre compte et tout se rouvre en moins
 
 ## Contacter le support
 
-- WhatsApp ou appel : **+237 679 690 703**
+- WhatsApp ou appel : **+237 689 699 688**
 - E-mail : **support@loungeos.app**
 - Dans l'application : **Aide**, **Support** pour ouvrir un ticket.
 
