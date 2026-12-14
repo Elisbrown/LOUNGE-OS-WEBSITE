@@ -895,6 +895,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loungeos.app/help/split-move-notes-guests/"/>
   </url>
   <url>
+    <loc>https://loungeos.app/fr/aide/rapports-des-ventes-par-email/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loungeos.app/help/sales-report-emails/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loungeos.app/fr/aide/rapports-des-ventes-par-email/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loungeos.app/help/sales-report-emails/"/>
+  </url>
+  <url>
     <loc>https://loungeos.app/fr/aide/sauvegardes-et-donnees/</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://loungeos.app/help/backups-and-your-data/"/>
@@ -1791,6 +1798,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://loungeos.app/help/qr-table-ordering/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://loungeos.app/fr/aide/commande-qr-code-table/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loungeos.app/help/qr-table-ordering/"/>
+  </url>
+  <url>
+    <loc>https://loungeos.app/help/sales-report-emails/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loungeos.app/help/sales-report-emails/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loungeos.app/fr/aide/rapports-des-ventes-par-email/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loungeos.app/help/sales-report-emails/"/>
   </url>
   <url>
     <loc>https://loungeos.app/help/split-move-notes-guests/</loc>

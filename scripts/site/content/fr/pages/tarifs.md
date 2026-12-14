@@ -55,6 +55,7 @@ Les applications Windows et Mac gardent aussi les données de l'entreprise sur l
 | [Comptes clients (payer plus tard)](/fr/fonctionnalites/ventes-a-credit/) | ✓ | ✓ | ✓ |
 | [Application Android](/fr/fonctionnalites/application-mobile/) avec notifications | ✓ | ✓ | ✓ |
 | Rapports journaliers | ✓ | ✓ | ✓ |
+| [Rapport des ventes du jour par e-mail](/fr/aide/rapports-des-ventes-par-email/) | ✓ | ✓ | ✓ |
 | Dépenses et comptabilité | | ✓ | ✓ |
 | Rapports hebdomadaires et mensuels | | ✓ | ✓ |
 | [Commande par QR code à table](/fr/fonctionnalites/commande-qr-code/) | | ✓ | ✓ |
@@ -63,7 +64,7 @@ Les applications Windows et Mac gardent aussi les données de l'entreprise sur l
 | Support prioritaire | | | ✓ |
 | Services et contrôle de caisse | | ✓ | ✓ |
 | Paie et bulletins de paie | | | ✓ |
-| Alertes par e-mail | | ✓ | ✓ |
+| [Rapports des ventes de la semaine et du mois par e-mail](/fr/aide/rapports-des-ventes-par-email/) | | ✓ | ✓ |
 
 Business est la formule la plus choisie. L'essai gratuit vous donne les fonctionnalités Business pendant 14 jours : vous voyez quelle formule vous convient avant de payer.
 

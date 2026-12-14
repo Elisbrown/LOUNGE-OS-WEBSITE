@@ -55,6 +55,7 @@ The Windows and Mac apps also keep the business's data on the computer, keep sel
 | [Customer tabs (pay later)](/features/customer-tabs/) | ✓ | ✓ | ✓ |
 | [Android phone app](/features/mobile-app/) with notifications | ✓ | ✓ | ✓ |
 | Daily reports | ✓ | ✓ | ✓ |
+| [Daily sales report email](/help/sales-report-emails/) | ✓ | ✓ | ✓ |
 | [Expenses and accounting](/features/restaurant-accounting/) | | ✓ | ✓ |
 | Weekly and monthly reports | | ✓ | ✓ |
 | [QR code table ordering](/features/qr-code-ordering/) | | ✓ | ✓ |
@@ -63,7 +64,7 @@ The Windows and Mac apps also keep the business's data on the computer, keep sel
 | Priority support | | | ✓ |
 | Shifts and cash control | | ✓ | ✓ |
 | Payroll and payslips | | | ✓ |
-| Email alerts | | ✓ | ✓ |
+| [Weekly and monthly sales report emails](/help/sales-report-emails/) | | ✓ | ✓ |
 
 Business is the most popular plan. The free trial gives you Business features for 14 days, so you can see which plan you need before you pay.
 

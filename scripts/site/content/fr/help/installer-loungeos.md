@@ -61,11 +61,13 @@ Si le compte n'a encore ni formule ni essai, la caisse affiche **Choose a plan t
 Ensuite, la caisse demande qui se connecte dessus.
 
 - **Un nouveau commerce** (vous n'avez pas encore de commerce en ligne) : tapez le nom du commerce, **votre numéro de mobile** (indicatif du pays d'abord, puis le numéro), votre nom, votre e-mail et un **code PIN** de 4 à 6 chiffres. Appuyez sur **Commencer avec LoungeOS**.
-- **Votre commerce est déjà en ligne** : la caisse le retrouve et vous choisissez seulement votre code PIN de caisse.
+- **Votre commerce est déjà en ligne** : la caisse le retrouve avec son nom, son logo, son adresse et ses réglages, et vous choisissez seulement votre code PIN de caisse. Si quelqu'un a déjà choisi un code PIN sur la caisse avant sa synchronisation, la caisse prend quand même votre commerce en ligne et garde ce code.
 
 [[figure:loungeos-help-fr-till-setup|Configurer cette caisse : nom du commerce, numéro de mobile avec indicatif, nom, e-mail et code PIN|Le code PIN sert à vous connecter sur cette caisse. Oublié ? Choisissez-en un nouveau dans votre compte LoungeOS.]]
 
 Ensuite, chaque personne se connecte sur la caisse en touchant son nom et en tapant son code PIN. Voir [Ajouter votre équipe](/fr/aide/ajouter-votre-equipe/).
+
+Le nom, le logo, l'adresse et le téléphone de votre commerce se renseignent une fois en ligne, dans **Paramètres de l'entreprise**, **Général**, et chaque caisse les affiche. Modifiez-les en ligne ou sur une caisse : les autres les reçoivent à leur prochaine synchronisation. Une caisse qui avait déjà ses propres ventes les met en ligne et prend le nom, le logo et l'adresse du web.
 
 Si la caisse affiche **Connecter cette caisse**, elle a trouvé un commerce sur la caisse et un autre en ligne. Choisissez **Mettre l'entreprise de cette caisse en ligne** pour garder les données de la caisse, ou utilisez le commerce en ligne sur cette caisse pour remplacer ses données. Seul un propriétaire ou un responsable peut le faire.
 
