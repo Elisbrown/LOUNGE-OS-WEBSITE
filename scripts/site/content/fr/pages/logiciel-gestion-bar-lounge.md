@@ -83,7 +83,7 @@ Oui : ajoutez la chicha comme article du menu (par parfum ou par taille avec les
 
 ### Le logiciel fonctionne-t-il si internet coupe pendant une soirée ?
 
-Oui, avec l'application Windows ou Mac. La caisse continue de vendre, l'écran bar et les téléphones restent reliés par votre Wi-Fi, et tout se synchronise au retour de la connexion. Après 7 jours sans synchronisation, la caisse passe en lecture seule jusqu'à ce qu'elle se reconnecte.
+Oui, avec l'application Windows ou Mac. La caisse continue de vendre, l'écran bar et les téléphones restent reliés par votre Wi-Fi, et tout se synchronise au retour de la connexion, sans limite de durée hors ligne.
 
 ### Combien coûte LoungeOS pour un bar ?
 

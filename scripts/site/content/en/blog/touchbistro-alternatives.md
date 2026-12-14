@@ -48,7 +48,7 @@ On [TouchBistro's pricing page](https://www.touchbistro.com/pricing/) in Novembe
 - **Floor plans and tables**, orders taken on any phone or tablet at the table.
 - **Kitchen and bar screens** routed by category, in every plan.
 - **Split bills, customer tabs, discounts with rules**, and manager approval for cancels and refunds.
-- **Offline selling** on Windows and Mac tills for up to 7 days.
+- **Offline selling** on Windows and Mac tills, with no time limit.
 - **Stock, expenses and accounting** in the same system.
 - **English and French**, any currency, your own payment methods.
 

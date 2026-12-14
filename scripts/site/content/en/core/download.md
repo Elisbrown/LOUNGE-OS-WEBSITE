@@ -54,7 +54,7 @@ related:
 </div>
 </div>
 
-<p class="dl-note">14-day free trial, no payment up front. Need help installing? <a href="https://wa.me/237679690703" target="_blank" rel="noopener">WhatsApp +237 679 690 703</a>, in English or French.</p>
+<p class="dl-note">14-day free trial, no payment up front. Need help installing? <a href="https://wa.me/237689699688" target="_blank" rel="noopener">WhatsApp +237 689 699 688</a>, in English or French.</p>
 
 ## Get started in three steps
 
@@ -79,7 +79,7 @@ If Windows SmartScreen warns you, choose *More info*, then *Run anyway*. Only do
 
 1. **Which file?** In the Apple menu, open **About This Mac**. **Chip** Apple M1 or later: Apple Silicon. **Processor** Intel: Intel Mac.
 2. Open the **.dmg** and drag **LoungeOS** into **Applications**.
-3. The first time, macOS may refuse to open it because the app is not yet notarised. Open **System Settings > Privacy & Security** and click **Open Anyway**.
+3. The first time, macOS may refuse to open it because the app is not notarised by Apple. Open **System Settings > Privacy & Security** and click **Open Anyway**.
 
 </details>
 
@@ -116,7 +116,7 @@ Tip: give the computer a fixed IP address in your router so it never changes. An
 | **Android** | Android 7.0 or later | Keeps taking orders, sends them later |
 | **Web app** | Any modern browser | Keeps taking orders once opened, sends them later |
 
-Receipts print on 58 mm and 80 mm thermal printers, or as PDF. A tablet or phone keeps selling offline only for the person already signed in. After 7 days without syncing, a device becomes read-only until it reconnects. Nothing is ever deleted: your data also has a copy in the cloud with a daily backup. More on [offline POS](/features/offline-pos/) and the [POS hardware guide](/blog/restaurant-pos-hardware-guide/).
+Receipts print on 58 mm and 80 mm thermal printers, or as PDF. A tablet or phone keeps selling offline only for the person already signed in. The Windows and Mac apps keep working fully offline for as long as needed, with no time limit. Nothing is ever deleted: your data also has a copy in the cloud with a daily backup. More on [offline POS](/features/offline-pos/) and the [POS hardware guide](/blog/restaurant-pos-hardware-guide/).
 
 ## Frequently asked questions
 

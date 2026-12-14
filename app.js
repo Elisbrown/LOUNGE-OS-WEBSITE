@@ -887,7 +887,7 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     : 'Hello, I would like to know more about LoungeOS. (Page: ' + location.pathname + ')';
   var a = document.createElement('a');
   a.className = 'wa-float';
-  a.href = 'https://wa.me/237679690703?text=' + encodeURIComponent(text);
+  a.href = 'https://wa.me/237689699688?text=' + encodeURIComponent(text);
   a.target = '_blank';
   a.rel = 'noopener';
   a.setAttribute('aria-label', fr ? 'Discuter avec nous sur WhatsApp' : 'Chat with us on WhatsApp');
@@ -904,6 +904,8 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
   }
   function where(a) {
+    var tracked = a.closest('[data-track]');
+    if (tracked) return tracked.getAttribute('data-track');
     var box = a.closest('section[id], nav, footer, header');
     if (!box) return 'page';
     return box.id || box.tagName.toLowerCase();
@@ -931,6 +933,101 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   }, true);
 })();
 
+// --- Article engagement tracking ---
+// On blog articles (the <article data-article> wrapper), sends Google Analytics
+// events and Microsoft Clarity tags so each guide's reading can be measured:
+// scroll depth (25/50/75/90), table of contents clicks, links to other guides,
+// call-to-action views, FAQ section views and time spent reading. Every event
+// carries article, article_lang and article_category. Clarity gets the same
+// as custom tags and events. Both only run once the visitor has given consent,
+// as the cookie banner decides what loads.
+(function () {
+  var art = document.querySelector('article[data-article]');
+  if (!art) return;
+  var info = {
+    article: art.getAttribute('data-article'),
+    article_lang: art.getAttribute('data-lang') || document.documentElement.lang || '',
+    article_category: art.getAttribute('data-category') || ''
+  };
+  function send(name, extra) {
+    var params = Object.assign({ page_path: location.pathname }, info, extra || {});
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
+    try { if (typeof window.clarity === 'function') window.clarity('event', name); } catch (e) {}
+  }
+  try {
+    if (typeof window.clarity === 'function') {
+      window.clarity('set', 'article', info.article);
+      window.clarity('set', 'article_lang', info.article_lang);
+      if (info.article_category) window.clarity('set', 'article_category', info.article_category);
+    }
+  } catch (e) {}
+
+  // Scroll depth, measured on the article itself, each mark sent once
+  var marks = [25, 50, 75, 90], sent = {};
+  function depth() {
+    var r = art.getBoundingClientRect();
+    var seen = Math.min(r.height, Math.max(0, window.innerHeight - r.top));
+    var pct = r.height > 0 ? Math.round(seen / r.height * 100) : 0;
+    marks.forEach(function (m) {
+      if (pct >= m && !sent[m]) { sent[m] = 1; send('article_scroll', { percent_scrolled: m }); }
+    });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return; ticking = true;
+    setTimeout(function () { ticking = false; depth(); }, 250);
+  }, { passive: true });
+  depth();
+
+  // Clicks inside the article and the related guides below it
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var text = (a.textContent || '').trim().slice(0, 60);
+    if (a.closest('[data-track="toc"]')) {
+      send('toc_click', { section: href.replace('#', ''), link_text: text });
+    } else if (a.closest('[data-track="related"]')) {
+      send('related_click', { link_url: href, link_text: text });
+    } else if (a.closest('[data-track="cta"]')) {
+      send('article_cta_click', { link_url: href, link_text: text });
+    } else if (art.contains(a) && href.charAt(0) === '/') {
+      send('internal_link_click', { link_url: href, link_text: text });
+    } else if (art.contains(a) && /^https?:/.test(href)) {
+      send('outbound_click', { link_url: href, link_text: text });
+    }
+  }, true);
+  document.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (d && d.matches && d.matches('[data-track="toc"]')) send('toc_toggle', { open: d.open ? 'yes' : 'no' });
+  }, true);
+
+  // Things coming into view: the call to action box and the FAQ section
+  if ('IntersectionObserver' in window) {
+    var faq = document.getElementById('frequently-asked-questions') || document.getElementById('questions-frequentes');
+    var watch = [].slice.call(document.querySelectorAll('[data-track="cta"], [data-track="related"]'));
+    if (faq) { faq.setAttribute('data-track', 'faq'); watch.push(faq); }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        io.unobserve(en.target);
+        send(en.target.getAttribute('data-track') + '_view');
+      });
+    }, { threshold: 0.5 });
+    watch.forEach(function (el) { io.observe(el); });
+  }
+
+  // Time spent reading: 30s, 60s, 120s and 300s with the tab visible
+  var active = 0, steps = [30, 60, 120, 300], done = {};
+  setInterval(function () {
+    if (document.visibilityState !== 'visible') return;
+    active += 5;
+    steps.forEach(function (s) {
+      if (active >= s && !done[s]) { done[s] = 1; send('article_read_time', { seconds: s }); }
+    });
+  }, 5000);
+})();
+
 // --- Setup help after a download ---
 // When someone downloads an app, the download starts as usual and a card offers
 // help with installing and setting up: a big WhatsApp button, or "No thanks".
@@ -939,19 +1036,19 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   var fr = (document.documentElement.lang || '').slice(0, 2) === 'fr';
   var T = fr ? {
     title: "Besoin d'aide pour installer ou configurer LoungeOS ?",
-    body: "Écrivez-nous sur WhatsApp au +237 679 690 703 ou appelez le même numéro. Nous vous aidons en français et en anglais : installation des applications, assistant de configuration, menu ou produits, imprimantes et comptes du personnel.",
+    body: "Écrivez-nous sur WhatsApp au +237 689 699 688 ou appelez le même numéro. Nous vous aidons en français et en anglais : installation des applications, assistant de configuration, menu ou produits, imprimantes et comptes du personnel.",
     yes: "J'ai besoin d'aide pour installer et configurer",
     no: "Non merci, je m'en occupe",
-    call: "Ou appelez le +237 679 690 703",
+    call: "Ou appelez le +237 689 699 688",
     close: 'Fermer',
     pill: "Besoin d'aide pour l'installation ?",
     msg: function (p) { return "Bonjour, je viens de télécharger LoungeOS" + (p ? ' pour ' + p : '') + " et j'ai besoin d'aide pour l'installer et le configurer pour mon commerce."; }
   } : {
     title: 'Need help installing or setting up LoungeOS?',
-    body: 'Message us on WhatsApp +237 679 690 703 or call the same number. We help in English and French with installing the apps, the setup wizard, your menu or products, printers and staff accounts.',
+    body: 'Message us on WhatsApp +237 689 699 688 or call the same number. We help in English and French with installing the apps, the setup wizard, your menu or products, printers and staff accounts.',
     yes: 'I need help installing and configuring',
     no: "No thanks, I've got it covered",
-    call: 'Or call +237 679 690 703',
+    call: 'Or call +237 689 699 688',
     close: 'Close',
     pill: 'Need help installing?',
     msg: function (p) { return 'Hello, I just downloaded LoungeOS' + (p ? ' for ' + p : '') + ' and I need help installing and setting it up for my business.'; }
@@ -983,13 +1080,13 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     card.setAttribute('role', 'dialog');
     card.setAttribute('aria-live', 'polite');
     card.setAttribute('aria-labelledby', 'setupHelpTitle');
-    var wa = 'https://wa.me/237679690703?text=' + encodeURIComponent(T.msg(platform));
+    var wa = 'https://wa.me/237689699688?text=' + encodeURIComponent(T.msg(platform));
     card.innerHTML =
       '<button type="button" class="setup-help-close" aria-label="' + T.close + '">&times;</button>' +
       '<p class="setup-help-title" id="setupHelpTitle"></p>' +
       '<p class="setup-help-body"></p>' +
       '<a class="setup-help-yes" target="_blank" rel="noopener"></a>' +
-      '<a class="setup-help-call" href="tel:+237679690703"></a>' +
+      '<a class="setup-help-call" href="tel:+237689699688"></a>' +
       '<button type="button" class="setup-help-no"></button>';
     card.querySelector('.setup-help-title').textContent = T.title;
     card.querySelector('.setup-help-body').textContent = T.body;

@@ -62,7 +62,7 @@ Transparence : nous éditons LoungeOS. Nous disons clairement ce qu'il fait pour
 - **Stock F&B** avec mouvements, fournisseurs et alertes.
 - **Dépenses et comptabilité** de la partie restauration.
 
-**Bientôt :** le ménage des chambres sur l'application mobile. Chambres, réservations et facturation sur la chambre sont arrivées avec la version 2.3.0.
+**Également inclus :** le ménage des chambres sur le téléphone, où chaque agent de ménage voit ses chambres du jour. Chambres, réservations et facturation sur la chambre sont arrivées avec la version 2.3.0.
 
 Voir [LoungeOS pour les hôtels](/fr/logiciel-gestion-hotel/) et [les tarifs](/fr/tarifs/).
 

@@ -36,4 +36,4 @@ alternates:
 
 ## Questions
 
-Pour toute question sur un poste, appelez ou écrivez sur WhatsApp au [+237 679 690 703](https://wa.me/237679690703), ou écrivez à [info@sigalix.com](mailto:info@sigalix.com). LoungeOS est conçu par [Sigalix](https://sigalix.com/fr/careers/), où vous trouverez aussi les autres postes et stages de l'entreprise.
+Pour toute question sur un poste, appelez ou écrivez sur WhatsApp au [+237 689 699 688](https://wa.me/237689699688), ou écrivez à [info@sigalix.com](mailto:info@sigalix.com). LoungeOS est conçu par [Sigalix](https://sigalix.com/fr/careers/), où vous trouverez aussi les autres postes et stages de l'entreprise.

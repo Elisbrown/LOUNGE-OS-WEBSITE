@@ -63,7 +63,7 @@ The Windows and Mac apps also keep the business's data on the computer, keep sel
 | Priority support | | | ✓ |
 | Shifts and cash control | | ✓ | ✓ |
 | Payroll and payslips | | | ✓ |
-| Email alerts | | Coming soon | Coming soon |
+| Email alerts | | ✓ | ✓ |
 
 Business is the most popular plan. The free trial gives you Business features for 14 days, so you can see which plan you need before you pay.
 

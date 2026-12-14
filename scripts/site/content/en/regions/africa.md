@@ -25,7 +25,7 @@ LoungeOS is **point of sale and management software developed in Cameroon** and 
 
 ### 1. Keep working through outages
 
-Power cuts and internet outages are routine in many African cities. A cloud POS that depends on a connection either stops or switches to a limited offline mode. The LoungeOS Windows and Mac apps keep your business's data on the computer, so the till keeps selling without internet for up to 7 days and syncs automatically when the connection comes back. Keep the computer and router powered with a UPS, an inverter or a laptop battery. See [offline POS](/features/offline-pos/).
+Power cuts and internet outages are routine in many African cities. A cloud POS that depends on a connection either stops or switches to a limited offline mode. The LoungeOS Windows and Mac apps keep your business's data on the computer, so the till keeps working fully offline for as long as needed and syncs automatically when the connection comes back. Keep the computer and router powered with a UPS, an inverter or a laptop battery. See [offline POS](/features/offline-pos/).
 
 ### 2. Handle mobile money properly
 
@@ -50,7 +50,7 @@ LoungeOS also works in **Gabon, Congo, Chad, the Central African Republic and Eq
 
 ## A note on e-invoicing and fiscal devices
 
-Several African tax authorities now require electronic invoicing or certified fiscal devices for some or all businesses. Examples include Kenya's eTIMS, Rwanda's EBM and Tanzania's EFD. LoungeOS does not currently connect to these systems. If your country requires certified invoicing, check with your tax adviser how it fits alongside your POS before you subscribe. Tell us at [info@sigalix.com](mailto:info@sigalix.com) which integration you need, because country demand decides what we build next.
+Several African tax authorities now require electronic invoicing or certified fiscal devices for some or all businesses. Examples include Kenya's eTIMS, Rwanda's EBM and Tanzania's EFD. LoungeOS does not connect to these systems. If your country requires certified invoicing, check with your tax adviser how it fits alongside your POS before you subscribe. Tell us at [info@sigalix.com](mailto:info@sigalix.com) which integration you need, because country demand decides what we build next.
 
 ## Pricing
 

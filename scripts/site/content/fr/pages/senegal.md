@@ -66,7 +66,7 @@ Oui. L'application est disponible en français et en anglais.
 
 ### Faut-il une connexion internet permanente ?
 
-Non, avec les applications Windows et Mac : la caisse continue de vendre sans internet et se synchronise au retour de la connexion. Après 7 jours sans synchronisation, elle passe en lecture seule jusqu'à ce qu'elle se reconnecte ; un avertissement s'affiche pendant les 2 derniers jours. L'application web et l'application Android ont besoin d'internet.
+Non, avec les applications Windows et Mac : la caisse continue de vendre sans internet et se synchronise au retour de la connexion. Elle fonctionne entièrement hors ligne aussi longtemps que nécessaire, sans limite de durée. L'application web et l'application Android ont besoin d'internet.
 
 ### Combien de caisses et de téléphones puis-je utiliser ?
 

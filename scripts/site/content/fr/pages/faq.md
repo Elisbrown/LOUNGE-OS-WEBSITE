@@ -46,7 +46,7 @@ Oui, pour Android 7.0 ou plus récent. L'application Android a besoin d'une conn
 
 ### LoungeOS fonctionne-t-il sans internet ?
 
-Oui, avec les applications Windows et Mac. Elles gardent les données de votre établissement sur l'ordinateur, continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion. Après 7 jours sans synchronisation, la caisse passe en lecture seule jusqu'à ce qu'elle se reconnecte ; un avertissement s'affiche pendant les 2 derniers jours. En lecture seule, les commandes passées, les rapports, l'impression et les exports fonctionnent toujours, mais vous ne pouvez plus faire de nouvelles ventes ni de modifications. L'application web et l'application Android ont besoin d'internet.
+Oui, avec les applications Windows et Mac. Elles gardent les données de votre établissement sur l'ordinateur, continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion. Il n'y a aucune limite de durée : elles fonctionnent entièrement hors ligne aussi longtemps que nécessaire. L'application web et l'application Android ont besoin d'internet.
 
 ### Quel matériel faut-il ?
 
@@ -98,7 +98,7 @@ Oui. Chaque formule commence par un essai gratuit de 14 jours avec les fonctionn
 
 ### Quelle est la différence entre les formules ?
 
-Starter couvre la caisse, les tables, les écrans cuisine et bar, les stocks, les comptes clients, les reçus et les rapports journaliers pour 2 utilisateurs sur 2 appareils. Business ajoute les dépenses, la comptabilité, les rapports hebdomadaires et mensuels, la commande par QR code et les services avec contrôle de caisse, pour 5 utilisateurs sur 5 appareils. Pro offre des utilisateurs illimités, 10 appareils et plus, plusieurs sites avec une vue d'ensemble, la paie avec bulletins de paie, et un support prioritaire. Les alertes par e-mail arrivent bientôt.
+Starter couvre la caisse, les tables, les écrans cuisine et bar, les stocks, les comptes clients, les reçus et les rapports journaliers pour 2 utilisateurs sur 2 appareils. Business ajoute les dépenses, la comptabilité, les rapports hebdomadaires et mensuels, la commande par QR code et les services avec contrôle de caisse, pour 5 utilisateurs sur 5 appareils. Pro offre des utilisateurs illimités, 10 appareils et plus, plusieurs sites avec une vue d'ensemble, la paie avec bulletins de paie, et un support prioritaire. Les alertes par e-mail sont incluses dans Business et Pro.
 
 ### Comment payer ?
 

@@ -21,7 +21,7 @@ LoungeOS and loungeos.app are published by **Sigalix**, a custom software compan
 - Taxpayer number (NIU): P040315994194C
 - Website: [sigalix.com](https://sigalix.com)
 - Email: [info@sigalix.com](mailto:info@sigalix.com) (general and legal), [billing@sigalix.com](mailto:billing@sigalix.com) (billing), [support@loungeos.app](mailto:support@loungeos.app) (support)
-- Phone and WhatsApp: +237 679 690 703
+- Phone and WhatsApp: +237 689 699 688
 
 ## Hosting
 

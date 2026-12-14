@@ -52,7 +52,7 @@ Disclosure: we make LoungeOS, one of the alternatives below.
 - **Prints on standard thermal printers**, 58 mm or 80 mm, or as PDF.
 - **Any payment provider:** card on any terminal, cash, transfer and mobile money, all recorded and reconciled.
 - **Tables, kitchen and bar screens, staff roles, stock and accounting** in one system.
-- **Keeps selling offline** on Windows and Mac for up to 7 days.
+- **Keeps selling offline** on Windows and Mac, with no time limit.
 
 From US$10 a month, with a 14-day free trial. [See pricing](/pricing/) and our [hardware guide](/blog/restaurant-pos-hardware-guide/).
 

@@ -26,7 +26,7 @@ LoungeOS est un **logiciel de caisse et de gestion développé au Cameroun**, ut
 
 ### 1. Fonctionner pendant les coupures
 
-Les coupures de courant et d'internet sont fréquentes dans beaucoup de villes africaines. Un logiciel cloud s'arrête ou passe en mode dégradé. Les applications Windows et Mac de LoungeOS gardent les données de votre établissement sur l'ordinateur : la caisse continue de vendre sans internet jusqu'à 7 jours et se synchronise automatiquement au retour de la connexion. Gardez l'ordinateur et le routeur alimentés (onduleur, batterie d'ordinateur portable) et le service continue. Voir la page [Télécharger](/fr/telecharger/).
+Les coupures de courant et d'internet sont fréquentes dans beaucoup de villes africaines. Un logiciel cloud s'arrête ou passe en mode dégradé. Les applications Windows et Mac de LoungeOS gardent les données de votre établissement sur l'ordinateur : la caisse fonctionne entièrement hors ligne aussi longtemps que nécessaire et se synchronise automatiquement au retour de la connexion. Gardez l'ordinateur et le routeur alimentés (onduleur, batterie d'ordinateur portable) et le service continue. Voir la page [Télécharger](/fr/telecharger/).
 
 ### 2. Gérer correctement le Mobile Money
 
@@ -51,7 +51,7 @@ Toute devise absente peut être ajoutée comme devise personnalisée. Vous crée
 
 ## Un mot sur la facturation électronique
 
-Plusieurs administrations fiscales africaines imposent désormais la facture électronique ou des dispositifs fiscaux certifiés à certaines entreprises. LoungeOS n'est pas encore connecté à ces systèmes. Vérifiez vos obligations avec votre conseiller fiscal, et dites-nous à [info@sigalix.com](mailto:info@sigalix.com) quelle intégration vous serait utile.
+Plusieurs administrations fiscales africaines imposent désormais la facture électronique ou des dispositifs fiscaux certifiés à certaines entreprises. LoungeOS n'est pas connecté à ces systèmes. Vérifiez vos obligations avec votre conseiller fiscal, et dites-nous à [info@sigalix.com](mailto:info@sigalix.com) quelle intégration vous serait utile.
 
 ## Tarifs
 

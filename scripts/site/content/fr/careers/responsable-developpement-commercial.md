@@ -26,7 +26,7 @@ no_cta: true
   <p><strong>Date limite</strong><span>15 décembre 2026</span></p>
 </div>
 
-<p class="job-jump"><a href="#apply" class="btn btn-primary btn-lg">Postuler</a> <a href="https://wa.me/237679690703" class="btn btn-secondary btn-lg">Une question ? WhatsApp</a></p>
+<p class="job-jump"><a href="#apply" class="btn btn-primary btn-lg">Postuler</a> <a href="https://wa.me/237689699688" class="btn btn-secondary btn-lg">Une question ? WhatsApp</a></p>
 
 ## Qui sommes-nous
 
@@ -105,6 +105,6 @@ Les 3 premiers mois constituent une période d'essai. La confirmation dépend de
 
 Remplissez le formulaire ci-dessous avec votre CV, une courte lettre de motivation et 2 ou 3 liens vers des pages ou publications que vous avez gérées sur les réseaux sociaux. La date limite est le **15 décembre 2026**. Les candidats présélectionnés seront invités à un entretien et à un court test pratique.
 
-Vous pouvez aussi envoyer votre candidature à [info@sigalix.com](mailto:info@sigalix.com) avec l'objet « Business Development Lead, LoungeOS ». Pour toute question sur le poste, appelez ou écrivez sur WhatsApp au [+237 679 690 703](https://wa.me/237679690703).
+Vous pouvez aussi envoyer votre candidature à [info@sigalix.com](mailto:info@sigalix.com) avec l'objet « Business Development Lead, LoungeOS ». Pour toute question sur le poste, appelez ou écrivez sur WhatsApp au [+237 689 699 688](https://wa.me/237689699688).
 
 [[apply:business-development-lead]]

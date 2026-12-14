@@ -22,7 +22,7 @@ alternates:
 takeaways:
   - "**Loyverse** est gratuit pour la caisse de base, avec des modules payants par magasin : 7 US$ (historique), 25 US$ (gestion des employés) et 25 US$ (stock avancé) par mois en novembre 2026."
   - "**LoungeOS**, c'est un prix mensuel en FCFA (6 000, 15 000 ou 30 000) qui inclut rôles du personnel, stock, tables, écrans cuisine et bar et comptes clients ; comptabilité et commande QR dès la formule Business."
-  - "Hors ligne, Loyverse continue de vendre mais bloque les remboursements et masque le stock. Les caisses Windows et Mac de LoungeOS gardent toutes leurs fonctions jusqu'à 7 jours."
+  - "Hors ligne, Loyverse continue de vendre mais bloque les remboursements et masque le stock. Les caisses Windows et Mac de LoungeOS gardent toutes leurs fonctions hors ligne, sans limite de durée."
   - "Loyverse pour un comptoir unique avec un internet stable et un ou deux employés. LoungeOS pour le service à table, un bar et une cuisine séparés, plusieurs employés et des coupures fréquentes."
 related:
   - /fr/blog/meilleur-logiciel-caisse-cameroun/
@@ -49,7 +49,7 @@ Transparence : nous faisons LoungeOS. Quand Loyverse est le meilleur choix, nous
 | Historique complet des ventes | Module payant : 7 US$/mois par magasin | Inclus |
 | Tables et salles | Tickets ouverts et tickets prédéfinis | Salles, tables avec état, secteurs des serveurs, partage par article, déplacer, fusionner |
 | Écrans cuisine et bar | Application d'écran cuisine | Écrans cuisine et bar séparés, selon la catégorie |
-| Vente sans internet | Continue ; remboursements bloqués, stock masqué ([aide Loyverse](https://help.loyverse.com/help/offline-work-of-pos)) | Caisses Windows et Mac complètes jusqu'à 7 jours, puis synchronisation |
+| Vente sans internet | Continue ; remboursements bloqués, stock masqué ([aide Loyverse](https://help.loyverse.com/help/offline-work-of-pos)) | Caisses Windows et Mac complètes, sans limite de durée, puis synchronisation |
 | Mobile money | Moyens de paiement personnalisés | MTN MoMo et Orange Money prêts, avec la référence de transaction |
 | Crédit client | Liste de clients et programme de fidélité | Comptes clients (payer plus tard) avec soldes et paiements partiels |
 | Commande QR à table | Non intégrée | Formules Business et Pro |
@@ -69,7 +69,7 @@ Si la base gratuite vous suffit, Loyverse gagne sur le prix. Si vous avez besoin
 
 Loyverse fonctionne depuis le cloud et laisse l'appareil vendre quand la connexion tombe. Son propre centre d'aide liste ce qui s'arrête : remboursements, nouveaux clients, niveaux de stock et alertes, terminaux de carte intégrés, et le back-office jusqu'à la synchronisation.
 
-Les applications Windows et Mac de LoungeOS gardent une copie complète du commerce sur l'ordinateur de caisse. Pendant une coupure, l'équipe continue de commander, la cuisine et le bar reçoivent leurs bons, paiements, remboursements, crédits et stock fonctionnent, et tout se synchronise au retour d'internet. Une caisse non synchronisée depuis 7 jours passe en lecture seule jusqu'à sa prochaine connexion.
+Les applications Windows et Mac de LoungeOS gardent une copie complète du commerce sur l'ordinateur de caisse. Pendant une coupure, l'équipe continue de commander, la cuisine et le bar reçoivent leurs bons, paiements, remboursements, crédits et stock fonctionnent, et tout se synchronise au retour d'internet. Il n'y a aucune limite de durée hors ligne.
 
 ## Tables, bar et cuisine
 

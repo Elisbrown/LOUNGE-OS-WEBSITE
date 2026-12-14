@@ -20,7 +20,7 @@ alternates:
   fr: /fr/blog/logiciel-gestion-commerce-de-gros-guide/
 takeaways:
   - "Wholesalers need customer credit with part payments, stock in cartons and packs, several depots in one view, and accounting."
-  - "**LoungeOS** covers credit, stock, depots, mobile money and accounting from US$10 a month. Units and packs on one product, price tiers and invoices and delivery notes are coming soon."
+  - "**LoungeOS** covers credit, stock, depots, mobile money and accounting from US$10 a month, with units, packs and cartons on one product."
   - "**Odoo** and **ERPNext** suit distributors that need full purchasing, invoicing and delivery workflows today; **Zoho Inventory** handles stock without a till."
 related:
   - /wholesale-pos/
@@ -44,7 +44,7 @@ Disclosure: we make LoungeOS. We say where another product fits better.
 
 | | Best for | Customer credit | Invoices and delivery notes | Price |
 |---|---|---|---|---|
-| **LoungeOS** | Wholesalers selling at a counter and on credit | Yes, with part payments | Coming soon | US$10, 25 or 50 a month |
+| **LoungeOS** | Wholesalers selling at a counter and on credit | Yes, with part payments | No, printed or PDF receipts | US$10, 25 or 50 a month |
 | **Odoo** | Distributors wanting a full ERP | Yes | Yes | Licence plus integrator |
 | **ERPNext** | Technical teams, open source ERP | Yes | Yes | Free to self-host, or hosted plans |
 | **Zoho Inventory** | Stock and orders only | Through invoices | Yes | US$29 to 249 a month, no till |
@@ -57,7 +57,7 @@ Disclosure: we make LoungeOS. We say where another product fits better.
 - **Cash, mobile money and transfers**, split payments.
 - **Expenses and double-entry accounting** on Business and Pro.
 
-**Coming soon:** units and packs on one product (bottle, pack or carton), price tiers and customer groups, quotes, invoices and delivery notes.
+**Also included:** units and packs on one product (bottle, pack or carton), with one stock count. **Not included:** price tiers and customer groups, quotes, invoices and delivery notes.
 
 See [LoungeOS for wholesalers](/wholesale-pos/) and [pricing](/pricing/).
 

@@ -27,7 +27,7 @@ alternates:
   <p><strong>Apply by</strong><span>15 December 2026</span></p>
 </div>
 
-<p class="job-jump"><a href="#apply" class="btn btn-primary btn-lg">Apply now</a> <a href="https://wa.me/237679690703" class="btn btn-secondary btn-lg">Questions? WhatsApp us</a></p>
+<p class="job-jump"><a href="#apply" class="btn btn-primary btn-lg">Apply now</a> <a href="https://wa.me/237689699688" class="btn btn-secondary btn-lg">Questions? WhatsApp us</a></p>
 
 ## About us
 
@@ -106,6 +106,6 @@ The first 3 months are a probation period. Confirmation depends on your results 
 
 Fill in the form below with your CV, a short motivation letter and 2 or 3 links to social media pages or posts you have managed. The deadline is **15 December 2026**. Shortlisted candidates will be invited for an interview and a short practical test.
 
-You can also email your application to [info@sigalix.com](mailto:info@sigalix.com) with the subject "Business Development Lead, LoungeOS". For questions about the role, call or WhatsApp [+237 679 690 703](https://wa.me/237679690703).
+You can also email your application to [info@sigalix.com](mailto:info@sigalix.com) with the subject "Business Development Lead, LoungeOS". For questions about the role, call or WhatsApp [+237 689 699 688](https://wa.me/237689699688).
 
 [[apply:business-development-lead]]

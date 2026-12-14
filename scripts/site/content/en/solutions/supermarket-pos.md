@@ -60,7 +60,7 @@ Each shop is a branch with its own stock and team. The Pro plan shows all branch
 
 [[cta]]
 
-## What LoungeOS does not do yet
+## What LoungeOS does not do
 
 LoungeOS does not run automatic promotions or happy-hour prices, and it does not print shelf labels. It reads the labels your scale prints but does not connect to the scale itself. If one of these is a must on day one, [tell us](/contact/) before you choose.
 

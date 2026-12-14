@@ -54,7 +54,7 @@ Each staff member has their own account and PIN. Cancels, refunds and price chan
 
 [[cta]]
 
-## What LoungeOS does not do yet
+## What LoungeOS does not do
 
 LoungeOS is a point of sale and stock tool: it does not check prescriptions or drug interactions and does not replace the records your regulator asks you to keep.
 

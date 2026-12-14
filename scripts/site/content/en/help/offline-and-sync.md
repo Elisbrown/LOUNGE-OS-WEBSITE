@@ -4,11 +4,11 @@ type: help
 section: "Account, data and troubleshooting"
 order: 1
 title: "Selling Offline and Sync in LoungeOS (Power and Internet Cuts)"
-description: "How the LoungeOS Windows and Mac tills keep selling without internet, sync when it returns, what the sync status means, and the 7-day offline limit."
+description: "How the LoungeOS Windows and Mac tills keep selling without internet, sync when it returns, what the sync status means, and why there is no offline time limit."
 h1: "Selling offline and sync"
 lead: "The Windows and Mac tills keep everything on the computer and sell through internet cuts. When the connection comes back, they sync on their own."
 card_title: "Selling offline and sync"
-card_desc: "What works offline, the sync status, Sync now, the 7-day limit."
+card_desc: "What works offline, the sync status, Sync now, no time limit."
 image: loungeos-help-pos-cart
 published: 2026-11-12
 modified: 2026-11-12
@@ -49,11 +49,11 @@ The cloud icon at the top of the till tells you where you stand:
 
 Press **Sync now** to send right away after the connection comes back. You never need to press it during normal service.
 
-## The 7-day limit
+## No time limit offline
 
-A till that has not synced for 7 days becomes read-only: you can look at everything, but you can't record new sales until it reconnects. Connecting once, even through a phone hotspot for a minute, is enough to reset it. Nothing is ever deleted.
+A Windows or Mac till keeps working fully offline for as long as needed. There is no countdown: it keeps recording sales, stock and payments, and sends everything when the connection is back. Connecting once, even through a phone hotspot for a minute, is enough to sync. Nothing is ever deleted.
 
-The same read-only mode applies when a subscription ends, until it is renewed.
+LoungeOS only becomes read-only when a subscription ends, until it is renewed. That is about billing, not about being offline.
 
 ## Power cuts
 

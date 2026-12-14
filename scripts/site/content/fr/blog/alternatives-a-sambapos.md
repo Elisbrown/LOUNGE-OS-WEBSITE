@@ -22,7 +22,7 @@ alternates:
 takeaways:
   - "SambaPOS V5 Pro fonctionne en local et ne dépend pas d'internet. L'installation et les licences passent en général par des revendeurs, et les prix ne sont pas publiés sur son site."
   - "La contrepartie, c'est la maintenance : un PC Windows qui sert de serveur, les sauvegardes, les mises à jour et des règles que seul votre installateur comprend."
-  - "**LoungeOS** garde l'avantage hors ligne (les caisses Windows et Mac vendent jusqu'à 7 jours sans internet) et ajoute une copie dans le cloud, des sauvegardes quotidiennes et un assistant de configuration, dès 10 US$ (6 000 FCFA) par mois."
+  - "**LoungeOS** garde l'avantage hors ligne (les caisses Windows et Mac vendent sans internet, sans limite de durée) et ajoute une copie dans le cloud, des sauvegardes quotidiennes et un assistant de configuration, dès 10 US$ (6 000 FCFA) par mois."
 related:
   - /fr/blog/coupures-courant-internet-restaurant/
   - /fr/blog/meilleur-logiciel-caisse-cameroun/
@@ -51,13 +51,13 @@ Le [site de SambaPOS](https://sambapos.com/) propose un mois d'essai de la versi
 
 | | Hors ligne | Qui maintient | Accès à distance | Prix |
 |---|---|---|---|---|
-| **LoungeOS** | Caisses Windows et Mac, toutes fonctions jusqu'à 7 jours | Nous : copie cloud, sauvegardes quotidiennes, mises à jour | Téléphone, tablette, navigateur | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
+| **LoungeOS** | Caisses Windows et Mac, toutes fonctions, sans limite de durée | Nous : copie cloud, sauvegardes quotidiennes, mises à jour | Téléphone, tablette, navigateur | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
 | **SambaPOS** | Entièrement local | Vous ou votre revendeur | Via des modules | Licence via revendeurs |
 | **Loyverse** | Partiel | Cloud | Oui | Base gratuite |
 
 ### LoungeOS : la force hors ligne de SambaPOS, sans le serveur
 
-- **Hors ligne là où ça compte :** les caisses Windows et Mac gardent les données sur l'ordinateur et vendent sans internet jusqu'à 7 jours. Les téléphones et tablettes sur le même Wi-Fi continuent de prendre les commandes.
+- **Hors ligne là où ça compte :** les caisses Windows et Mac gardent les données sur l'ordinateur et vendent sans internet aussi longtemps que nécessaire. Les téléphones et tablettes sur le même Wi-Fi continuent de prendre les commandes.
 - **Copie dans le cloud et sauvegardes quotidiennes :** un PC en panne n'emporte plus votre historique.
 - **Prêt en quelques minutes :** l'assistant demande le type d'activité, la devise, les taxes, les moyens de paiement et les horaires, puis propose menu, stock et catégories de dépenses.
 - **Écrans cuisine et bar**, tables, additions séparées, comptes clients, stock et comptabilité dans un seul produit.
@@ -72,7 +72,7 @@ Essai gratuit de 14 jours. [Voir les tarifs](/fr/tarifs/).
 
 ### LoungeOS fonctionne-t-il sans internet comme SambaPOS ?
 
-Sur Windows et Mac, oui, jusqu'à 7 jours sans synchronisation, avec un avertissement les derniers jours. L'application web et l'application Android ont besoin d'internet.
+Sur Windows et Mac, oui, aussi longtemps que nécessaire, sans limite de durée. L'application web et l'application Android ont besoin d'internet.
 
 ### SambaPOS est-il gratuit ?
 

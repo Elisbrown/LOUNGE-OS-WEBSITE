@@ -61,7 +61,7 @@ Chaque magasin est un site avec son stock et son équipe. La formule Pro montre 
 
 [[cta]]
 
-## Ce que LoungeOS ne fait pas encore
+## Ce que LoungeOS ne fait pas
 
 LoungeOS ne gère pas de promotions automatiques ni de prix happy hour, et n'imprime pas d'étiquettes de rayon. Il lit les étiquettes imprimées par votre balance, mais ne se connecte pas à la balance elle-même. Si l'un de ces points est indispensable dès le premier jour, [écrivez-nous](/contact/) avant de choisir.
 

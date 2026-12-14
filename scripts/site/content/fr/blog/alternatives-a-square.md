@@ -62,7 +62,7 @@ Sur la [page de tarifs américaine](https://squareup.com/us/en/point-of-sale/res
 LoungeOS est un logiciel de caisse et de gestion pour restaurants, bars, lounges, cafés, hôtels et boutiques. Vous créez vos moyens de paiement (espèces, carte sur n'importe quel terminal, virement, MTN MoMo, Orange Money, Wave ou autre) et la caisse les enregistre.
 
 - **Écrans cuisine et bar inclus**, sans frais par appareil.
-- **Vente hors ligne :** les caisses Windows et Mac gardent toutes leurs fonctions jusqu'à 7 jours sans internet.
+- **Vente hors ligne :** les caisses Windows et Mac gardent toutes leurs fonctions sans internet, sans limite de durée.
 - **Contrôle du personnel :** rôles, code PIN, validation du gérant pour les annulations et remboursements, journal d'activité nominatif.
 - **Comptabilité intégrée** dès la formule Business.
 - **Français et anglais**, toutes devises et taxes.

@@ -20,7 +20,7 @@ alternates:
   fr: /fr/blog/logiciel-gestion-pharmacie-guide/
 takeaways:
   - "A pharmacy needs barcode sales, stock counts with low-stock alerts, supplier and delivery records, staff accounts with PINs, and batch and expiry tracking."
-  - "**LoungeOS** covers barcode sales, stock, suppliers, staff control and daily reports today, from US$10 a month. Batches, expiry dates and selling by blister are coming soon."
+  - "**LoungeOS** covers barcode sales, stock, suppliers, staff control, daily reports, batches, expiry dates and selling by blister, from US$10 a month."
   - "If your regulator requires batch and expiry tracking at the till today, use a specialist pharmacy system or an ERP such as Odoo until LoungeOS adds it."
 related:
   - /pharmacy-pos/
@@ -46,7 +46,7 @@ Disclosure: we make LoungeOS. This guide says plainly what it does today and wha
 
 | | Barcode and stock | Staff control | Batches and expiry | Price |
 |---|---|---|---|---|
-| **LoungeOS** | Yes | Yes | Coming soon | US$10, 25 or 50 a month |
+| **LoungeOS** | Yes | Yes | Yes | US$10, 25 or 50 a month |
 | **Specialist pharmacy software** | Yes | Varies | Yes | Usually licence plus installation |
 | **Odoo (ERP)** | Yes | Yes | Yes, with lots and expiry | Licence plus integrator |
 
@@ -58,7 +58,10 @@ Disclosure: we make LoungeOS. This guide says plainly what it does today and wha
 - **Insurance as a payment method** next to cash and mobile money.
 - **Daily sales report** from the web or the phone.
 
-**Not yet:** batch numbers, expiry dates and selling by blister. They are on our roadmap. If you must track them at the till today, a specialist system is the safer choice for now.
+- **Batches and expiry dates:** enter them when a delivery arrives; LoungeOS lists what expires soon, warns you on the dashboard and sells the oldest batch first.
+- **Selling by blister or box:** one stock count covers both, and each pack has its own price and barcode.
+
+**Not included:** prescription and drug-interaction checks. LoungeOS does not replace the records your regulator asks you to keep.
 
 See [LoungeOS for pharmacies](/pharmacy-pos/) and [pricing](/pricing/).
 
@@ -68,7 +71,7 @@ See [LoungeOS for pharmacies](/pharmacy-pos/) and [pricing](/pricing/).
 
 ### Does LoungeOS track expiry dates?
 
-Not yet. Batches and expiry dates with alerts are coming soon.
+Yes. Enter the batch number and expiry date when you receive a delivery. LoungeOS lists what expires soon, warns you on the dashboard and sells the oldest batch first.
 
 ### Can a pharmacy record insurance payments?
 

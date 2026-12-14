@@ -69,7 +69,7 @@ Le stock est inclus dans toutes les formules LoungeOS :
 
 [[figure:loungeos-help-fr-stock-items|La liste des articles de stock LoungeOS avec SKU, catégorie, stock, coût et fournisseur|Chaque ligne a Entrée de stock et un menu pour les autres mouvements.]]
 
-**Limites actuelles** : les recettes qui retirent chaque ingrédient des plats cuisinés et les articles vendus au poids ne sont pas encore dans LoungeOS. Les ingrédients se suivent par sorties de stock et comptages.
+**Limites** : LoungeOS ne retire pas chaque ingrédient d'une recette au moment de la vente. Les ingrédients des plats cuisinés se suivent par sorties de stock et comptages. Les articles vendus au poids (kg, g, l) sont bien gérés.
 
 Pas à pas : [Stocks et fournisseurs](/fr/aide/stocks-et-fournisseurs/).
 

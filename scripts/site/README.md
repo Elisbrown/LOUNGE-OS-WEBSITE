@@ -52,8 +52,8 @@ fallback when `prices.json` is missing.
 ## Business-type landing pages
 
 Each business type of the app has a page in English and French (`TYPE_PAGES` in
-`build.py`), written as `type: industry` with `biz_type`, `pains`, `features` and
-an optional `soon` list in the front matter. The page shows that type's prices.
+`build.py`), written as `type: industry` with `biz_type`, `pains` and `features`
+in the front matter. The page shows that type's prices.
 `/solutions/` and `/fr/solutions/` list them all, and `[[include:types]]` adds
 the tiles anywhere (the homepage tiles sit between `type-tiles` markers in
 `index.html` and are filled by `build.py`).
