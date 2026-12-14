@@ -43,6 +43,8 @@ This guide is about cafés, coffee shops and tea rooms, where drinks drive the b
 - **Regulars.** The same faces every morning, some of whom settle at the end of the week or month.
 - **Packaging that costs real money:** cups, lids, sleeves, stirrers, paper bags.
 
+[[figure:photo-cafe|A barista serving a customer at a coffee shop counter|Photo: <a href="https://unsplash.com/@silverkblack" rel="noopener">Vitaly Gariev</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The features that matter, and how LoungeOS handles them
 
 ### 1. Counter speed

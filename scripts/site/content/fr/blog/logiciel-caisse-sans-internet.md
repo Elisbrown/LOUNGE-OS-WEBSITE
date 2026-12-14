@@ -48,6 +48,8 @@ Transparence : nous faisons LoungeOS. Nous citons les autres logiciels d'après 
 
 Le cloud convient très bien là où internet est fiable. Là où il coupe plusieurs fois par semaine, une caisse qui suppose internet, c'est une limite à chaque coupure.
 
+[[figure:photo-rural|Un commerçant dans sa petite boutique de quartier|Photo : <a href="https://unsplash.com/@planeteelevene" rel="noopener">Muhammad-Taha Ibrahim</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce que les caisses cloud arrêtent hors ligne
 
 D'après leur propre documentation :

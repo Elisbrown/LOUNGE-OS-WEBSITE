@@ -43,6 +43,8 @@ In a shop that writes "MoMo" in a notebook, three things go wrong:
 
 A POS fixes the first two by design, and gives you the evidence to stop the third.
 
+[[figure:photo-g7|A smiling fruit seller holding her mobile phone at her stall|Photo: <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What a good mobile money POS records
 
 | What is recorded | Why it matters |

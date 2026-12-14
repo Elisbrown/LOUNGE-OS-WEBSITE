@@ -51,6 +51,8 @@ Prices in FCFA without decimals. The standard VAT rate is 18%, and a 5% addition
 
 Bars lose money through free drinks and cancelled orders; shops lose it through stock that walks out; wholesalers lose it through credit that is never collected. A good POS needs roles, manager approval and a log, stock by bottle and by crate, and customer balances.
 
+[[figure:photo-g8|Three businesswomen discussing work around a laptop|Photo: <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The options compared
 
 | | Works through cuts | MTN MoMo / Airtel Money | Price | Best for |

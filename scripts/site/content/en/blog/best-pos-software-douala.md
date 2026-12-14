@@ -40,6 +40,8 @@ Disclosure: we make LoungeOS, in Cameroon. For the full side-by-side comparison 
 - **Credit without the notebook.** Regulars, builders and retailers buy on credit. The balance must be in the system, not in a cahier that disappears.
 - **French and English.** Staff from every region, receipts and reports in both languages.
 
+[[figure:photo-g3|A busy African city street full of traffic and roadside traders|Photo: <a href="https://unsplash.com/@fahd_" rel="noopener">Fahd Aminu</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Business by business
 
 | Douala business | Typical areas | What to look for | LoungeOS answer |

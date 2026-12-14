@@ -48,6 +48,8 @@ Transparence : nous faisons LoungeOS, un logiciel de caisse développé au Camer
 | Service de nuit | Le patron part à 22 h ; à 2 h la caisse est courte | Un compte par personne, journal, caisse comptée par équipe |
 | Cahier de crédit | Les habitués boivent et paient en fin de mois | Comptes clients avec soldes et dates |
 
+[[figure:photo-beerbar|Des amis se réjouissent autour de bières dans un bar en plein air|Photo : <a href="https://unsplash.com/@chriscreations__" rel="noopener">Christian Agbede</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Bouteilles, casiers et lots
 
 Au Cameroun, la bière arrive **au casier** (en général 12 grandes bouteilles) et se vend **à la bouteille**. Certains clients et revendeurs prennent un casier entier. Dans LoungeOS, créez la bière une seule fois, par exemple « Blonde 65 cl », et activez **Unités et lots** pour ajouter un lot « Casier de 12 » avec son prix et son code-barres. La caisse demande *une bouteille ou un casier*, et vendre un casier retire 12 bouteilles du même stock. La bouteille et le casier ne se contredisent jamais.

@@ -41,6 +41,8 @@ Transparence : nous faisons LoungeOS, un logiciel de caisse développé au Camer
 3. **Les prix qui changent au comptoir.** « C'est une habituée, je lui ai fait 1 000 de moins. » Multipliez par un mois.
 4. **Le crédit et les commandes WhatsApp.** La cliente commande par message, la livraison part, et le paiement est promis « pour vendredi ». La seule trace est dans le téléphone.
 
+[[figure:photo-cosmetics|Une boutique de cosmétiques avec des produits de soin sur des étagères en bois|Photo : <a href="https://unsplash.com/@eladepure" rel="noopener">Ela De Pure</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La liste de contrôle d'une caisse de cosmétiques
 
 | Besoin | Ce qu'il faut vérifier | LoungeOS |

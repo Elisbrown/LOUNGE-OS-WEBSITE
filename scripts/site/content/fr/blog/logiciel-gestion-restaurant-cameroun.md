@@ -46,6 +46,8 @@ Les comparatifs venus d'Europe notent le terminal de paiement, les plateformes d
 5. **Les deux langues officielles**, pour que serveurs et caissiers travaillent dans la langue qu'ils préfèrent.
 6. **Un prix en FCFA**, payable par MoMo ou OM, pas seulement par carte internationale.
 
+[[figure:photo-restaurant|Un serveur porte un plateau de nourriture et lève le pouce|Photo : <a href="https://unsplash.com/@lensfables" rel="noopener">Lens Fables</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les modules un par un
 
 ### Tables et salles

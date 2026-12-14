@@ -46,6 +46,8 @@ Quatre questions :
 
 La plupart des écarts se voient à la question 3, mais ils s'expliquent souvent par les questions 1 et 4 : une commande annulée après paiement, un remboursement rendu en espèces, un habitué qui « paiera demain ».
 
+[[figure:photo-accounting|Des mains sortent des billets d'un portefeuille|Photo : <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Avant de compter : préparer le tiroir
 
 - **Le même fond de caisse chaque jour**, par exemple 20 000 FCFA en petites coupures, noté par écrit. Le fond de caisse n'est pas une recette.

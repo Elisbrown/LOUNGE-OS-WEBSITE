@@ -39,6 +39,8 @@ Disclosure: we make LoungeOS, in Yaoundé. We describe the alternatives fairly a
 - **Unstable power** outside city centres, and internet that follows the power.
 - **Cash and mobile money** ahead of cards for everyday sales.
 
+[[figure:photo-g1|A shop owner smiling behind the counter of her small grocery shop|Photo: <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Country by country
 
 | Country | Main cities | Wallets you will record | Standard VAT (check with your adviser) | Our guide |

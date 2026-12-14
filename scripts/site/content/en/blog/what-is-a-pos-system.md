@@ -37,6 +37,8 @@ Disclosure: we make LoungeOS, a POS system made in Cameroon. We use it for examp
 
 **POS stands for point of sale**: the moment and the place where a customer pays. A counter in a boutique, a bar, the cashier lane in a supermarket and a waiter's phone at a restaurant table are all points of sale. A POS system is whatever records that moment.
 
+[[figure:photo-till|A cashier's hand using a touchscreen till at a shop counter|Photo: <a href="https://unsplash.com/@simonkadula" rel="noopener">Simon Kadula</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The parts of a POS system
 
 | Part | What it does | Needed? |

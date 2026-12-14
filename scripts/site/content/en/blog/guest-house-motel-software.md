@@ -43,6 +43,8 @@ Owners of small properties tell us the same things:
 
 Software built for a 200-room hotel buries all this under modules you will never open. Software built only for restaurants knows nothing about rooms. A small property needs the middle.
 
+[[figure:photo-hotelroom|A guest sitting on the bed of a hotel room in the morning|Photo: <a href="https://unsplash.com/@ethanders" rel="noopener">ethan</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The must-haves, one by one
 
 ### 1. Room statuses at a glance

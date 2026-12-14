@@ -43,6 +43,8 @@ A simple bar till handles a counter. A lounge has to handle:
 - **Events**: DJ nights, birthdays, after-works, private hire.
 - **A long night**, with staff changes, a dark room and the highest risk of cash leaks after midnight.
 
+[[figure:photo-lounge|Friends singing and relaxing with drinks at a rooftop lounge|Photo: <a href="https://unsplash.com/@silverkblack" rel="noopener">Vitaly Gariev</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The ten things lounge management software should do
 
 ### 1. Floors, areas and VIP tables

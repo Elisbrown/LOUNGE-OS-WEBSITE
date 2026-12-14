@@ -45,6 +45,8 @@ With thousands of references, best sellers run out while slow items gather dust 
 
 Three cashiers, three tills, cash, MoMo and OM. At closing, someone is short, and without a till per person nobody can say who.
 
+[[figure:photo-supermarket|A shopper pushing a trolley down a supermarket aisle|Photo: <a href="https://unsplash.com/@ninthgrid_" rel="noopener">Ninthgrid</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What supermarket software must do
 
 ### Fast barcode checkout on several tills

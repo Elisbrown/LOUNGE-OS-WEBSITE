@@ -42,6 +42,8 @@ Disclosure: we make LoungeOS, in Cameroon. We include the alternatives with what
 5. **Clear records.** Owners abroad, NGO finance teams and donors want reports they can trust: who sold what, who cancelled what, what was given on credit.
 6. **French on the screens**, for staff and for documents.
 
+[[figure:photo-g10|A street vendor roasting plantains on a busy market street|Photo: <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The options compared
 
 | | Works without internet | Orange Money | Reports for finance | Price | Best for |

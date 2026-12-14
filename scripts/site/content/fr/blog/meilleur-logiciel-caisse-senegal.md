@@ -45,6 +45,8 @@ Quand on cherche « logiciel de caisse Dakar », on tombe surtout sur des articl
 5. **L'hôtellerie et le tourisme.** Sur la Petite Côte et à Saint-Louis, les hôtels veulent des chambres et des réservations liées au restaurant et au bar.
 6. **Le français et un prix clair.** Écrans et reçus en français, abonnement mensuel sans pourcentage sur les ventes.
 
+[[figure:photo-g10|Une vendeuse de rue grille des plantains dans une rue commerçante animée|Photo : <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La sélection en un coup d'œil
 
 | | Pendant les coupures | Wave / OM / Mixx | Stock | Hôtel | Idéal pour |

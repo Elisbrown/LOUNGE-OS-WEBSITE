@@ -41,6 +41,8 @@ Disclosure: we make LoungeOS. Reservation and ticketing platforms are covered be
 - **Darkness, noise and turnover.** New staff, loud music, little time to check anything.
 - **Crowded networks.** A full room congests the mobile network and the venue's internet.
 
+[[figure:photo-nightclub|A crowd dancing at a lively nightclub party|Photo: <a href="https://unsplash.com/@jpics626" rel="noopener">Jared Pizarro</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The modules a club needs
 
 ### 1. High-volume drink orders

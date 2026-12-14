@@ -40,6 +40,8 @@ A POS that works well in Akwa or Bastos is not automatically the right one in Ma
 3. **Language.** In the North-West and South-West, staff, customers and accountants mostly work in English. In the other eight regions, French dominates. Your till, receipts and reports should follow.
 4. **Distance from support.** Few POS resellers have staff in Bertoua or Ebolowa. Software you can set up yourself, with support on WhatsApp, saves days of waiting.
 
+[[figure:photo-g4|A trader arranging tomatoes and peppers at her stall in a busy open-air market|Photo: <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What every city has in common
 
 Wherever you are, customers pay with cash, MTN Mobile Money and Orange Money, and they ask for credit. A till that records each method separately, asks for the transaction reference and keeps [customer tabs](/features/customer-tabs/) for people who pay later solves most of the daily disputes. See [mobile money POS](/features/mobile-money-pos/) for how LoungeOS handles MoMo and OM: it records the payment and its reference, while the money goes straight to your own account.

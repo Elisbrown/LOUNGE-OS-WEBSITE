@@ -43,6 +43,8 @@ Disclosure: we make LoungeOS, in Cameroon, next door in the CEMAC zone. We also 
 6. **Stock.** Crates of Régab, spirits by the bottle, food ingredients, shop items with barcodes.
 7. **Support and hardware.** WhatsApp support in French, and software that runs on the laptop, Android phones and 58 or 80 mm thermal printer you already have.
 
+[[figure:photo-g2|A smiling shop owner standing with arms crossed in front of his store|Photo: <a href="https://unsplash.com/@olarewajub" rel="noopener">Blessing Olarewaju</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The shortlist at a glance
 
 | | Works through cuts | Airtel / Moov Money | Price | French | Best for |

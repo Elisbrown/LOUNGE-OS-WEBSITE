@@ -43,6 +43,8 @@ In the first shop, the owner sees everything: who came in, which crate arrived, 
 
 Software does not replace a good manager, but it gives the owner the same view of every branch, every day.
 
+[[figure:photo-g7|A smiling fruit seller holding her mobile phone at her stall|Photo: <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What multi-shop software should do
 
 | Need | What to look for |

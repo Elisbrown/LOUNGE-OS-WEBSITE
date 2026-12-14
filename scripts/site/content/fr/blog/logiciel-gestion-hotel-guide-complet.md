@@ -52,6 +52,8 @@ L'hôtel vit ensuite dans quelques écrans :
 | **Événements** | Gérant, commercial | Séminaires, mariages, banquets |
 | **Stock, Dépenses, Comptabilité, Rapports** | Gérant, magasinier, comptable | Le stock, les sorties d'argent, les comptes |
 
+[[figure:photo-hotelreception|Des clients à la réception d'un hall d'hôtel moderne|Photo : <a href="https://unsplash.com/@lastmanpaul" rel="noopener">Pavel Gromov</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## 1. Les chambres et leurs états
 
 L'écran **Chambres** s'ouvre sur la journée. Quatre compteurs en haut : **Occupées** (par exemple 1/5, avec le pourcentage), **Arrivées du jour**, **Départs du jour** et **À nettoyer**. En dessous, chaque chambre a sa carte avec son numéro, son type, son prix à la nuit et son état :

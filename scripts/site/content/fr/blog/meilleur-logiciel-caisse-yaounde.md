@@ -43,6 +43,8 @@ Transparence : nous faisons LoungeOS, et notre équipe travaille à Yaoundé. Po
 - **Deux langues.** Employés et clients de toutes les régions, donc écrans et reçus en français et en anglais.
 - **Le courant et internet.** Les coupures sont plus rares dans certains quartiers que dans d'autres, mais personne ne peut se permettre une caisse qui s'arrête.
 
+[[figure:photo-g2|Un commerçant souriant, bras croisés, devant son magasin|Photo : <a href="https://unsplash.com/@olarewajub" rel="noopener">Blessing Olarewaju</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Commerce par commerce
 
 | Commerce à Yaoundé | Quartiers typiques | Ce qu'il faut | Dans LoungeOS |

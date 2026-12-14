@@ -44,6 +44,8 @@ Transparence : nous faisons LoungeOS. Nous ne sommes pas gratuits après l'essai
 | **Cahier et caisse en bois** | Presque tout | L'argent et le stock qui disparaissent | Oui | Kiosque tenu par une seule personne |
 | **Essai LoungeOS** | 14 jours avec les fonctions Business, sans paiement | À partir de 6 000 FCFA par mois ensuite | Oui, entièrement sur Windows et Mac | Bars, restaurants, boutiques, hôtels |
 
+[[figure:photo-g5|Des jeunes travaillent ensemble sur des ordinateurs portables dans un bureau animé|Photo : <a href="https://unsplash.com/@disruptxn" rel="noopener">X</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## 1. Loyverse : gratuit pour démarrer, payant pour grandir
 
 [Loyverse](https://loyverse.com/pricing) est souvent la première caisse gratuite que trouvent les gérants camerounais. Sa formule gratuite est généreuse : caisse sur téléphone ou tablette, stock essentiel, statistiques des 31 derniers jours, programme de fidélité, afficheur client et écran cuisine.

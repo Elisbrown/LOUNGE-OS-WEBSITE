@@ -42,6 +42,8 @@ Search "logiciel de caisse Abidjan" and you will mostly find agencies offering c
 5. **French interface and receipts.** For staff, customers and the accountant.
 6. **Price in FCFA terms.** No commission on sales, no hardware lock-in.
 
+[[figure:photo-g2|A smiling shop owner standing with arms crossed in front of his store|Photo: <a href="https://unsplash.com/@olarewajub" rel="noopener">Blessing Olarewaju</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The shortlist at a glance
 
 | | Through cuts | Wave / OM / MTN / Moov | Drink stock by crate | FNE | Best for |

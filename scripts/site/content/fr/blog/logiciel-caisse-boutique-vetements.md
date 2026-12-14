@@ -46,6 +46,8 @@ Les gérants de boutiques à Douala, Yaoundé, Abidjan ou Dakar nous racontent t
 - **Du stock qui s'évapore.** Cabines d'essayage, samedis chargés et plusieurs vendeurs : une pièce peut sortir sans vente.
 - **Les captures d'écran Mobile Money.** Un client montre un ancien message MoMo, ou un vendeur déclare payé par Orange Money ce qui a été réglé en espèces.
 
+[[figure:photo-boutique|Un client parmi les portants d'une boutique de vêtements|Photo : <a href="https://unsplash.com/@spliff_dj_joe" rel="noopener">Dwayne joe</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les fonctions qui comptent vraiment
 
 | Besoin | Ce qu'il faut vérifier | Pourquoi c'est important en boutique |

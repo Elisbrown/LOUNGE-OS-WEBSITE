@@ -44,6 +44,8 @@ This page is written by the LoungeOS team at Sigalix, in Cameroon. It answers th
 | Is there a free trial? | 14 days with Business features, no payment up front |
 | Which businesses? | Restaurants, bars, lounges, nightclubs, cafés, hotels, shops, supermarkets, pharmacies, hardware stores and wholesalers |
 
+[[figure:photo-g8|Three businesswomen discussing work around a laptop|Photo: <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Countries, continent by continent
 
 ### Africa

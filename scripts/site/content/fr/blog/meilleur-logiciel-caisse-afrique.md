@@ -45,6 +45,8 @@ Les comparatifs français notent surtout la certification NF525, le paiement par
 5. **La fiscalité.** Certaines administrations exigent des factures certifiées ou un dispositif fiscal.
 6. **Le support.** Un numéro WhatsApp qui répond dans votre fuseau horaire.
 
+[[figure:photo-g4|Une vendeuse range ses tomates et piments sur son étal dans un marché animé|Photo : <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les critères région par région
 
 | Région | Devises | Portefeuilles courants | Courant et internet | Fiscalité à vérifier |

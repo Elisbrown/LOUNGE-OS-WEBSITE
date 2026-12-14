@@ -46,6 +46,8 @@ Une caisse de bar gère un comptoir. Un lounge doit gérer :
 - **Les soirées** : DJ, anniversaires, afterwork, privatisations.
 - **Une longue nuit**, avec des changements d'équipe, une salle sombre et le plus grand risque de fuite d'argent après minuit.
 
+[[figure:photo-lounge|Des amis chantent et se détendent autour de verres sur un rooftop|Photo : <a href="https://unsplash.com/@silverkblack" rel="noopener">Vitaly Gariev</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les dix fonctions d'un bon logiciel de gestion de lounge
 
 ### 1. Salles, espaces et tables VIP

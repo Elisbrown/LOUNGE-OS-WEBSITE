@@ -38,6 +38,8 @@ Disclosure: we make LoungeOS, so its prices below are exact. Hardware prices are
 
 A third cost hides in some foreign systems: a percentage of every card payment. LoungeOS takes no percentage. Customers pay you by cash, MoMo, Orange Money or card through your own bank or operator, and LoungeOS records the payment and its reference.
 
+[[figure:photo-g2|A smiling shop owner standing with arms crossed in front of his store|Photo: <a href="https://unsplash.com/@olarewajub" rel="noopener">Blessing Olarewaju</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Software prices in FCFA
 
 [[include:price_table]]

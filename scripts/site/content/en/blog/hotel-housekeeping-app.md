@@ -42,6 +42,8 @@ Most small hotels run housekeeping on a sheet printed or written in the morning.
 
 A housekeeping app fixes all four because there is one status per room, visible to everyone, changed by the person doing the work.
 
+[[figure:photo-housekeeping|A housekeeper cleaning the floor of a bright room|Photo: <a href="https://unsplash.com/@silverkblack" rel="noopener">Vitaly Gariev</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Room statuses: the language everyone shares
 
 In LoungeOS each room has one status at a time on the Rooms screen: **free**, **occupied**, **arriving**, **leaving today**, **to clean** or **out of order**. On the Housekeeping screen, the work itself moves through three steps:

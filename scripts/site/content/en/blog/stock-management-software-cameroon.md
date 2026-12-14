@@ -45,6 +45,8 @@ Disclosure: we make LoungeOS, which includes stock management in every plan. We 
 6. **Give the value of your stock** at cost, for your accountant.
 7. **Link items to suppliers**, so you know who to call.
 
+[[figure:photo-stockroom|Two staff with a clipboard checking stock in a warehouse aisle|Photo: <a href="https://unsplash.com/@ageing_better" rel="noopener">Centre for Ageing Better</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What matters more in Cameroon
 
 - **Cuts.** Stock must keep going down at each sale during an internet cut, then sync.

@@ -45,6 +45,8 @@ Les guides européens sur la « caisse événementielle » parlent surtout de te
 | Séminaire, événement d'entreprise | Pauses café, déjeuner, bar ouvert jusqu'à un plafond | Suivre ce que le client paie |
 | Soirée spéciale en lounge ou boîte | Votre salle, plus de personnel | Consommations offertes et annulations tardives |
 
+[[figure:photo-event|Une foule de festival célèbre au son des tambours dans la rue|Photo : <a href="https://unsplash.com/@ozzzyphotos" rel="noopener">Oswald Elsaboath</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qu'il faut à une caisse d'événement
 
 1. **Vendre sans internet** : commandes, paiements, reçus et stock ne doivent pas dépendre d'un réseau qui tombe à 22 h.

@@ -58,6 +58,8 @@ Les coupures de courant et d'internet arrivent à Malabo comme à Bata, et hors 
 
 L'espagnol est la langue principale des affaires et de la vie courante. Le français et le portugais sont aussi langues officielles. Un employé qui ne travaille qu'en espagnol aura besoin de quelques heures de formation sur une interface en français.
 
+[[figure:photo-g9|Une femme d'affaires confiante en chemise bleue et foulard|Photo : <a href="https://unsplash.com/@raystudiosgh" rel="noopener">Raymond Owusu-Afriyie</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les solutions comparées
 
 | | Interface espagnole | Carte avec référence | Chambres et ménage | Pendant les coupures | Idéal pour |

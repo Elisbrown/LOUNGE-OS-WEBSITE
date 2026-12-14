@@ -46,6 +46,8 @@ Dans la première boutique, le patron voit tout : qui entre, quel carton arrive,
 
 Le logiciel ne remplace pas un bon gérant, mais il donne au propriétaire la même vue de chaque site, chaque jour.
 
+[[figure:photo-g7|Une vendeuse de fruits souriante, téléphone en main, à son étal|Photo : <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce que doit faire un logiciel multi-boutiques
 
 | Besoin | Ce qu'il faut |

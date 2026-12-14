@@ -47,6 +47,8 @@ Transparence : nous faisons LoungeOS, au Cameroun. LoungeOS ne se connecte à au
 
 Les taux et les règles changent avec les lois de finances. Confirmez avec votre conseiller fiscal avant tout réglage.
 
+[[figure:photo-g9|Une femme d'affaires confiante en chemise bleue et foulard|Photo : <a href="https://unsplash.com/@raystudiosgh" rel="noopener">Raymond Owusu-Afriyie</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La fiscalité d'abord
 
 ### RDC : la facture normalisée

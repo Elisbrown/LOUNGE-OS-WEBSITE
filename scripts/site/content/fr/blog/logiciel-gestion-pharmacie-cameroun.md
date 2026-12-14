@@ -44,6 +44,8 @@ Beaucoup d'officines et de parapharmacies tournent encore avec un registre, un f
 
 Les agences qui développent des logiciels sur mesure pour les pharmacies de Douala et Yaoundé annoncent souvent des budgets de plusieurs millions de FCFA. Un outil prêt à l'emploi coûte beaucoup moins cher, à condition qu'il couvre les points ci-dessous.
 
+[[figure:photo-pharmacy|Un pharmacien explique une ordonnance à une cliente au comptoir|Photo : <a href="https://unsplash.com/@nci" rel="noopener">National Cancer Institute</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce que le logiciel doit faire
 
 ### Lots et dates de péremption

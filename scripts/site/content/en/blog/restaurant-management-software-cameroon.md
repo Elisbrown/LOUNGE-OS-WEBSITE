@@ -43,6 +43,8 @@ Most international guides rank restaurant software on card terminals, delivery a
 5. **Both official languages.** Waiters and cashiers should be able to work in the language they prefer.
 6. **A price in FCFA**, payable by MoMo or OM, not only by international card in dollars or euros.
 
+[[figure:photo-restaurant|A waiter carrying a tray of food and giving a thumbs-up|Photo: <a href="https://unsplash.com/@lensfables" rel="noopener">Lens Fables</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The modules, one by one
 
 ### Tables and floors

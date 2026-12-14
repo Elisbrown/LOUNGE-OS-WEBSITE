@@ -54,6 +54,8 @@ Il y a donc deux voies honnêtes pour une caisse au Rwanda :
 
 Vérifiez votre cas avec la RRA ou votre comptable avant d'acheter. Les taux et les règles évoluent : contrôlez aussi le taux de TVA en vigueur et les seuils auprès de la RRA.
 
+[[figure:photo-g8|Trois femmes d'affaires discutent autour d'un ordinateur portable|Photo : <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qui compte aussi à Kigali
 
 - **Le mobile money.** MTN MoMo et Airtel Money font partie du quotidien, souvent avec les espèces et la carte sur la même addition. Il faut un moyen de paiement par opérateur, avec la référence, pour qu'un caissier ne puisse pas déclarer un paiement « MoMo » qui n'est jamais arrivé.

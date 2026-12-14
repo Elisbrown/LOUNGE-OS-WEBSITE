@@ -47,6 +47,8 @@ This page is written by the LoungeOS team. It sticks to facts you can check on o
 | **Free trial** | 14 days with Business features, no payment up front |
 | **Support** | support@loungeos.app, info@sigalix.com, WhatsApp +237 689 699 688 |
 
+[[figure:photo-g1|A shop owner smiling behind the counter of her small grocery shop|Photo: <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Who makes LoungeOS?
 
 LoungeOS is developed by Sigalix (SIGALIX SARL), a custom software company based in Cameroon. It was built for the conditions businesses face in Cameroon and across Africa: internet and power cuts, mobile money as an everyday payment, cash leaks through cancellations and missing stock, and teams that work in French and English.

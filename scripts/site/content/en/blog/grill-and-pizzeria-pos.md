@@ -41,6 +41,8 @@ Most POS guides are written for sit-down restaurants or American pizza chains wi
 - **Payment is mostly cash and mobile money**, often split between two people.
 - **The expensive stock is raw.** Fish, chicken, beef, cheese and flour are bought by the kilo and lost by the gram.
 
+[[figure:photo-grill|A cook grilling chicken at a busy grill stand|Photo: <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The workflow that works
 
 ### 1. Orders go to a screen at the grill

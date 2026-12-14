@@ -45,6 +45,8 @@ Entrez dans n'importe quelle quincaillerie de Mboppi, d'Akwa, du Marché Central
 - **Les prix dans la tête du patron.** Quand il voyage, le vendeur devine et la marge s'envole.
 - **Le stock de la cour.** Ciment, sable et fer sont lourds, encombrants et faciles à perdre quelques unités à la fois.
 
+[[figure:photo-hardware|Un artisan en casque travaille avec ses outils sur un tableau électrique|Photo : <a href="https://unsplash.com/@emmages" rel="noopener">Emmanuel Ikwuegbu</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce que le logiciel doit faire
 
 ### Trouver n'importe quel article en quelques secondes

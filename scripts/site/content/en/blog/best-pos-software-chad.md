@@ -47,6 +47,8 @@ Mobile data is a real cost line for a small business in Chad. A POS that streams
 
 Ask any vendor precisely what still works without internet: new orders, kitchen tickets, payments, refunds, cancellations with a manager, stock levels, and the end-of-day report. Many systems keep only sales, and block refunds or hide stock until they reconnect.
 
+[[figure:photo-g4|A trader arranging tomatoes and peppers at her stall in a busy open-air market|Photo: <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What else a Chadian business needs
 
 1. **Airtel Money and Moov Money.** Both wallets as separate payment methods, with the transaction reference typed at the till so every payment can be checked against the merchant statement.

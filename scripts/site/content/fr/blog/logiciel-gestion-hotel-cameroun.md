@@ -47,6 +47,8 @@ Transparence : nous faisons LoungeOS. Des hôtels camerounais utilisent aussi de
 
 Le même logiciel doit servir un hôtel d'affaires de 50 chambres à Douala et une auberge de 10 chambres à Dschang. C'est pourquoi LoungeOS repose sur quelques écrans simples plutôt que sur un PMS lourd.
 
+[[figure:photo-hotelroom|Un client assis sur le lit d'une chambre d'hôtel le matin|Photo : <a href="https://unsplash.com/@ethanders" rel="noopener">ethan</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qu'un hôtel camerounais attend de son logiciel
 
 ### Des prix en FCFA, avec des saisons

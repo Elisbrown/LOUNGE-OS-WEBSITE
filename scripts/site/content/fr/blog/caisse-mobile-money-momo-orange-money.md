@@ -46,6 +46,8 @@ Dans une boutique qui note « MoMo » dans un cahier, trois choses dérapent :
 
 Une caisse règle les deux premiers problèmes par construction, et vous donne les éléments pour arrêter le troisième.
 
+[[figure:photo-g7|Une vendeuse de fruits souriante, téléphone en main, à son étal|Photo : <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qu'une bonne caisse Mobile Money enregistre
 
 | Ce qui est enregistré | Pourquoi c'est utile |

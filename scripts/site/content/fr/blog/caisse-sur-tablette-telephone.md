@@ -45,6 +45,8 @@ Transparence : nous faisons LoungeOS. Nous disons plus bas quand un téléphone 
 | **Tout téléphone ou tablette sur votre Wi-Fi** | Navigateur relié à la caisse Windows ou Mac | Établissements avec coupures fréquentes |
 | **Ordinateur Windows ou Mac** | Application Windows ou Mac | Caisse principale, vente hors ligne, impression directe |
 
+[[figure:photo-tablet|Un barista enregistre une commande sur une caisse tablette au comptoir d'un café|Photo : <a href="https://unsplash.com/@nate_dumlao" rel="noopener">Nathan Dumlao</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce que fait l'application Android
 
 L'application Android, c'est LoungeOS complet adapté au petit écran : caisse, tables, écrans cuisine et bar, stock, comptes clients, rapports et réglages. Elle ajoute ce que seul un téléphone sait faire :

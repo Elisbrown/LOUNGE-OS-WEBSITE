@@ -38,6 +38,8 @@ Disclosure: we make LoungeOS, a point of sale and management app built in Camero
 - **Semi-wholesalers** (demi-grossistes) who sell both to small shops and to the public.
 - **Owners with two or three depots** who only see the real total at month end.
 
+[[figure:photo-warehouse|A worker next to stacked boxes in a distribution warehouse|Photo: <a href="https://unsplash.com/@kiefer" rel="noopener">Kiefer Likens</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The problems that cost a wholesaler money
 
 ### Cartons that disappear a few at a time

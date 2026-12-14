@@ -45,6 +45,8 @@ Ce guide s'adresse aux francophones qui ouvrent ou gèrent un commerce au Ghana 
 5. **Le coût réel.** Combien coûte une année complète, modules compris, et comment payer.
 6. **Le support.** Quelqu'un qui répond vite quand l'imprimante s'arrête un samedi à 20 h.
 
+[[figure:photo-event|Une foule de festival célèbre au son des tambours dans la rue|Photo : <a href="https://unsplash.com/@ozzzyphotos" rel="noopener">Oswald Elsaboath</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les solutions comparées
 
 | | Vend pendant le dumsor | MoMo avec identifiants | TVA et prélèvements en lignes | Prix | Idéal pour |

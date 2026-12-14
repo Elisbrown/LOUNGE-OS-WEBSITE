@@ -41,6 +41,8 @@ Disclosure: we make LoungeOS, which was built in Cameroon in English and French 
 - **Owners abroad.** A shop in Bafoussam run by a family member, with the owner reading reports from Lagos, Paris or Houston.
 - **Groups with branches in different regions**, for example one site in Bamenda and another in Douala.
 
+[[figure:photo-g8|Three businesswomen discussing work around a laptop|Photo: <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The bilingual POS checklist
 
 | What to check | Why it matters | Question to ask the vendor |

@@ -45,6 +45,8 @@ La plupart des petits hôtels gèrent le ménage sur une feuille faite le matin.
 
 Une application règle les quatre, parce qu'il y a un seul état par chambre, visible par tous, changé par la personne qui fait le travail.
 
+[[figure:photo-housekeeping|Une femme de chambre nettoie le sol d'une chambre lumineuse|Photo : <a href="https://unsplash.com/@silverkblack" rel="noopener">Vitaly Gariev</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les états des chambres : une langue commune
 
 Dans LoungeOS, chaque chambre a un état à la fois sur l'écran Chambres : **libre**, **occupée**, **arrivée**, **départ**, **à nettoyer** ou **hors service**. Sur l'écran Ménage, le travail avance en trois étapes :

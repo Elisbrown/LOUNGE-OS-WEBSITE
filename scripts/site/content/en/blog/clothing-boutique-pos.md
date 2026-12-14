@@ -43,6 +43,8 @@ The common problems we hear from boutique owners in Douala, Yaoundé, Abidjan or
 - **Stock that disappears.** Fitting rooms, busy Saturdays and several sellers make it easy for a piece to leave without a sale.
 - **Mobile money screenshots.** A customer shows an old or fake MoMo confirmation, or a seller says a cash sale was paid by Orange Money.
 
+[[figure:photo-boutique|A customer among the clothing racks of a streetwear boutique|Photo: <a href="https://unsplash.com/@spliff_dj_joe" rel="noopener">Dwayne joe</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The features that matter, in order
 
 | Need | What to check in any POS | Why it matters in a boutique |

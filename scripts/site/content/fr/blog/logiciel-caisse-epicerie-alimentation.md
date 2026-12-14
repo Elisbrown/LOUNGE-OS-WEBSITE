@@ -42,6 +42,8 @@ Transparence : nous faisons LoungeOS, un logiciel de caisse développé au Camer
 - **Les clients à crédit.** Voisins et familles fidèles achètent souvent à crédit et règlent en fin de mois.
 - **Plusieurs caissiers.** Même une petite supérette a souvent deux personnes en caisse le soir.
 
+[[figure:photo-grocery|Une cliente parcourt les rayons d'une petite épicerie|Photo : <a href="https://unsplash.com/@nixiesh" rel="noopener">Galih Jelih</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La liste de contrôle d'une caisse d'épicerie
 
 | Fonction | Pourquoi | LoungeOS |

@@ -42,6 +42,8 @@ Most "best POS" lists rank software on card processing, delivery-app integration
 5. **Fiscal rules.** Some tax authorities require certified invoices or fiscal devices for each sale.
 6. **Support.** A WhatsApp number that answers in your time zone is worth more than a ticket form.
 
+[[figure:photo-g4|A trader arranging tomatoes and peppers at her stall in a busy open-air market|Photo: <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What to check, region by region
 
 | Region | Main currencies | Main wallets | Power and internet | Fiscal rules to check |

@@ -45,6 +45,8 @@ Les classements kényans sont souvent écrits par un éditeur qui se place premi
 5. **Plusieurs sites.** Beaucoup de gérants ont plus d'un point de vente, par exemple un restaurant à Westlands et un bar à Kilimani.
 6. **Le coût réel.** Abonnement, matériel, part du chiffre d'affaires ou commission, et mise en place de l'eTIMS.
 
+[[figure:photo-g9|Une femme d'affaires confiante en chemise bleue et foulard|Photo : <a href="https://unsplash.com/@raystudiosgh" rel="noopener">Raymond Owusu-Afriyie</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La sélection en un coup d'œil
 
 | | eTIMS | M-Pesa | Pendant les coupures | Idéal pour |

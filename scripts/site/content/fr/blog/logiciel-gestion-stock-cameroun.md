@@ -40,6 +40,8 @@ Dans un bar de Douala ou une boutique de Yaoundé, l'argent ne disparaît pas se
 6. **Donner la valeur du stock** au coût d'achat, pour votre comptable.
 7. **Lier les articles aux fournisseurs**, pour savoir qui appeler.
 
+[[figure:photo-stockroom|Deux employées vérifient le stock avec un bloc-notes dans une allée d'entrepôt|Photo : <a href="https://unsplash.com/@ageing_better" rel="noopener">Centre for Ageing Better</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qui compte en plus au Cameroun
 
 - **Les coupures.** Le stock doit continuer à baisser à chaque vente pendant une coupure d'internet, puis se synchroniser.

@@ -37,6 +37,8 @@ In Lagos, "do you have POS?" means "can I pay by card or transfer on a terminal?
 
 That is the job of **POS software**: taking orders, sending them to the kitchen and bar, tracking stock, controlling discounts and cancellations, and producing reports. You keep your terminal and its fees; the software records which payment method each bill was paid with, including the terminal, transfers and cash.
 
+[[figure:photo-team|A business team in a meeting around a conference table|Photo: <a href="https://unsplash.com/@ninthgrid_" rel="noopener">Ninthgrid</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What matters in Nigeria
 
 1. **Power and internet.** Grid outages, generators that need diesel and ISPs that drop at 9 pm. The till has to keep selling, printing and sending kitchen tickets without internet.

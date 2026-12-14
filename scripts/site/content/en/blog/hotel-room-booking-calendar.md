@@ -40,6 +40,8 @@ Open **Rooms**, then the **Calendar** tab. Each line is a room and each column i
 3. **Out-of-order rooms**: a room put out of order until a date leaves the calendar until then, so it cannot be booked by mistake.
 4. **Weekends and events**: if Friday and Saturday fill up while Tuesday is empty, it is time to look at your prices.
 
+[[figure:photo-hotelreception|Guests at the reception desk of a modern hotel lobby|Photo: <a href="https://unsplash.com/@lastmanpaul" rel="noopener">Pavel Gromov</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Making a booking
 
 1. Press **New booking**.
