@@ -40,7 +40,7 @@ related:
 
 Prix : Starter 6 000 FCFA, Business 15 000 FCFA, Pro 30 000 FCFA par mois (10, 25 et 50 US$). Payer à l'année coûte 10 mois : 2 mois offerts. Les prix à jour sont toujours sur la [page Tarifs](/fr/tarifs/) et dans votre compte.
 
-La gestion des services et du fond de caisse, et les alertes par e-mail, sont incluses dans Business et Pro, la paie dans Pro.
+La gestion des services et du fond de caisse, et les [rapports des ventes par e-mail](/fr/aide/rapports-des-ventes-par-email/) de la semaine et du mois, sont inclus dans Business et Pro, la paie dans Pro. L'e-mail des ventes du jour est inclus dans toutes les formules.
 
 ## L'essai gratuit
 
