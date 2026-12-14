@@ -4,7 +4,7 @@ type: core
 lang: fr
 schema_type: CollectionPage
 title: "Carrières chez LoungeOS : emplois chez Sigalix au Cameroun"
-description: "Travaillez sur LoungeOS, le logiciel de caisse conçu au Cameroun par Sigalix. Découvrez les postes ouverts en vente, réussite client et réseaux sociaux, et postulez en ligne."
+description: "Travaillez sur LoungeOS, le logiciel de caisse conçu au Cameroun par Sigalix : postes ouverts en vente, réussite client et réseaux sociaux. Postulez en ligne."
 h1: "Carrières chez LoungeOS"
 label: "Carrières"
 lead: "LoungeOS est conçu par Sigalix, une jeune entreprise du logiciel basée à Yaoundé. Nous sommes une petite équipe en forte croissance, et nous recrutons des personnes qui veulent bâtir quelque chose dès le départ."

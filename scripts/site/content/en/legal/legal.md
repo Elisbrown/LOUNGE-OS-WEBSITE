@@ -2,7 +2,7 @@
 url: /legal.html
 output: legal.html
 type: core
-title: "Legal Notice | LoungeOS"
+title: "Legal Notice: Publisher, Hosting and Trademarks | LoungeOS"
 description: "Legal notice for LoungeOS and loungeos.app: publisher Sigalix, hosting, intellectual property, trademarks, machine translation and disclaimers."
 h1: "Legal Notice"
 label: "Legal"

@@ -2,8 +2,8 @@
 url: /fr/blog/logiciel-caisse-sans-internet/
 type: blog
 lang: fr
-title: "Logiciel de caisse sans internet : ce qui marche vraiment hors ligne"
-description: "Une caisse qui fonctionne sans internet garde commandes, écrans cuisine, paiements, remboursements, crédit, stock et rapports, puis se synchronise. Comment vérifier."
+title: "Logiciel de caisse sans internet : ce qui marche vraiment"
+description: "Une vraie caisse hors ligne garde commandes, écrans cuisine, paiements, remboursements, crédit, stock et rapports, puis se synchronise. Comment le vérifier."
 h1: "Un logiciel de caisse qui fonctionne entièrement sans internet"
 category: "Guides d’achat"
 lead: "Presque tous les logiciels de caisse disent « fonctionne hors ligne ». Lisez leur aide et vous trouvez la limite : pas de remboursement, pas de rapport, pas de nouveau client, une session qui expire. Voici ce que veut dire un vrai hors ligne, et comment le tester avant d'acheter."

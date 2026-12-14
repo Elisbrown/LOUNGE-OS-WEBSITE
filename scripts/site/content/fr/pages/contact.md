@@ -4,7 +4,7 @@ type: core
 lang: fr
 schema_type: ContactPage
 title: "Contacter LoungeOS : ventes, support et facturation"
-description: "Parlez à l'équipe LoungeOS de Sigalix : formules, démonstration, installation ou facturation. Formulaire, WhatsApp et e-mail, en français et en anglais, depuis le Cameroun."
+description: "Parlez à l'équipe LoungeOS de Sigalix au Cameroun : formules, démonstration, installation ou facturation. Formulaire, WhatsApp et e-mail, français et anglais."
 h1: "Parlez à l'équipe LoungeOS"
 label: "Contact"
 lead: "Une question avant de commencer, de l'aide pour l'installation ou une question de facturation. Écrivez-nous ou appelez-nous en français ou en anglais."

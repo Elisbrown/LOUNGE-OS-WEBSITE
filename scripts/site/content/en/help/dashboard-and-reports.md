@@ -4,7 +4,7 @@ type: help
 section: "Money and reports"
 order: 3
 title: "LoungeOS Dashboard and Sales Reports: Read Your Day"
-description: "Read the LoungeOS dashboard: net sales, average sale, cash taken, Needs attention, sales by hour, best sellers. Then download the daily sales report as PDF or Excel."
+description: "Read the LoungeOS dashboard: net sales, average sale, cash taken, Needs attention, sales by hour, best sellers. Then download the day's report as PDF or Excel."
 h1: "The dashboard and sales reports"
 lead: "The dashboard shows the day at a glance without clicking. The sales report gives the detail for any dates, as PDF, Excel or CSV."
 card_title: "Dashboard and sales reports"

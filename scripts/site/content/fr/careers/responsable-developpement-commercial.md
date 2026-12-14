@@ -4,8 +4,8 @@ type: core
 lang: fr
 schema_type: WebPage
 job: business-development-lead
-title: "Offre d'emploi : Responsable du développement commercial LoungeOS (Yaoundé)"
-description: "Sigalix recrute un Responsable du développement commercial pour LoungeOS à Yaoundé : vente terrain, mise en route des clients, support et réseaux sociaux. Temps plein, hybride. Candidatures jusqu'au 15 décembre 2026."
+title: "Responsable développement commercial LoungeOS (Yaoundé)"
+description: "Sigalix recrute un Responsable du développement commercial pour LoungeOS à Yaoundé : vente terrain, mise en route des clients et support. Temps plein, hybride."
 h1: "Responsable du développement commercial"
 label: "Carrières · Temps plein · Yaoundé, hybride"
 lead: "Vente, réussite client et réseaux sociaux pour LoungeOS. Faites découvrir LoungeOS à de nouveaux commerces, assurez la réussite de chaque client et portez la voix de la marque en ligne."

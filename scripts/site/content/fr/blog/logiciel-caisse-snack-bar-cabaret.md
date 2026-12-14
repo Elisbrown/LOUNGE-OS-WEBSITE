@@ -3,7 +3,7 @@ url: /fr/blog/logiciel-caisse-snack-bar-cabaret/
 type: blog
 lang: fr
 title: "Logiciel de caisse snack-bar, cabaret et maquis au Cameroun"
-description: "Caisse pour snack-bar, cabaret, maquis et dépôt de boissons : bouteilles et casiers, commandes des serveurs, boissons offertes, vols de nuit et vente hors ligne."
+description: "Caisse pour snack-bar, cabaret, maquis et dépôt de boissons au Cameroun : bouteilles et casiers, commandes des serveurs, tournées offertes, vente hors ligne."
 h1: "Logiciel de caisse pour snack-bar, cabaret et maquis"
 category: "Afrique"
 lead: "Au Cameroun, le snack n'est pas un fast-food : c'est le bar du quartier, avec ses casiers de 65 cl, ses serveurs entre les tables et une caisse qui tombe rarement juste. Ce guide parle de la façon de tenir ce commerce."

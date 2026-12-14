@@ -3,7 +3,7 @@ url: /fr/blog/meilleur-logiciel-caisse-cameroun/
 type: blog
 lang: fr
 title: "Meilleur logiciel de caisse au Cameroun en 2026"
-description: "Les meilleurs logiciels de caisse au Cameroun en 2026 pour restaurants, bars et boutiques : coupures, MoMo et Orange Money, FCFA, support."
+description: "Les meilleurs logiciels de caisse au Cameroun en 2026 pour restaurants, bars et boutiques de Yaoundé et Douala : coupures, MoMo et Orange Money, FCFA, support."
 h1: "Les meilleurs logiciels de caisse au Cameroun en 2026"
 category: "Guides d’achat"
 lead: "Une caisse qui brille à Paris peut tomber un samedi soir à Douala quand ENEO coupe le courant et qu'internet suit. Nous avons comparé les solutions entre lesquelles les gérants camerounais hésitent vraiment, sur ce qui compte ici."

@@ -5,7 +5,7 @@ lang: fr
 section: "Bien démarrer"
 order: 5
 title: "Créer tables, salles et plan de salle dans LoungeOS"
-description: "Créez vos salles (salle principale, terrasse, VIP), ajoutez les tables avec leurs places, attribuez les serveurs à une salle et lisez l'état des tables en caisse."
+description: "Créez vos salles (salle principale, terrasse, VIP), ajoutez les tables et leurs places, attribuez les serveurs à une salle et suivez l'état des tables."
 h1: "Tables et salles"
 lead: "Créez vos salles, ajoutez vos tables et donnez à chaque serveur sa salle. La caisse montre ensuite quelles tables sont libres, occupées ou réservées."
 card_title: "Tables, salles et plan de salle"

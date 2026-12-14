@@ -2,7 +2,7 @@
 url: /fr/blog/logiciel-caisse-bilingue-francais-anglais/
 type: blog
 lang: fr
-title: "Logiciel de caisse bilingue français-anglais : ce qu'il faut vérifier"
+title: "Logiciel de caisse bilingue français-anglais : quoi vérifier"
 description: "Choisir un logiciel de caisse en français et en anglais : chaque employé dans sa langue, reçus et rapports dans l'une ou l'autre, aide et support dans les deux."
 h1: "Logiciel de caisse bilingue français-anglais"
 category: "Guides d’achat"

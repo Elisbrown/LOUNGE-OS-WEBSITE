@@ -2,7 +2,7 @@
 url: /terms.html
 output: terms.html
 type: core
-title: "Terms of Service | LoungeOS"
+title: "Terms of Service for the LoungeOS POS Software | LoungeOS"
 description: "The terms for using LoungeOS: free trial, plans and devices, payments and the platform fee, read-only when a plan ends, offline use, your data and liability."
 h1: "Terms of Service"
 label: "Legal"

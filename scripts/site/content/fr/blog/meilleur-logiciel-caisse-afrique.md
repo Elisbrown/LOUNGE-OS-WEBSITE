@@ -2,7 +2,7 @@
 url: /fr/blog/meilleur-logiciel-caisse-afrique/
 type: blog
 lang: fr
-title: "Meilleur logiciel de caisse en Afrique (2026) : par métier et région"
+title: "Meilleur logiciel de caisse en Afrique en 2026, par métier"
 description: "Meilleurs logiciels de caisse et de gestion en Afrique en 2026 : boutiques, bars, hôtels, pharmacies. Hors ligne, Mobile Money, FCFA, fiscalité par région."
 h1: "Les meilleurs logiciels de caisse et de gestion en Afrique en 2026"
 category: "Afrique"

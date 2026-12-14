@@ -2,7 +2,7 @@
 url: /blog/lightspeed-alternatives/
 type: blog
 title: "Lightspeed Restaurant Alternatives: Cheaper POS (2026)"
-description: "Lightspeed Restaurant starts at US$69 a month, with kitchen screens at US$30 each. Lighter, cheaper Lightspeed alternatives for restaurants, bars, lounges and cafés."
+description: "Lightspeed Restaurant starts at US$69 a month, with kitchen screens at US$30 each. Lighter, cheaper alternatives for restaurants, bars, lounges and cafés."
 h1: "Lightspeed alternatives: the same restaurant workflow for a fraction of the price"
 category: "POS buying guides"
 lead: "Lightspeed Restaurant is a strong system for groups and busy venues. For a single restaurant, bar or café, its plans and add-ons can cost more than the business needs. Here are the alternatives, with prices checked in November 2026."

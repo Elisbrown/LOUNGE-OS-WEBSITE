@@ -5,7 +5,7 @@ lang: fr
 section: "Compte, données et dépannage"
 order: 3
 title: "Sauvegardes, restauration et changement d'ordinateur de caisse"
-description: "Comment LoungeOS protège vos données : copie en ligne, sauvegardes quotidiennes, télécharger et restaurer, changer d'ordinateur de caisse."
+description: "Comment LoungeOS protège vos données : copie en ligne, sauvegardes complètes quotidiennes, télécharger et restaurer, et changer d'ordinateur de caisse."
 h1: "Sauvegardes et données"
 lead: "Votre commerce existe à deux endroits, sur la caisse et en ligne, et la copie en ligne est sauvegardée chaque jour. Perdre un ordinateur ne fait pas perdre vos ventes."
 card_title: "Sauvegardes et données"

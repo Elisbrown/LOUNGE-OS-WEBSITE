@@ -2,7 +2,7 @@
 url: /features/qr-code-ordering/
 type: feature
 title: "QR Code Table Ordering for Restaurants and Bars | LoungeOS"
-description: "Guests scan one QR code, see your menu with photos and prices, pick their table and send the order. Staff accept it on the till. No app, no commission, FCFA prices."
+description: "Guests scan one QR code, see your menu with photos and prices, pick their table and order; staff accept it on the till. No app to install and no commission."
 h1: "QR code table ordering: guests order, your staff stay in control"
 label: "QR Code Ordering"
 lead: "One QR code on every table. Guests open your menu on their own phone, choose their table and send the order. A waiter accepts it on the till and it goes to the kitchen and bar like any other order."

@@ -5,7 +5,7 @@ lang: fr
 section: "Vendre"
 order: 4
 title: "Comptes clients et vente à crédit (payer plus tard) dans LoungeOS"
-description: "Mettez une vente sur le compte d'un client avec Payer plus tard, voyez qui doit quoi et depuis quand, et encaissez les remboursements en espèces ou Mobile Money."
+description: "Mettez une vente sur le compte d'un client avec Payer plus tard, voyez qui doit quoi et depuis quand, et encaissez les règlements en espèces ou Mobile Money."
 h1: "Comptes clients : payer plus tard"
 lead: "Les habitués qui paient en fin de mois, un club avec un compte courant, le cahier de crédit de la boutique : Payer plus tard remplace le cahier."
 card_title: "Comptes clients (payer plus tard)"

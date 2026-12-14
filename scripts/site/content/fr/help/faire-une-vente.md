@@ -5,7 +5,7 @@ lang: fr
 section: "Vendre"
 order: 1
 title: "Faire une vente dans LoungeOS : table, commande, paiement, reçu"
-description: "Faire une vente dans la caisse LoungeOS : table ou comptoir, envoi en cuisine et au bar, paiement en espèces ou Mobile Money, reçu."
+description: "Faire une vente dans la caisse LoungeOS, étape par étape : table ou comptoir, envoi en cuisine et au bar, paiement en espèces ou Mobile Money, puis le reçu."
 h1: "Faire une vente"
 lead: "Choisissez la table, ajoutez la commande, envoyez-la, encaissez, imprimez. Le même écran sert sur la caisse, une tablette ou un téléphone."
 card_title: "Faire une vente"

@@ -3,7 +3,7 @@ url: /fr/blog/logiciel-gestion-lounge-guide/
 type: blog
 lang: fr
 title: "Logiciel de gestion de lounge : le guide complet"
-description: "Ce qu'un logiciel de gestion de lounge doit gérer : espaces VIP, service bouteille, chicha, soirées, ardoises, rôles du personnel, écran bar et journal d'activité."
+description: "Ce qu'un logiciel de gestion de lounge doit gérer : espaces VIP, service bouteille, chicha, soirées, ardoises, rôles du personnel, écran bar et historique."
 h1: "Logiciel de gestion de lounge : le guide complet pour les gérants"
 category: "Opérations"
 lead: "Un lounge, c'est un restaurant, un bar et un carré VIP dans la même salle, souvent ouvert jusqu'à 3 h. Le logiciel qui le fait tourner doit gérer les trois sans ralentir le service."

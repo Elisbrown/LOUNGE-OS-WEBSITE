@@ -1,7 +1,7 @@
 ---
 url: /blog/end-of-day-cash-closing/
 type: blog
-title: "End-of-Day Cash Closing: A Step-by-Step Checklist for Shops and Bars"
+title: "End-of-Day Cash Closing Checklist for Shops, Bars and Restaurants"
 description: "How to close the till at the end of the day: count the cash, match MoMo and Orange Money, check voids and refunds, and explain every shortage. Free checklist."
 h1: "End-of-day cash closing: a step-by-step checklist"
 category: "Operations"

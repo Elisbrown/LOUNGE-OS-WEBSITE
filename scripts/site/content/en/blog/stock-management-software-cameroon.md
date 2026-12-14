@@ -1,7 +1,7 @@
 ---
 url: /blog/stock-management-software-cameroon/
 type: blog
-title: "Stock Management Software in Cameroon: 2026 Guide for Shops and Bars"
+title: "Stock Management Software in Cameroon: 2026 Guide for Shops, Bars"
 description: "Choosing stock management software in Cameroon for a shop, bar or restaurant: what it must do, local units and power cuts, the weekly count that stops losses."
 h1: "Stock management software in Cameroon: a guide for shops, bars and restaurants"
 category: "Inventory & finance"

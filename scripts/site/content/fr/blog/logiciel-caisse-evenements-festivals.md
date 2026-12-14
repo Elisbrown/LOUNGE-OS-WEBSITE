@@ -2,7 +2,7 @@
 url: /fr/blog/logiciel-caisse-evenements-festivals/
 type: blog
 lang: fr
-title: "Logiciel de caisse pour événements, concerts, mariages et festivals"
+title: "Logiciel de caisse pour événements, concerts, mariages, festivals"
 description: "Tenir une buvette ou un bar éphémère à un concert, un mariage ou un festival : caisse sur portable, téléphones en Wi-Fi local, sans internet, stock compté."
 h1: "Logiciel de caisse pour événements, concerts, mariages et festivals"
 category: "Opérations"

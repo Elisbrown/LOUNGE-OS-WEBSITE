@@ -3,7 +3,7 @@ url: /fr/blog/caisse-sur-tablette-telephone/
 type: blog
 lang: fr
 title: "Caisse sur tablette ou téléphone : Android, iPad, iPhone"
-description: "Une tablette ou un téléphone peut-il servir de caisse ? LoungeOS sur Android, iPhone et iPad, imprimantes, lecteurs, Wi-Fi avec une caisse, et limites hors ligne."
+description: "Une tablette ou un téléphone peut-il servir de caisse ? LoungeOS sur Android, iPhone et iPad, imprimantes, lecteurs, Wi-Fi avec une caisse et usage hors ligne."
 h1: "Une caisse sur tablette ou sur téléphone : ce qui marche et comment l'installer"
 category: "Opérations"
 lead: "Un téléphone ou une tablette peut prendre les commandes à table, vendre sur un marché ou tenir le comptoir d'une petite boutique. Voici ce que chaque appareil fait avec LoungeOS, comment imprimer et scanner, et comment continuer à vendre pendant les coupures."

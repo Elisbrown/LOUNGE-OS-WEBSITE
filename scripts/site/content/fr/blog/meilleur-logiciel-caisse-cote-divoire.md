@@ -3,7 +3,7 @@ url: /fr/blog/meilleur-logiciel-caisse-cote-divoire/
 type: blog
 lang: fr
 title: "Meilleur logiciel de caisse en Côte d'Ivoire (2026)"
-description: "Le meilleur logiciel de caisse en Côte d'Ivoire en 2026 pour maquis, restaurants et boutiques d'Abidjan : Wave, Orange Money, MTN, Moov, FCFA, hors ligne et FNE."
+description: "Le meilleur logiciel de caisse en Côte d'Ivoire en 2026 pour maquis, restaurants et boutiques d'Abidjan : Wave, Orange Money, MTN, Moov, FCFA, hors ligne."
 h1: "Le meilleur logiciel de caisse en Côte d'Ivoire en 2026"
 category: "Afrique"
 lead: "Un maquis plein à Yopougon ou un lounge à Cocody a besoin d'une caisse qui suit chaque casier, enregistre Wave et Orange Money avec la référence et tient quand internet coupe. Voici le comparatif, avec une mise au point honnête sur la FNE."

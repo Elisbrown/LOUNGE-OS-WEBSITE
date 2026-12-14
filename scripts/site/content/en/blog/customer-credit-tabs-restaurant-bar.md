@@ -2,7 +2,7 @@
 url: /blog/customer-credit-tabs-restaurant-bar/
 type: blog
 title: "Customer Credit in Bars and Shops: Run Tabs Without Losing Money"
-description: "How to give customers credit (tabs, pay later) in a bar, lounge, restaurant or shop without losing money: rules, limits, follow-up and replacing the credit notebook."
+description: "How to give customers credit (tabs, pay later) in a bar, lounge, restaurant or shop without losing money: rules, limits, follow-up and an end to the notebook."
 h1: "Customer credit and tabs: how to sell on credit without losing money"
 category: "Inventory & finance"
 lead: "Credit keeps your best customers coming back. It also quietly eats the cash you need for Monday's delivery. Here are the rules that keep tabs healthy, and how to replace the notebook."

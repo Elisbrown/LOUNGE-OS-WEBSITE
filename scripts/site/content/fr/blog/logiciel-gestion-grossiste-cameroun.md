@@ -3,7 +3,7 @@ url: /fr/blog/logiciel-gestion-grossiste-cameroun/
 type: blog
 lang: fr
 title: "Logiciel de gestion pour grossiste au Cameroun : le guide"
-description: "Logiciel pour grossistes, dépôts de boissons et distributeurs au Cameroun : cartons et casiers, crédit des détaillants, fournisseurs, plusieurs dépôts, hors ligne."
+description: "Logiciel pour grossistes, dépôts de boissons et distributeurs au Cameroun : cartons et casiers, crédit des détaillants, fournisseurs, plusieurs dépôts."
 h1: "Logiciel de gestion pour grossiste et dépôt au Cameroun : cartons, crédit et dépôts"
 category: "Guides d’achat"
 lead: "Un dépôt de boissons à Bonamoussadi ou un grossiste de Mboppi sort des centaines de cartons par jour, dont la moitié à crédit à des détaillants qui paient par tranches. Voici ce qu'un logiciel doit faire pour que les cartons, les soldes et les dépôts tombent juste."

@@ -3,7 +3,7 @@ url: /fr/blog/logiciel-caisse-restaurant-hotel/
 type: blog
 lang: fr
 title: "Logiciel hôtel avec chambres et caisse : comment choisir (2026)"
-description: "Choisir un logiciel d'hôtel : chambres et réservations, arrivées et départs, facturation sur la chambre, restaurant, bar et stock F&B."
+description: "Choisir un logiciel d'hôtel en Afrique : chambres et réservations, arrivées et départs, facturation sur la chambre, restaurant, bar, room service et stock F&B."
 h1: "Logiciel d'hôtel avec chambres, facturation sur la chambre et caisse : comment choisir en 2026"
 category: "Guides d’achat"
 lead: "La restauration d'un hôtel, c'est plusieurs commerces à la fois : un restaurant, un bar, parfois un bar de piscine, le room service et les événements. La caisse doit tout réunir. Voici quoi regarder."

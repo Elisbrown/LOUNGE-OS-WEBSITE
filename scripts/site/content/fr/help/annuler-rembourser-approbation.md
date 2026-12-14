@@ -5,7 +5,7 @@ lang: fr
 section: "Vendre"
 order: 5
 title: "Annuler, rembourser, rouvrir et validation par un responsable"
-description: "Annuler une commande, rembourser, rouvrir ou changer un prix dans LoungeOS : ce qui demande le PIN d'un responsable, et où c'est noté."
+description: "Annuler une commande, rembourser, rouvrir une note ou changer un prix dans LoungeOS : ce qui demande le PIN d'un responsable, et où chaque action est notée."
 h1: "Annulations, remboursements et validation"
 lead: "Les actions qui coûtent de l'argent passent par un responsable : retirer un article déjà envoyé, changer un prix, annuler, rembourser, rouvrir. Chacune est notée avec qui a demandé et qui a validé."
 card_title: "Annuler, rembourser et validation"

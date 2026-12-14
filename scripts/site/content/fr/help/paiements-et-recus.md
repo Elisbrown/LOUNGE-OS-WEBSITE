@@ -5,7 +5,7 @@ lang: fr
 section: "Bien démarrer"
 order: 6
 title: "Moyens de paiement, reçus, imprimantes et tiroir-caisse"
-description: "Réglez Mobile Money, Orange Money, carte et vos propres moyens de paiement, personnalisez le reçu, branchez l'imprimante 58 ou 80 mm, les bons cuisine et le tiroir."
+description: "Réglez Mobile Money, Orange Money, carte et vos propres moyens de paiement, personnalisez le reçu, branchez l'imprimante 58 ou 80 mm et le tiroir-caisse."
 h1: "Moyens de paiement, reçus et imprimantes"
 lead: "Choisissez comment vos clients paient, ce que dit le reçu et où il s'imprime. Chaque caisse peut avoir sa propre imprimante."
 card_title: "Paiements, reçus et imprimantes"

@@ -2,7 +2,7 @@
 url: /blog/pos-software-west-africa/
 type: blog
 title: "POS Software for West Africa: FCFA, Wave, MoMo and FNE"
-description: "Choosing POS software in Côte d'Ivoire, Senegal, Benin, Togo, Nigeria or Ghana: XOF and local currencies, Wave and mobile money, power cuts and e-invoicing rules."
+description: "Choosing POS software in Côte d'Ivoire, Senegal, Benin, Togo, Nigeria or Ghana: XOF and local currencies, Wave and mobile money, power cuts and e-invoicing."
 h1: "POS software for West Africa: what to check, country by country"
 category: "Africa"
 lead: "From maquis in Abidjan to chop bars in Accra and supermarkets in Lagos, West African businesses share three problems: power cuts, many ways to pay and new tax rules. Here is how to pick a till that handles all three."

@@ -2,7 +2,7 @@
 url: /blog/grill-and-pizzeria-pos/
 type: blog
 title: "POS for Grills, Pizzerias and Takeaway Kitchens"
-description: "How a grill, pizzeria or takeaway kitchen runs the evening rush with a POS: orders to the grill screen, phone and takeaway orders, ingredient stock and mobile money."
+description: "How a grill, pizzeria or takeaway kitchen runs the evening rush with a POS: orders to the grill screen, phone and takeaway orders, stock and mobile money."
 h1: "POS for grills, pizzerias and takeaway kitchens: surviving the evening rush"
 category: "Operations"
 lead: "Braised fish, soya, poulet DG, a stack of pizzas and twenty people waiting outside with their phones ringing. Here is how a till, a screen at the grill and a few simple rules keep orders, ingredients and money straight when the evening gets loud."
