@@ -1316,6 +1316,102 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   });
 })();
 
+// --- Contact form (contact pages) ---
+// Checks the fields as people fill them in, then posts the message to
+// account.loungeos.app, which files it in the Sigalix CRM (crm.sigalix.com).
+(function () {
+  var form = document.querySelector('form[data-contact]');
+  if (!form) return;
+  var M = {};
+  try { M = JSON.parse(form.getAttribute('data-msgs') || '{}'); } catch (e) {}
+  var btn = form.querySelector('button[type="submit"]');
+  var label = btn.innerHTML;
+  var banner = form.querySelector('.apply-error');
+  var done = document.getElementById('contact-done');
+  var opened = Date.now(); // the server refuses posts sent within seconds of opening (bots)
+  var touched = {};
+  // ?topic=demo (or support...) preselects the subject, for links from other pages
+  var want = (location.search.match(/[?&]topic=(\w+)/) || [])[1];
+  if (want && form.elements.topic.querySelector('option[value="' + want + '"]')) form.elements.topic.value = want;
+
+  function slot(name) {
+    var id = 'ct-' + name + '-err';
+    var el = document.getElementById(id);
+    if (el) return el;
+    var input = form.elements[name];
+    if (!input) return null;
+    el = document.createElement('p');
+    el.className = 'apply-msg';
+    el.id = id;
+    el.hidden = true;
+    (input.closest('.apply-field') || input.closest('.apply-consent')).appendChild(el);
+    var by = (input.getAttribute('aria-describedby') || '').split(' ').filter(Boolean);
+    if (by.indexOf(id) < 0) input.setAttribute('aria-describedby', by.concat(id).join(' '));
+    return el;
+  }
+  function mark(name, msg) {
+    var input = form.elements[name];
+    var el = slot(name);
+    if (!input || !el) return;
+    el.textContent = msg || '';
+    el.hidden = !msg;
+    if (msg) input.setAttribute('aria-invalid', 'true'); else input.removeAttribute('aria-invalid');
+  }
+  function val(name) { return (form.elements[name] && form.elements[name].value || '').trim(); }
+  var CHECKS = {
+    first_name: function () { return val('first_name').length >= 2 ? '' : M.first_name; },
+    email: function () { return /^[^\s@<>"(),;:]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/i.test(val('email')) ? '' : M.email; },
+    phone: function () { var v = val('phone'), n = v.replace(/\D/g, '').length; return /^[+\d\s().-]+$/.test(v) && n >= 8 && n <= 15 ? '' : M.phone; },
+    message: function () { return val('message').length >= 10 ? '' : M.message; },
+    consent: function () { return form.elements.consent.checked ? '' : M.consent; }
+  };
+  function check(name) { var msg = CHECKS[name](); mark(name, msg); return !msg; }
+  Object.keys(CHECKS).forEach(function (name) {
+    var input = form.elements[name];
+    input.addEventListener(input.type === 'checkbox' ? 'change' : 'blur', function () {
+      if (input.type !== 'checkbox' && !val(name) && !touched[name]) return;
+      touched[name] = true;
+      check(name);
+    });
+    input.addEventListener('input', function () { if (touched[name]) check(name); });
+  });
+  function say(msg) { banner.textContent = msg; banner.hidden = !msg; }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    say('');
+    var first = null;
+    Object.keys(CHECKS).forEach(function (name) {
+      touched[name] = true;
+      if (!check(name) && !first) first = form.elements[name];
+    });
+    if (first) { say(M.summary); first.focus(); return; }
+    btn.disabled = true;
+    btn.textContent = btn.getAttribute('data-sending');
+    form.elements.elapsed.value = String(Date.now() - opened);
+    fetch(form.getAttribute('data-contact'), { method: 'POST', body: new URLSearchParams(new FormData(form)), mode: 'cors' })
+      .then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, status: r.status, d: d }; });
+      }, function () { return { ok: false, status: 0, d: { error: M.network } }; })
+      .then(function (res) {
+        if (!res.ok || !res.d.ok) throw res;
+        try { if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form: 'contact', topic: form.elements.topic.value, page_path: location.pathname }); } catch (x) {}
+        form.hidden = true;
+        done.hidden = false;
+        done.focus();
+        done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      })
+      .catch(function (res) {
+        btn.disabled = false;
+        btn.innerHTML = label;
+        var d = (res && res.d) || {};
+        var msg = res && res.status === 429 ? M.busy : d.error || btn.getAttribute('data-error');
+        if (d.field && form.elements[d.field]) { mark(d.field, msg); say(M.summary); form.elements[d.field].focus(); }
+        else { say(msg); banner.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+      });
+  });
+})();
+
 /* ---------- 10. LAUNCH FILM (video facade) ----------
    The hero shows a local poster. Only when the visitor presses play is the
    YouTube player loaded, from the privacy-enhanced youtube-nocookie.com

@@ -673,6 +673,9 @@
   <url>
     <loc>https://loungeos.app/contact/</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loungeos.app/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loungeos.app/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loungeos.app/contact/"/>
   </url>
   <url>
     <loc>https://loungeos.app/download/</loc>
@@ -1496,6 +1499,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://loungeos.app/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://loungeos.app/fr/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loungeos.app/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://loungeos.app/fr/contact/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loungeos.app/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loungeos.app/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loungeos.app/contact/"/>
   </url>
   <url>
     <loc>https://loungeos.app/fr/cote-divoire/</loc>

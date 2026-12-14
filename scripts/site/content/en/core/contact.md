@@ -11,20 +11,26 @@ card_title: "Contact LoungeOS"
 no_hero_cta: true
 no_hero_image: true
 no_cta: false
+alternates:
+  fr: /fr/contact/
 related:
   - /faq/
   - /download/
   - /pricing/
 ---
 
+[[contact]]
+
+## Other ways to reach us
+
 <div class="info-grid">
   <div class="info-card">
-    <h3>Sales &amp; demos</h3>
-    <p>Plans, demos and any other question.<br /><a href="mailto:info@sigalix.com">info@sigalix.com</a><br /><a href="tel:+237689699688">+237 689 699 688</a></p>
+    <h3>WhatsApp and phone</h3>
+    <p>Sales, demos and support, in English or French.<br /><a href="https://wa.me/237689699688">WhatsApp: +237 689 699 688</a><br /><a href="tel:+237689699688">Call: +237 689 699 688</a></p>
   </div>
   <div class="info-card">
-    <h3>Technical support</h3>
-    <p>Installation, sign-in, setup, local network and troubleshooting.<br /><a href="mailto:support@loungeos.app">support@loungeos.app</a><br /><a href="tel:+237689699688">+237 689 699 688</a><br /><a href="https://wa.me/237689699688">WhatsApp: +237 689 699 688</a></p>
+    <h3>Email</h3>
+    <p>Sales and demos: <a href="mailto:info@sigalix.com">info@sigalix.com</a><br />Technical support: <a href="mailto:support@loungeos.app">support@loungeos.app</a></p>
   </div>
   <div class="info-card">
     <h3>Billing</h3>
@@ -47,7 +53,7 @@ When you contact support, please include your **business name**, the **email add
 
 ## Book a demo
 
-Want to see LoungeOS with your own products? Message us on [WhatsApp](https://wa.me/237689699688) or email [info@sigalix.com](mailto:info@sigalix.com) with your business type (restaurant, bar, hotel, shop, supermarket or other), your city and your number of staff, and we will arrange a one-to-one demo. You can also [start the free trial](https://app.loungeos.app/login) straight away: 14 days with Business features, and no payment up front.
+Want to see LoungeOS with your own products? Choose **Book a demo** in the form above, or message us on [WhatsApp](https://wa.me/237689699688), with your business type (restaurant, bar, hotel, shop, supermarket or other), your city and your number of staff, and we will arrange a one-to-one demo. You can also [start the free trial](https://app.loungeos.app/login) straight away: 14 days with Business features, and no payment up front.
 
 ## Where we are
 

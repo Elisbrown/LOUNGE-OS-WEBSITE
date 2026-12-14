@@ -91,7 +91,7 @@ Payez chaque mois, ou payez l'année en une fois et profitez de 2 mois offerts :
 
 ## Plusieurs établissements ou besoins sur mesure
 
-Plusieurs sites sont inclus dans la formule Pro : ouvrez un site avec une copie du menu, des tables, des réglages et de l'équipe, et voyez les ventes de tous sur une page. Voir [multi-établissements](/fr/fonctionnalites/multi-etablissements/). LoungeOS est conçu par [Sigalix](https://sigalix.com), une entreprise de logiciels sur mesure. Pour un besoin qui dépasse la formule Pro, écrivez à [info@sigalix.com](mailto:info@sigalix.com) ou [contactez-nous](/contact/).
+Plusieurs sites sont inclus dans la formule Pro : ouvrez un site avec une copie du menu, des tables, des réglages et de l'équipe, et voyez les ventes de tous sur une page. Voir [multi-établissements](/fr/fonctionnalites/multi-etablissements/). LoungeOS est conçu par [Sigalix](https://sigalix.com), une entreprise de logiciels sur mesure. Pour un besoin qui dépasse la formule Pro, écrivez à [info@sigalix.com](mailto:info@sigalix.com) ou [contactez-nous](/fr/contact/).
 
 ## Questions fréquentes
 

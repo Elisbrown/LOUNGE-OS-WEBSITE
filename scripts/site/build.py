@@ -320,7 +320,7 @@ MEGA = {
                 ]),
                 ("Company", [
                     ("info", "About", "Made by Sigalix in Cameroon", "/about/"),
-                    ("message", "Contact", "Email, phone and WhatsApp", "/contact/"),
+                    ("message", "Contact", "Form, WhatsApp and email", "/contact/"),
                     ("users", "Careers", "Join the team", "/careers/"),
                     ("globe", "Français", "LoungeOS en français", "/fr/"),
                 ]),
@@ -387,7 +387,7 @@ MEGA = {
                 ]),
                 ("Entreprise", [
                     ("info", "À propos", "Conçu par Sigalix au Cameroun", "/about/"),
-                    ("message", "Contact", "E-mail, téléphone et WhatsApp", "/contact/"),
+                    ("message", "Contact", "Formulaire, WhatsApp et e-mail", "/fr/contact/"),
                     ("users", "Carrières", "Rejoignez l'équipe", "/fr/carrieres/"),
                     ("globe", "English", "LoungeOS in English", "/"),
                 ]),
@@ -538,7 +538,7 @@ FOOTER = {
                       ("Nigeria (EN)", "/nigeria/"), ("Ghana (EN)", "/ghana/")]),
             ("Ressources", [("Blog", "/blog/"), ("Centre d'aide", "/fr/aide/"),
                             ("À propos", "/about/"), ("Carrières", "/fr/carrieres/"),
-                            ("Contact", "/contact/"), ("Confidentialité", "/fr/confidentialite/"),
+                            ("Contact", "/fr/contact/"), ("Confidentialité", "/fr/confidentialite/"),
                             ("Conditions", "/fr/conditions/"), ("Mentions légales", "/fr/mentions-legales/")]),
         ],
         "rights": "Tous droits réservés.",
@@ -948,6 +948,116 @@ def apply_form(key, lang):
 <div class="apply-done" id="apply-done" role="status" tabindex="-1" hidden><h2>{t['done_title']}</h2><p>{t['done_text']}</p></div>"""
 
 
+# ---------------------------------------------------------------- contact form
+# `[[contact]]` on the contact pages. Posts to account.loungeos.app/api/contact,
+# which files it in the Sigalix CRM (crm.sigalix.com): sales and demo questions
+# become CRM leads, support and billing questions Helpdesk tickets. The keys of
+# business types and places must match loungeos-account src/lib/contact.ts.
+CONTACT_URL = "https://account.loungeos.app/api/contact"
+CONTACT_T = {
+    "en": {
+        "title": "Send us a message", "intro": "We answer within one working day, in English or French.",
+        "topic": "What is it about?",
+        "topics": [("sales", "Plans and pricing"), ("demo", "Book a demo"), ("support", "Help with LoungeOS (support)"),
+                   ("billing", "Billing and payments"), ("other", "Something else")],
+        "first_name": "First name", "last_name": "Last name", "email": "Email", "phone": "Phone or WhatsApp",
+        "business": "Business name", "business_type": "Type of business", "place": "City or country",
+        "choose": "Choose…", "optional": "optional",
+        "types": [("lounge", "Lounge, bar or nightclub"), ("restaurant", "Restaurant"), ("fastfood", "Fast food, café or eatery"),
+                  ("boutique", "Clothes, shoes or boutique"), ("supermarket", "Supermarket or grocery"), ("pharmacy", "Pharmacy"),
+                  ("hardware", "Hardware store"), ("wholesale", "Wholesale"), ("hotel", "Hotel or guest house")],
+        "places": [("yaounde", "Yaoundé"), ("douala", "Douala"), ("buea", "Buea"), ("cameroon", "Elsewhere in Cameroon"),
+                   ("civ", "Côte d'Ivoire"), ("senegal", "Senegal"), ("africa", "Elsewhere in Africa"), ("world", "Outside Africa")],
+        "message": "Your message", "message_help": "For support, tell us which app you use (web, Windows, Mac or Android) and what you see on screen.",
+        "consent": 'I agree that Sigalix uses these details only to answer me, as described in the <a href="/privacy.html">privacy policy</a>.',
+        "send": "Send message", "sending": "Sending…",
+        "done_title": "Message sent. Thank you!",
+        "done_text": "The LoungeOS team will get back to you within one working day. For something urgent, message us on WhatsApp at +237 689 699 688.",
+        "error": "We could not send your message. Please try again, or message us on WhatsApp at +237 689 699 688.",
+        "v": {
+            "summary": "Please fix the highlighted fields below.",
+            "first_name": "Enter your first name.",
+            "email": "Enter a valid email address, like name@example.com.",
+            "phone": "Enter a phone or WhatsApp number with at least 8 digits, like +237 6XX XXX XXX.",
+            "message": "Write your message (at least 10 characters).",
+            "consent": "Tick the box to let us use your details to answer you.",
+            "network": "We could not reach our server. Check your internet connection and try again.",
+            "busy": "Too many messages from your connection. Please try again later, or message us on WhatsApp.",
+        },
+    },
+    "fr": {
+        "title": "Envoyez-nous un message", "intro": "Nous répondons sous un jour ouvré, en français ou en anglais.",
+        "topic": "C'est à quel sujet ?",
+        "topics": [("sales", "Formules et tarifs"), ("demo", "Réserver une démonstration"), ("support", "Aide avec LoungeOS (support)"),
+                   ("billing", "Facturation et paiements"), ("other", "Autre chose")],
+        "first_name": "Prénom", "last_name": "Nom", "email": "E-mail", "phone": "Téléphone ou WhatsApp",
+        "business": "Nom de l'entreprise", "business_type": "Type d'activité", "place": "Ville ou pays",
+        "choose": "Choisir…", "optional": "facultatif",
+        "types": [("lounge", "Lounge, bar ou boîte de nuit"), ("restaurant", "Restaurant"), ("fastfood", "Fast-food, café ou snack"),
+                  ("boutique", "Boutique, vêtements ou chaussures"), ("supermarket", "Supermarché ou alimentation"), ("pharmacy", "Pharmacie"),
+                  ("hardware", "Quincaillerie"), ("wholesale", "Commerce de gros"), ("hotel", "Hôtel ou maison d'hôtes")],
+        "places": [("yaounde", "Yaoundé"), ("douala", "Douala"), ("buea", "Buea"), ("cameroon", "Ailleurs au Cameroun"),
+                   ("civ", "Côte d'Ivoire"), ("senegal", "Sénégal"), ("africa", "Ailleurs en Afrique"), ("world", "Hors d'Afrique")],
+        "message": "Votre message", "message_help": "Pour le support, indiquez l'application utilisée (web, Windows, Mac ou Android) et ce que vous voyez à l'écran.",
+        "consent": "J'accepte que Sigalix utilise ces informations uniquement pour me répondre, comme décrit dans la <a href=\"/fr/confidentialite/\">politique de confidentialité</a>.",
+        "send": "Envoyer le message", "sending": "Envoi…",
+        "done_title": "Message envoyé. Merci !",
+        "done_text": "L'équipe LoungeOS vous répondra sous un jour ouvré. Pour une urgence, écrivez-nous sur WhatsApp au +237 689 699 688.",
+        "error": "Nous n'avons pas pu envoyer votre message. Réessayez ou écrivez-nous sur WhatsApp au +237 689 699 688.",
+        "v": {
+            "summary": "Veuillez corriger les champs signalés ci-dessous.",
+            "first_name": "Indiquez votre prénom.",
+            "email": "Indiquez une adresse e-mail valide, par exemple nom@exemple.com.",
+            "phone": "Indiquez un numéro de téléphone ou WhatsApp d'au moins 8 chiffres, par exemple +237 6XX XXX XXX.",
+            "message": "Écrivez votre message (au moins 10 caractères).",
+            "consent": "Cochez la case pour nous permettre d'utiliser vos informations pour vous répondre.",
+            "network": "Impossible de joindre notre serveur. Vérifiez votre connexion internet et réessayez.",
+            "busy": "Trop de messages depuis votre connexion. Réessayez plus tard ou écrivez-nous sur WhatsApp.",
+        },
+    },
+}
+
+
+def contact_form(lang):
+    t = CONTACT_T[lang]
+    opt = f' <span class="apply-opt">({t["optional"]})</span>'
+
+    def field(name, label, kind="text", req=True, auto="", extra=""):
+        a = f' autocomplete="{auto}"' if auto else ""
+        r = " required" if req else ""
+        return (f'<div class="apply-field"><label for="ct-{name}">{label}{"" if req else opt}</label>'
+                f'<input id="ct-{name}" name="{name}" type="{kind}"{r}{a}{extra} /></div>')
+
+    def select(name, label, options, req=False, first=True):
+        o = (f'<option value="">{t["choose"]}</option>' if first else "") + "".join(
+            f'<option value="{k}">{esc(v)}</option>' for k, v in options)
+        r = " required" if req else ""
+        return (f'<div class="apply-field"><label for="ct-{name}">{label}{"" if req else opt}</label>'
+                f'<select id="ct-{name}" name="{name}"{r}>{o}</select></div>')
+
+    msgs = esc(json.dumps(t["v"], ensure_ascii=False))
+    return f"""<form class="apply-form contact-form" id="message" data-contact="{CONTACT_URL}" data-msgs="{msgs}" novalidate>
+<h2 id="contact-title">{t['title']}</h2>
+<p class="apply-deadline">{t['intro']}</p>
+<input type="hidden" name="lang" value="{lang}" /><input type="hidden" name="elapsed" value="0" />
+{select("topic", t["topic"], t["topics"], req=True, first=False)}
+<div class="apply-grid">
+{field("first_name", t["first_name"], auto="given-name", extra=' maxlength="80"')}
+{field("last_name", t["last_name"], req=False, auto="family-name", extra=' maxlength="80"')}
+{field("email", t["email"], "email", auto="email", extra=' maxlength="140"')}
+{field("phone", t["phone"], "tel", auto="tel", extra=' maxlength="40"')}
+{field("business", t["business"], req=False, auto="organization", extra=' maxlength="140"')}
+{select("business_type", t["business_type"], t["types"])}
+{select("place", t["place"], t["places"])}
+</div>
+<div class="apply-field"><label for="ct-message">{t['message']}</label><textarea id="ct-message" name="message" rows="6" required minlength="10" maxlength="5000" aria-describedby="ct-message-help"></textarea><small id="ct-message-help">{t['message_help']}</small></div>
+<label class="apply-consent"><input type="checkbox" name="consent" value="yes" required /> <span>{t['consent']}</span></label>
+<p class="apply-error" role="alert" hidden></p>
+<button type="submit" class="btn btn-primary btn-lg" data-sending="{t['sending']}" data-error="{esc(t['error'])}">{t['send']} {ARROW}</button>
+</form>
+<div class="apply-done" id="contact-done" role="status" tabindex="-1" hidden><h2>{t['done_title']}</h2><p>{t['done_text']}</p></div>"""
+
+
 def job_posting(page):
     key = page["job"]
     job = JOBS[key]
@@ -1000,6 +1110,7 @@ def shortcodes(md, page, by_url):
     md = md.replace("[[cta]]", cta_box(lang, page_cta_title(page)))
     md = re.sub(r"\[\[include:(\w+)\]\]", lambda m: INCLUDES[m.group(1)](lang), md)
     md = re.sub(r"\[\[apply:([\w-]+)\]\]", lambda m: apply_form(m.group(1), lang), md)
+    md = md.replace("[[contact]]", contact_form(lang))
     return md
 
 
