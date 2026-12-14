@@ -21,7 +21,7 @@ alternates:
 takeaways:
   - "SambaPOS V5 Pro runs locally, so it does not depend on the internet. Setup and licences usually go through resellers, and prices are not published on its site."
   - "The trade-off is maintenance: a Windows machine acting as server, database backups, updates and custom rules that only your installer understands."
-  - "**LoungeOS** keeps the offline advantage (Windows and Mac tills sell for up to 7 days without internet) and adds a cloud copy, daily backups and a setup wizard, from US$10 a month."
+  - "**LoungeOS** keeps the offline advantage (Windows and Mac tills sell without internet, with no time limit) and adds a cloud copy, daily backups and a setup wizard, from US$10 a month."
   - "Other alternatives: Loyverse (simple, cloud), Odoo (full ERP), Lightspeed (larger venues)."
 related:
   - /blog/best-offline-restaurant-pos-systems/
@@ -51,14 +51,14 @@ The [SambaPOS site](https://sambapos.com/) offers a one-month free trial of the 
 
 | | Offline | Who maintains it | Remote access | Price model |
 |---|---|---|---|---|
-| **LoungeOS** | Windows and Mac tills keep every function up to 7 days | We do: cloud copy, daily backups, updates | Phone, tablet or any browser | US$10, 25 or 50 a month |
+| **LoungeOS** | Windows and Mac tills keep every function offline, no time limit | We do: cloud copy, daily backups, updates | Phone, tablet or any browser | US$10, 25 or 50 a month |
 | **SambaPOS** | Fully local | You or your reseller | Through add-ons | Licence through resellers |
 | **Loyverse** | Partial | Cloud | Yes | Free core, paid add-ons |
 | **Odoo** | POS session only | Integrator | Yes | Licence plus integrator |
 
 ### LoungeOS: SambaPOS's offline strength, without the server
 
-- **Offline where it matters:** the Windows and Mac tills keep your data on the computer and keep selling without internet for up to 7 days. Phones and tablets on the same Wi-Fi keep taking orders through the desktop app.
+- **Offline where it matters:** the Windows and Mac tills keep your data on the computer and keep selling without internet for as long as needed. Phones and tablets on the same Wi-Fi keep taking orders through the desktop app.
 - **A cloud copy and daily backups**, so a broken PC does not take your history with it.
 - **Set up in minutes:** a wizard asks your business type, currency, taxes, payment methods and opening hours, then suggests menu, stock and expense categories.
 - **Kitchen and bar screens**, tables, split bills, customer tabs, stock and accounting in one product.
@@ -74,7 +74,7 @@ From US$10 a month, with a 14-day free trial. [See pricing](/pricing/).
 
 ### Does LoungeOS work without internet like SambaPOS?
 
-On Windows and Mac, yes, for up to 7 days without syncing, with a warning during the last days. The web and Android apps need internet.
+On Windows and Mac, yes, for as long as needed, with no time limit. The web and Android apps need internet.
 
 ### Is SambaPOS free?
 

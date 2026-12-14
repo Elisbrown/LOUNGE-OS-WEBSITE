@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="fr" data-no-autolang>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logiciel de caisse boulangerie-pâtisserie : guide pratique</title>
+    <meta name="description" content="La caisse d&#x27;une boulangerie-pâtisserie : vente rapide au comptoir, production du jour et invendus, stock de farine, commandes de gâteaux avec acompte, Mobile Money." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/" />
+    <link rel="alternate" hreflang="en" href="https://loungeos.app/blog/bakery-pos-software/" />
+    <link rel="alternate" hreflang="fr" href="https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/" />
+    <link rel="alternate" hreflang="x-default" href="https://loungeos.app/blog/bakery-pos-software/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="LoungeOS" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Logiciel de caisse boulangerie-pâtisserie : guide pratique" />
+    <meta property="og:description" content="La caisse d&#x27;une boulangerie-pâtisserie : vente rapide au comptoir, production du jour et invendus, stock de farine, commandes de gâteaux avec acompte, Mobile Money." />
+    <meta property="og:url" content="https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/" />
+    <meta property="og:image" content="https://loungeos.app/images/og-loungeos.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="LoungeOS: offline POS for restaurants, bars and lounges" />
+    <meta property="article:published_time" content="2026-12-14" />
+    <meta property="article:modified_time" content="2026-12-14" data-auto="modified" />
+    <meta property="article:section" content="Opérations" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Logiciel de caisse boulangerie-pâtisserie : guide pratique" />
+    <meta name="twitter:description" content="La caisse d&#x27;une boulangerie-pâtisserie : vente rapide au comptoir, production du jour et invendus, stock de farine, commandes de gâteaux avec acompte, Mobile Money." />
+    <meta name="twitter:image" content="https://loungeos.app/images/og-loungeos.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css?v=22d45fece2" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="LoungeOS Blog" href="https://loungeos.app/blog/feed.xml" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://loungeos.app/#organization",
+      "name": "LoungeOS",
+      "url": "https://loungeos.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://loungeos.app/images/logo/loungeos-icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://loungeos.app/images/og-loungeos.jpg",
+      "description": "LoungeOS makes point of sale (POS) and business management software for every kind of business that sells: restaurants, bars, lounges, cafés, nightclubs, hotels, retail shops, supermarkets and more. LoungeOS is made by Sigalix.",
+      "email": "info@sigalix.com",
+      "telephone": "+237689699688",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CM"
+      },
+      "areaServed": [
+        "CM",
+        "Africa",
+        "Worldwide"
+      ],
+      "knowsLanguage": [
+        "en",
+        "fr"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "support@loungeos.app",
+          "telephone": "+237689699688",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "info@sigalix.com",
+          "telephone": "+237689699688",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "billing support",
+          "email": "billing@sigalix.com"
+        }
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Sigalix",
+        "url": "https://sigalix.com",
+        "email": "info@sigalix.com"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://loungeos.app/#website",
+      "url": "https://loungeos.app/",
+      "name": "LoungeOS",
+      "publisher": {
+        "@id": "https://loungeos.app/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/#webpage",
+      "url": "https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/",
+      "name": "Logiciel de caisse boulangerie-pâtisserie : guide pratique",
+      "description": "La caisse d'une boulangerie-pâtisserie : vente rapide au comptoir, production du jour et invendus, stock de farine, commandes de gâteaux avec acompte, Mobile Money.",
+      "inLanguage": "fr",
+      "isPartOf": {
+        "@id": "https://loungeos.app/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/#breadcrumb"
+      },
+      "dateModified": "2026-12-14",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://loungeos.app/images/screens/loungeos-help-fr-pos.webp"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/#article",
+      "headline": "Logiciel de caisse pour boulangerie et pâtisserie",
+      "description": "La caisse d'une boulangerie-pâtisserie : vente rapide au comptoir, production du jour et invendus, stock de farine, commandes de gâteaux avec acompte, Mobile Money.",
+      "image": [
+        "https://loungeos.app/images/screens/loungeos-help-fr-pos.webp",
+        "https://loungeos.app/images/og-loungeos.jpg"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://loungeos.app/#organization",
+        "name": "LoungeOS",
+        "url": "https://loungeos.app/about/"
+      },
+      "publisher": {
+        "@id": "https://loungeos.app/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/#webpage"
+      },
+      "inLanguage": "fr",
+      "articleSection": "Opérations",
+      "wordCount": 1750,
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Logiciel de caisse"
+        },
+        {
+          "@type": "Thing",
+          "name": "Boulangerie"
+        },
+        {
+          "@type": "Thing",
+          "name": "Pâtisserie"
+        },
+        {
+          "@type": "Thing",
+          "name": "Invendus"
+        },
+        {
+          "@type": "Thing",
+          "name": "Mobile Money"
+        }
+      ],
+      "mentions": {
+        "@id": "https://loungeos.app/#software"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://loungeos.app/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://loungeos.app/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Caisse boulangerie-pâtisserie",
+          "item": "https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loungeos.app/fr/blog/logiciel-caisse-boulangerie-patisserie/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel logiciel de caisse choisir pour une petite boulangerie ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Une caisse rapide au comptoir, qui enregistre la fournée et les invendus, suit les matières premières avec alertes et gère les acomptes sur les gâteaux. LoungeOS le fait sur un seul ordinateur pour 6 000 FCFA par mois au Cameroun, et vend aussi hors ligne.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment suivre les invendus de pain en fin de journée ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Saisissez la fournée du matin en entrée de stock et vendez normalement. À la fermeture, enregistrez le reste en perte avec un motif. Chaque semaine, comparez production, ventes et pertes par produit pour ajuster la fournée.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LoungeOS calcule-t-il les ingrédients utilisés à partir des recettes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Non. Les ingrédients sont des articles de stock avec unités, coûts et alertes, et vous saisissez leur consommation en sortie de stock ou par inventaire hebdomadaire. Vous obtenez quand même votre vrai coût matière sur la période.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment prendre un acompte sur un gâteau d’anniversaire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Saisissez le gâteau avec une note pour les détails, puis payez avec deux moyens : l’acompte maintenant en espèces ou en Mobile Money, le solde avec Payer plus tard sur le compte du client. Encaissez le solde au retrait.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on vendre des biscuits au poids et des viennoiseries par boîte ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Oui. Un produit peut être vendu au kg ou au g, et la caissière tape le poids. Une boîte de six est un lot du produit, avec son prix et son code-barres.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "La caisse fonctionne-t-elle pendant une coupure ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Oui, avec l’application Windows ou Mac. Ventes, stock et comptes clients continuent sans internet et se synchronisent au retour de la connexion. La batterie d’un portable couvre les courtes coupures de courant.<\/p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "x9n1mwb8c5");
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TNP53ZZW7K"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-TNP53ZZW7K");
+    </script>
+    <!-- Usercentrics CMP -->
+    <script id="usercentrics-cmp" src="https://app.usercentrics.eu/browser-ui/latest/loader.js" data-settings-id="SSwfY4ZtHuL22V" async></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+    <nav class="navbar" id="navbar" aria-label="Navigation principale">
+      <div class="nav-content">
+        <div class="nav-left">
+          <a href="/fr/" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.75rem;">
+            <img src="/images/logo/loungeos-logo.svg" alt="LoungeOS" width="148" height="26" class="nav-logo" />
+            <span class="nav-badge">Logiciel de caisse</span>
+          </a>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+          <a class="nav-plain nav-home" href="/fr/">Accueil</a>
+          <div class="nav-dropdown mega" data-mega="0">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="mega-0">Produit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+            <div class="mega-panel" id="mega-0">
+              <div class="mega-inner">
+                <button type="button" class="mega-back">‹ Retour</button>
+                <p class="mega-title">Produit</p>
+                <div class="mega-cols">
+<div class="mega-col"><p class="mega-heading">Vendre</p><ul>
+<li><a class="mega-item" href="/fr/fonctionnalites/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg><span><strong>Caisse</strong><small>Rapide au toucher et à la souris</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/hors-ligne-et-synchronisation/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 4.18-2.65"/><path d="M19 12.86a10 10 0 0 0-2.27-1.62"/><path d="M5 12.86a10 10 0 0 1 5.17-2.69"/><path d="M10.71 5.05A16 16 0 0 1 22 8.82"/><line x1="2" x2="22" y1="2" y2="22"/></svg><span><strong>Vente hors ligne</strong><small>Continue sans internet</small></span></a></li>
+<li><a class="mega-item" href="/fr/fonctionnalites/commande-qr-code/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg><span><strong>Commande par QR code</strong><small>Les clients commandent depuis leur téléphone</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/paiements-et-recus/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg><span><strong>Mobile money et paiements</strong><small>Espèces, MoMo, Orange Money, carte</small></span></a></li>
+<li><a class="mega-item" href="/fr/fonctionnalites/ventes-a-credit/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg><span><strong>Ventes à crédit</strong><small>Vendez maintenant, encaissez plus tard</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Gérer</p><ul>
+<li><a class="mega-item" href="/fr/aide/stocks-et-fournisseurs/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span><strong>Stocks</strong><small>Stock, fournisseurs et alertes</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/ecrans-cuisine-et-bar/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"/><path d="M6 17h12"/></svg><span><strong>Écrans cuisine et bar</strong><small>Chaque commande au bon poste</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/tables-et-salles/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18"/><path d="M5 9v12"/><path d="M19 9v12"/><path d="M3 5h18v4H3z"/></svg><span><strong>Tables et salles</strong><small>Zones, tables, additions partagées</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/comptabilite/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg><span><strong>Dépenses et comptabilité</strong><small>Des comptes qui suivent chaque vente</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/annuler-rembourser-approbation/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg><span><strong>Contrôle et sécurité</strong><small>PIN du responsable et journal</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Grandir</p><ul>
+<li><a class="mega-item" href="/fr/fonctionnalites/multi-etablissements/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg><span><strong>Plusieurs établissements</strong><small>Chaque magasin côte à côte</small></span></a></li>
+<li><a class="mega-item" href="/fr/fonctionnalites/application-mobile/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg><span><strong>Application mobile</strong><small>Ventes et alertes dans la poche</small></span></a></li>
+<li><a class="mega-item" href="/fr/telecharger/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span><strong>Télécharger</strong><small>Windows, Mac, Android et web</small></span></a></li>
+</ul></div>
+                </div>
+                <div class="mega-side"><a class="mega-feature" href="/fr/fonctionnalites/"><img src="/images/screens/loungeos-help-fr-pos-800.webp" alt="" width="800" height="430" loading="lazy" decoding="async" /><strong>Toutes les fonctionnalités</strong><span>Tout ce que fait LoungeOS, en français et en anglais.</span><em>Voir les fonctionnalités <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></em></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="nav-dropdown mega" data-mega="1">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="mega-1">Solutions <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+            <div class="mega-panel" id="mega-1">
+              <div class="mega-inner">
+                <button type="button" class="mega-back">‹ Retour</button>
+                <p class="mega-title">Solutions</p>
+                <div class="mega-cols">
+<div class="mega-col"><p class="mega-heading">Restauration</p><ul>
+<li><a class="mega-item" href="/fr/logiciel-caisse-restaurant/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg><span><strong>Restaurants</strong><small>Tables, cuisine et coût matière</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-bar-lounge/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg><span><strong>Bars, lounges &amp; boîtes de nuit</strong><small>Bouteilles, tables VIP, nuits longues</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-caisse-fast-food/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg><span><strong>Cafés &amp; fast-food</strong><small>Commandes au comptoir en secondes</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-hotel/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg><span><strong>Hôtels &amp; auberges</strong><small>Restaurant, bar et room service</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Commerces</p><ul>
+<li><a class="mega-item" href="/fr/logiciel-caisse-boutique/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg><span><strong>Vêtements, chaussures &amp; boutiques</strong><small>Codes-barres, stock et crédit</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-caisse-supermarche/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span><strong>Supermarchés &amp; épiceries</strong><small>Caisse rapide, plusieurs caisses</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-pharmacie/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg><span><strong>Pharmacies</strong><small>Chaque boîte comptée</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-caisse-quincaillerie/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 12-8.5 8.5c-.83.83-2.17.83-3 0 0 0 0 0 0 0a2.12 2.12 0 0 1 0-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></svg><span><strong>Quincailleries</strong><small>Crédit et livraisons</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-commerce-de-gros/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></svg><span><strong>Commerce de gros &amp; dépôts</strong><small>Cartons, crédit et dépôts</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Pays</p><ul>
+<li><a class="mega-item" href="/fr/cameroun/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Cameroun</strong><small>FCFA, MTN et Orange Money</small></span></a></li>
+<li><a class="mega-item" href="/fr/cote-divoire/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Côte d'Ivoire</strong><small>FCFA et mobile money</small></span></a></li>
+<li><a class="mega-item" href="/fr/senegal/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Sénégal</strong><small>FCFA, Wave et Orange Money</small></span></a></li>
+<li><a class="mega-item" href="/fr/afrique/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Afrique francophone</strong><small>Partout sur le continent</small></span></a></li>
+</ul></div>
+                </div>
+                <div class="mega-side"><a class="mega-feature" href="/fr/solutions/"><img src="/images/screens/loungeos-till-supermarket-800.webp" alt="" width="800" height="430" loading="lazy" decoding="async" /><strong>Chaque type d'activité</strong><span>Choisissez la vôtre pour voir ses écrans et son prix.</span><em>Voir toutes les activités <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></em></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="nav-dropdown mega" data-mega="2">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="mega-2">Ressources <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+            <div class="mega-panel" id="mega-2">
+              <div class="mega-inner">
+                <button type="button" class="mega-back">‹ Retour</button>
+                <p class="mega-title">Ressources</p>
+                <div class="mega-cols">
+<div class="mega-col"><p class="mega-heading">Apprendre</p><ul>
+<li><a class="mega-item" href="/fr/aide/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span><strong>Centre d'aide</strong><small>Guides pas à pas avec captures</small></span></a></li>
+<li><a class="mega-item" href="/blog/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span><strong>Blog</strong><small>Conseils pour mieux gérer</small></span></a></li>
+<li><a class="mega-item" href="/fr/faq/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span><strong>FAQ</strong><small>Réponses rapides avant de commencer</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Comparer</p><ul>
+<li><a class="mega-item" href="/fr/blog/loungeos-ou-loyverse/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span><strong>LoungeOS ou Loyverse</strong><small>Comparaison honnête</small></span></a></li>
+<li><a class="mega-item" href="/fr/blog/meilleur-logiciel-caisse-cameroun/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span><strong>Meilleur logiciel au Cameroun</strong><small>Les options comparées</small></span></a></li>
+<li><a class="mega-item" href="/fr/blog/logiciel-gestion-stock-cameroun/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span><strong>Gestion de stock au Cameroun</strong><small>Le guide</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Entreprise</p><ul>
+<li><a class="mega-item" href="/about/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span><strong>À propos</strong><small>Conçu par Sigalix au Cameroun</small></span></a></li>
+<li><a class="mega-item" href="/fr/contact/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span><strong>Contact</strong><small>Formulaire, WhatsApp et e-mail</small></span></a></li>
+<li><a class="mega-item" href="/fr/carrieres/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><strong>Carrières</strong><small>Rejoignez l'équipe</small></span></a></li>
+<li><a class="mega-item" href="/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>English</strong><small>LoungeOS in English</small></span></a></li>
+</ul></div>
+                </div>
+                <div class="mega-side"><a class="mega-feature" href="https://wa.me/237689699688" target="_blank" rel="noopener"><img src="/images/screens/loungeos-help-fr-pos-cart-800.webp" alt="" width="800" height="430" loading="lazy" decoding="async" /><strong>Écrivez-nous sur WhatsApp</strong><span>Une question avant de commencer ? Nous répondons en français et en anglais.</span><em>Discuter sur WhatsApp <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></em></a></div>
+              </div>
+            </div>
+          </div>
+          <a class="nav-plain" href="/fr/tarifs/">Tarifs</a>
+          <a class="nav-plain" href="/fr/telecharger/">Télécharger</a>
+          <div class="nav-mobile-cta">
+            <a href="https://app.loungeos.app/login" class="btn btn-primary">Essai gratuit</a>
+            <a href="https://app.loungeos.app/login" class="btn btn-secondary">Connexion</a>
+          </div>
+        </div>
+
+        <div class="nav-cta">
+          <div class="lang-selector">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 16px; height: 16px" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg>
+            <select id="customLangSelect" aria-label="Choisir la langue" onchange="changeLanguage(this.value)">
+              <option value="en">English</option>
+              <option value="fr" selected>Français</option>
+              <option value="es">Español</option>
+              <option value="de">Deutsch</option>
+              <option value="zh-CN">中文</option>
+              <option value="ar">العربية</option>
+              <option value="hi">हिन्दी</option>
+              <option value="pt">Português</option>
+              <option value="ru">Русский</option>
+              <option value="ja">日本語</option>
+            </select>
+          </div>
+          <a href="https://app.loungeos.app/login" class="nav-login" id="navLoginBtn">Connexion</a>
+          <a href="https://app.loungeos.app/login" class="btn btn-primary btn-sm" id="navCtaBtn">Essai gratuit</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+    <main id="main-content">
+      <header class="page-hero">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/fr/">Accueil</a> <span aria-hidden="true">›</span> <a href="/blog/">Blog</a> <span aria-hidden="true">›</span> <span aria-current="page">Caisse boulangerie-pâtisserie</span></nav>
+        <p class="section-label">Opérations</p>
+        <h1>Logiciel de caisse pour boulangerie et pâtisserie</h1>
+        <p class="lead">Une boulangerie fait des centaines de petits tickets avant 9 h, jette ce qui reste le soir et prend des commandes de gâteaux au téléphone entre les deux. La bonne caisse fait avancer la file du matin et vous montre où part l'argent de la farine.</p>
+        <div class="article-meta"><span>Par <a href="/about/">l'équipe LoungeOS</a></span><span>Publié le <time datetime="2026-12-14">14 décembre 2026</time></span><span>Mis à jour le <time datetime="2026-12-14" data-auto="modified">14 décembre 2026</time></span><span>8 min de lecture</span></div>
+        
+        
+      </header>
+      <article class="content-section" data-article="/fr/blog/logiciel-caisse-boulangerie-patisserie/" data-lang="fr" data-category="Opérations">
+        <div class="prose">
+<figure><img src="/images/screens/loungeos-help-fr-pos.webp" srcset="/images/screens/loungeos-help-fr-pos-800.webp 800w, /images/screens/loungeos-help-fr-pos.webp 1440w" sizes="(max-width: 800px) 100vw, 760px" width="1440" height="900" alt="La caisse LoungeOS en français avec la grille des produits en photo" fetchpriority="high" decoding="async" /></figure>
+<aside class="key-takeaways" data-track="takeaways"><h2>Points clés</h2><ul>
+<li>Une caisse de boulangerie doit gérer <strong>la vente rapide au comptoir</strong>, <strong>la production du jour et les invendus</strong>, et <strong>les commandes de gâteaux avec acompte</strong>.</li>
+<li>Dans LoungeOS, pains et viennoiseries peuvent être des <strong>articles de stock vendus en caisse</strong> : la fournée du matin en entrée de stock, <strong>les invendus en perte</strong> le soir.</li>
+<li>Farine, sucre, beurre et gaz sont suivis en stock avec <strong>alertes de stock bas</strong> ; LoungeOS <strong>ne déduit pas</strong> chaque ingrédient par recette, on saisit les sorties ou on fait un inventaire.</li>
+<li><strong>Acompte sur gâteau</strong> : une partie payée tout de suite en espèces ou Mobile Money, le reste sur le compte du client, avec les détails en note.</li>
+</ul></aside>
+<details class="toc" data-track="toc" open><summary>Dans ce guide</summary><ol>
+<li><a href="#ce-qui-rend-une-boulangerie-differente">Ce qui rend une boulangerie différente</a></li>
+<li><a href="#la-liste-de-controle-dune-caisse-de-boulangerie">La liste de contrôle d’une caisse de boulangerie</a></li>
+<li><a href="#encaisser-vite-au-comptoir">Encaisser vite au comptoir</a></li>
+<li><a href="#production-du-jour-et-invendus">Production du jour et invendus</a></li>
+<li><a href="#le-stock-de-farine-sucre-beurre-et-gaz">Le stock de farine, sucre, beurre et gaz</a></li>
+<li><a href="#commandes-de-gateaux-avec-acompte">Commandes de gâteaux avec acompte</a></li>
+<li><a href="#mobile-money-et-controle-de-la-caisse">Mobile Money et contrôle de la caisse</a></li>
+<li><a href="#produits-revendus-avec-date-de-peremption">Produits revendus avec date de péremption</a></li>
+<li><a href="#plusieurs-points-de-vente">Plusieurs points de vente</a></li>
+<li><a href="#materiel-et-prix">Matériel et prix</a></li>
+<li><a href="#et-les-autres-solutions">Et les autres solutions ?</a></li>
+<li><a href="#questions-frequentes">Questions fréquentes</a></li>
+</ol></details>
+<p>Un logiciel de caisse pour boulangerie doit faire trois choses : encaisser en quelques secondes une longue file de petits achats, montrer chaque jour ce qui a été produit, vendu et jeté, et suivre les commandes spéciales comme les gâteaux d’anniversaire avec leur acompte. S’il enregistre en plus le Mobile Money avec la référence et continue de fonctionner sans internet, il couvre l’essentiel des besoins d’une boulangerie-pâtisserie en Afrique.</p>
+<p>Transparence : nous faisons LoungeOS, un logiciel de caisse développé au Cameroun par Sigalix. Voici ce qui compte pour n’importe quelle caisse de boulangerie, puis la façon dont LoungeOS y répond, y compris ce qu’il ne fait pas.</p>
+<h2 id="ce-qui-rend-une-boulangerie-differente">Ce qui rend une boulangerie différente</h2>
+<ul>
+<li><strong>Le rush du matin.</strong> Entre 6 h et 9 h, c’est une file de clients pour une baguette, deux croissants ou un sachet de beignets. Chaque seconde au comptoir compte.</li>
+<li><strong>Des produits qui vieillissent vite.</strong> Le pain du matin vaut beaucoup moins le lendemain. L’invendu devient perte, repas du personnel ou pain de la veille à prix réduit.</li>
+<li><strong>La production avant la vente.</strong> Le boulanger consomme farine, sucre, beurre, œufs, levure et gaz bien avant le premier client. Le patron veut savoir si ce coût est maîtrisé.</li>
+<li><strong>Les commandes spéciales.</strong> Gâteaux de mariage ou d’anniversaire commandés à l’avance, souvent avec un acompte, un prénom à écrire et une heure de retrait.</li>
+<li><strong>Des rayons mixtes.</strong> Beaucoup de boulangeries revendent yaourts, jus, boissons et biscuits emballés, avec codes-barres et dates de péremption.</li>
+</ul>
+<h2 id="la-liste-de-controle-dune-caisse-de-boulangerie">La liste de contrôle d’une caisse de boulangerie</h2>
+<div aria-label="Tableau" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Besoin</th>
+<th>Ce qu’il faut chercher</th>
+<th>LoungeOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vente rapide</td>
+<td>Tuiles avec photos, recherche, rendu de monnaie</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td>Production et invendus</td>
+<td>Saisir la fournée et les restes</td>
+<td>Oui, entrées de stock et pertes</td>
+</tr>
+<tr>
+<td>Stock des matières premières</td>
+<td>Unités (sac, kg), coûts, alertes</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td>Déduction automatique par recette</td>
+<td>Fiche recette, nomenclature</td>
+<td>Non</td>
+</tr>
+<tr>
+<td>Commandes avec acompte</td>
+<td>Paiement partiel, solde plus tard, notes</td>
+<td>Oui, comptes clients et notes</td>
+</tr>
+<tr>
+<td>Lots</td>
+<td>Boîte de 6 viennoiseries à prix de lot</td>
+<td>Oui, unités et lots</td>
+</tr>
+<tr>
+<td>Vente au poids</td>
+<td>Biscuits ou bonbons au kilo</td>
+<td>Oui, kg, g et autres unités</td>
+</tr>
+<tr>
+<td>Péremption des produits revendus</td>
+<td>Lots datés, le plus ancien vendu d’abord</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td>Mobile Money</td>
+<td>Moyens séparés avec référence</td>
+<td>Oui, enregistré, non traité</td>
+</tr>
+<tr>
+<td>Hors ligne</td>
+<td>La caisse vend sans internet</td>
+<td>Oui, sur Windows et Mac</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="encaisser-vite-au-comptoir">Encaisser vite au comptoir</h2>
+<p>Dans l’assistant de configuration, choisissez le type <em>Fast-food, café ou snack</em> : il est pensé pour la vente au comptoir. Créez une table <em>Comptoir</em> (ou plusieurs, utilisées comme numéros d’attente) et vendez depuis la <strong>grille de photos</strong>. Une nouvelle caissière trouve le « pain au chocolat » à sa photo, sans apprendre de codes. Les déclinaisons gèrent les tailles, par exemple petit ou grand pain, part ou gâteau entier, chacune à son prix. En espèces, la monnaie à rendre s’affiche. Voir la page <a href="/fr/logiciel-caisse-fast-food/">caisse pour fast-food, café et boulangerie</a>.</p>
+<p>Les <strong>lots</strong> aident aussi : une « boîte de 6 croissants » est un lot du produit croissant, avec son prix et son code-barres, qui retire six croissants du stock. Les produits <strong>au poids</strong> (biscuits secs, bonbons au kilo) se règlent en kg ou en g, et la caissière tape le poids.</p>
+<h2 id="production-du-jour-et-invendus">Production du jour et invendus</h2>
+<p>C’est là que la plupart des boulangeries perdent de l’argent sans le voir. Une routine simple avec LoungeOS :</p>
+<ol>
+<li><strong>Créez pains et viennoiseries comme articles de stock vendus en caisse</strong>, chacun avec son prix de vente et un coût de revient estimé.</li>
+<li><strong>Chaque matin, saisissez la fournée en entrée de stock</strong>, par exemple 300 baguettes et 120 croissants, avec la référence « Production 14 déc ».</li>
+<li><strong>Vendez normalement.</strong> Chaque vente retire une unité, et un produit épuisé est grisé : personne ne vend ce qui n’existe plus.</li>
+<li><strong>À la fermeture, enregistrez ce qui reste en perte</strong> (ou gardez-le en stock si vous vendez le pain de la veille moins cher). Chaque perte garde la quantité, le motif, le nom et l’heure.</li>
+<li><strong>Chaque semaine, comparez</strong> production, ventes et pertes par produit. Si 15 % des croissants partent à la poubelle tous les mardis, cuisez-en moins le mardi.</li>
+</ol>
+<p>Avec les formules Business et Pro, les pertes de stock passent en charges dans la <a href="/fr/aide/comptabilite/">comptabilité</a> : votre compte de résultat montre les vraies pertes, pas seulement les ventes.</p>
+<figure><img alt="La liste des articles de stock LoungeOS avec unités, coûts et état" decoding="async" height="900" loading="lazy" sizes="(max-width: 800px) 100vw, 960px" src="/images/screens/loungeos-help-fr-stock-items.webp" srcset="/images/screens/loungeos-help-fr-stock-items-800.webp 800w, /images/screens/loungeos-help-fr-stock-items.webp 1440w" width="1440"/><figcaption>Chaque article a son unité, son coût et son seuil d'alerte.</figcaption></figure>
+<h2 id="le-stock-de-farine-sucre-beurre-et-gaz">Le stock de farine, sucre, beurre et gaz</h2>
+<p>Créez chaque matière première comme article de stock avec son unité (sac de 50 kg, kg, litre, plaquette de 30 œufs, bouteille de gaz), son coût, son fournisseur et un <strong>seuil minimum</strong>. Quand la farine passe sous le seuil, le tableau de bord et l’application mobile préviennent le gérant, et vous commandez avant la grosse fournée du samedi. Les livraisons se saisissent avec le bon du fournisseur. Le guide <a href="/fr/aide/stocks-et-fournisseurs/">stocks et fournisseurs</a> montre chaque étape.</p>
+<p>Une limite à connaître : <strong>LoungeOS ne déduit pas automatiquement chaque ingrédient selon une recette.</strong> Vous saisissez la consommation en sortie de stock (deux sacs de farine utilisés aujourd’hui, par exemple) ou vous comptez la réserve une fois par semaine et enregistrez l’écart. Cet inventaire hebdomadaire suffit pour connaître votre vrai coût matière : stock de départ + achats − stock final.</p>
+<h2 id="commandes-de-gateaux-avec-acompte">Commandes de gâteaux avec acompte</h2>
+<ol>
+<li>Saisissez le gâteau sur la commande du client et ajoutez une <strong>note</strong> à l’article : « Prénom : Marie, chocolat, retrait samedi 15 h ». La note s’imprime sur le bon et s’affiche sur l’<a href="/fr/aide/ecrans-cuisine-et-bar/">écran cuisine</a> si votre laboratoire en utilise un.</li>
+<li>Au paiement, choisissez <strong>Deux moyens</strong> : l’acompte en espèces ou en Mobile Money, et le solde avec <strong>Payer plus tard</strong> sur le compte du client.</li>
+<li>Le jour du retrait, retrouvez le client dans les <a href="/fr/fonctionnalites/ventes-a-credit/">ventes à crédit</a> et encaissez le solde.</li>
+</ol>
+<p>La vente compte le jour de la commande, l’acompte compte comme argent encaissé, et vous savez toujours quels clients ont un solde à payer. LoungeOS n’a pas de calendrier de précommandes séparé : notez la date de retrait dans la note et regardez les comptes ouverts chaque matin.</p>
+<div class="cta-box" data-track="cta">
+<h2>Faites votre prochain service avec LoungeOS</h2>
+<p>Créez votre compte, répondez à l'assistant de configuration et votre activité est prête dès le premier jour. Essai gratuit de 14 jours avec les fonctionnalités Business, sans paiement à l'avance.</p>
+<div class="cta-actions">
+<a class="btn btn-primary btn-lg" href="https://app.loungeos.app/login">Essai gratuit</a>
+<a class="btn btn-secondary btn-lg" href="/fr/telecharger/">Télécharger pour Windows</a>
+</div>
+</div>
+<h2 id="mobile-money-et-controle-de-la-caisse">Mobile Money et contrôle de la caisse</h2>
+<p>Créez un moyen de paiement par porte-monnaie accepté : MTN Mobile Money, Orange Money, Wave ou autre, plus les espèces et la carte sur le terminal de votre banque. Chacun peut exiger la <strong>référence de transaction</strong> du message du client. À la clôture, comparez les références avec l’historique de chaque compte ; une vente sans paiement correspondant saute aux yeux. LoungeOS enregistre les paiements, il ne les traite pas. Lisez aussi notre guide de la <a href="/fr/blog/cloture-de-caisse-journaliere/">clôture de caisse journalière</a>.</p>
+<p>Chaque caissière a son compte et change d’utilisateur avec un PIN sur la caisse partagée. Les annulations demandent un motif et le gérant, et tout s’inscrit au journal d’activité.</p>
+<h2 id="produits-revendus-avec-date-de-peremption">Produits revendus avec date de péremption</h2>
+<p>Pour les yaourts, jus et produits emballés, activez les dates de péremption dans les Paramètres et saisissez le lot et la date à la réception. La page Dates de péremption liste ce qui expire bientôt, les ventes prennent le lot le plus ancien, et un lot périmé passe en perte en un geste.</p>
+<h2 id="plusieurs-points-de-vente">Plusieurs points de vente</h2>
+<p>Une boulangerie avec un laboratoire central et deux boutiques peut gérer chaque boutique comme une succursale, avec son stock et son équipe. La formule Pro montre les ventes de toutes les succursales côte à côte. Voir <a href="/fr/fonctionnalites/multi-etablissements/">multi-établissements</a>.</p>
+<h2 id="materiel-et-prix">Matériel et prix</h2>
+<p>Un ordinateur avec l’application Windows ou Mac au comptoir (il vend sans internet et tient les courtes coupures sur batterie), une imprimante thermique 80 mm et, pour les produits revendus, une douchette. Avec l’application Android, le patron suit les ventes depuis chez lui.</p>
+<div aria-label="Tableau" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Formule</th>
+<th>Prix mensuel</th>
+<th>Pour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Starter</td>
+<td>6 000 FCFA</td>
+<td>Un comptoir : 2 utilisateurs, 2 appareils, stock, comptes clients, rapports du jour</td>
+</tr>
+<tr>
+<td>Business</td>
+<td>15 000 FCFA</td>
+<td>5 utilisateurs, 5 appareils, dépenses, comptabilité, équipes et contrôle de caisse</td>
+</tr>
+<tr>
+<td>Pro</td>
+<td>30 000 FCFA</td>
+<td>Plusieurs boutiques, utilisateurs illimités, vue d’ensemble</td>
+</tr>
+</tbody>
+</table></div>
+<p>Toutes les formules commencent par 14 jours d’essai gratuit avec les fonctions Business. Voir les <a href="/fr/tarifs/">tarifs</a>.</p>
+<h2 id="et-les-autres-solutions">Et les autres solutions ?</h2>
+<p>Les caisses de boulangerie françaises sont conçues autour de la certification NF525, une exigence de la France, et vendues avec du matériel dédié. Les grands logiciels nord-américains publient des guides détaillés pour les boulangeries, mais ils reposent sur leur propre paiement par carte, absent de la plupart des pays d’Afrique centrale et de l’Ouest. Des développeurs locaux proposent des logiciels sur mesure, souvent avec un coût de départ élevé et des délais de plusieurs mois. Si la déduction automatique par recette est indispensable pour vous dès le premier jour, demandez à chaque éditeur une démonstration avant de choisir.</p>
+<h2 id="questions-frequentes">Questions fréquentes</h2>
+<h3 id="quel-logiciel-de-caisse-choisir-pour-une-petite-boulangerie">Quel logiciel de caisse choisir pour une petite boulangerie ?</h3>
+<p>Une caisse rapide au comptoir, qui enregistre la fournée et les invendus, suit les matières premières avec alertes et gère les acomptes sur les gâteaux. LoungeOS le fait sur un seul ordinateur pour 6 000 FCFA par mois au Cameroun, et vend aussi hors ligne.</p>
+<h3 id="comment-suivre-les-invendus-de-pain-en-fin-de-journee">Comment suivre les invendus de pain en fin de journée ?</h3>
+<p>Saisissez la fournée du matin en entrée de stock et vendez normalement. À la fermeture, enregistrez le reste en perte avec un motif. Chaque semaine, comparez production, ventes et pertes par produit pour ajuster la fournée.</p>
+<h3 id="loungeos-calcule-t-il-les-ingredients-utilises-a-partir-des-recettes">LoungeOS calcule-t-il les ingrédients utilisés à partir des recettes ?</h3>
+<p>Non. Les ingrédients sont des articles de stock avec unités, coûts et alertes, et vous saisissez leur consommation en sortie de stock ou par inventaire hebdomadaire. Vous obtenez quand même votre vrai coût matière sur la période.</p>
+<h3 id="comment-prendre-un-acompte-sur-un-gateau-danniversaire">Comment prendre un acompte sur un gâteau d’anniversaire ?</h3>
+<p>Saisissez le gâteau avec une note pour les détails, puis payez avec deux moyens : l’acompte maintenant en espèces ou en Mobile Money, le solde avec Payer plus tard sur le compte du client. Encaissez le solde au retrait.</p>
+<h3 id="peut-on-vendre-des-biscuits-au-poids-et-des-viennoiseries-par-boite">Peut-on vendre des biscuits au poids et des viennoiseries par boîte ?</h3>
+<p>Oui. Un produit peut être vendu au kg ou au g, et la caissière tape le poids. Une boîte de six est un lot du produit, avec son prix et son code-barres.</p>
+<h3 id="la-caisse-fonctionne-t-elle-pendant-une-coupure">La caisse fonctionne-t-elle pendant une coupure ?</h3>
+<p>Oui, avec l’application Windows ou Mac. Ventes, stock et comptes clients continuent sans internet et se synchronisent au retour de la connexion. La batterie d’un portable couvre les courtes coupures de courant.</p>
+
+        </div>
+      </article>
+      <section class="related-section" data-track="related">
+        <h2 class="section-title">À lire aussi</h2>
+        <div class="card-grid">
+<a class="post-card" href="/fr/logiciel-caisse-fast-food/">
+  <img src="/images/screens/loungeos-pos-order-screen-800.webp" width="800" height="430" alt="Cafés &amp; fast-food" loading="lazy" decoding="async" />
+  <div class="post-card-body">
+    <span class="tag">Caisse fast-food &amp; café</span>
+    <h3>Cafés &amp; fast-food</h3>
+    <p>Commandes au comptoir rapides, écran cuisine et stock pour fast-foods, snacks et cafés.</p>
+    <span class="read-more">En savoir plus →</span>
+  </div>
+</a>
+<a class="post-card" href="/fr/blog/meilleur-logiciel-caisse-snack-fast-food/">
+  <img src="/images/screens/loungeos-help-fr-kitchen-800.webp" width="800" height="430" alt="L&#x27;écran cuisine LoungeOS avec les colonnes En attente, En cours et Prêt" loading="lazy" decoding="async" />
+  <div class="post-card-body">
+    <span class="tag">Guides d’achat</span>
+    <h3>Meilleur logiciel de caisse pour snack et fast-food</h3>
+    <p>Commande rapide, écran cuisine, à emporter et hors ligne.</p>
+    <span class="read-more">Lire le guide →</span>
+  </div>
+</a>
+<a class="post-card" href="/fr/blog/logiciel-gestion-stock-cameroun/">
+  <img src="/images/screens/loungeos-help-fr-inventory-800.webp" width="800" height="430" alt="La vue d&#x27;ensemble du stock LoungeOS avec les articles suivis, le stock faible, les ruptures et la valeur" loading="lazy" decoding="async" />
+  <div class="post-card-body">
+    <span class="tag">Guides d’achat</span>
+    <h3>Logiciel de gestion de stock au Cameroun</h3>
+    <p>Ce qu&#x27;il doit faire, la routine de comptage, et comment éviter les pertes.</p>
+    <span class="read-more">Lire le guide →</span>
+  </div>
+</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-grid footer-grid-wide">
+        <div class="footer-brand">
+          <img src="/images/logo/loungeos-logo-white.svg" alt="LoungeOS" width="159" height="28" class="footer-logo" />
+          <p>Logiciel de caisse et de gestion pour toutes les entreprises qui vendent. Conçu par <a href="https://sigalix.com">Sigalix</a> au Cameroun, utilisé en Afrique et au-delà.</p>
+          <div class="footer-worldwide">
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg> Web, Windows, Mac &amp; Android</span>
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg> Français &amp; anglais</span>
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg> Vente hors ligne sur ordinateur</span>
+          </div>
+          <p class="footer-contact">
+            <a href="mailto:support@loungeos.app">support@loungeos.app</a><br />
+            <a href="mailto:info@sigalix.com">info@sigalix.com</a><br />
+            <a href="tel:+237689699688">+237 689 699 688</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Produit</h3>
+          <a href="/fr/fonctionnalites/">Fonctionnalités</a>
+          <a href="/fr/tarifs/">Tarifs</a>
+          <a href="/fr/telecharger/">Télécharger</a>
+          <a href="/fr/faq/">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h3>Solutions</h3>
+          <a href="/fr/logiciel-caisse-restaurant/">Logiciel de caisse restaurant</a>
+          <a href="/fr/logiciel-gestion-bar-lounge/">Logiciel bar &amp; lounge</a>
+          <a href="/fr/logiciel-caisse-fast-food/">Caisse fast-food &amp; café</a>
+          <a href="/fr/logiciel-gestion-hotel/">Logiciel de gestion hôtel</a>
+          <a href="/fr/logiciel-caisse-boutique/">Caisse boutique de vêtements</a>
+          <a href="/fr/logiciel-caisse-supermarche/">Caisse supermarché</a>
+          <a href="/fr/logiciel-gestion-pharmacie/">Logiciel pharmacie</a>
+          <a href="/fr/logiciel-caisse-quincaillerie/">Caisse quincaillerie</a>
+          <a href="/fr/logiciel-gestion-commerce-de-gros/">Commerce de gros</a>
+          <a href="/fr/solutions/">Toutes les activités</a>
+        </div>
+        <div class="footer-col">
+          <h3>Pays</h3>
+          <a href="/fr/cameroun/">Cameroun</a>
+          <a href="/fr/cote-divoire/">Côte d'Ivoire</a>
+          <a href="/fr/senegal/">Sénégal</a>
+          <a href="/cameroon/">Cameroon (EN)</a>
+          <a href="/nigeria/">Nigeria (EN)</a>
+          <a href="/ghana/">Ghana (EN)</a>
+        </div>
+        <div class="footer-col">
+          <h3>Ressources</h3>
+          <a href="/blog/">Blog</a>
+          <a href="/fr/aide/">Centre d'aide</a>
+          <a href="/about/">À propos</a>
+          <a href="/fr/carrieres/">Carrières</a>
+          <a href="/fr/contact/">Contact</a>
+          <a href="/fr/confidentialite/">Confidentialité</a>
+          <a href="/fr/conditions/">Conditions</a>
+          <a href="/fr/mentions-legales/">Mentions légales</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 LoungeOS. Tous droits réservés.</p>
+        <a href="https://app.loungeos.app/login" class="btn btn-outline-light btn-sm" id="footerCtaBtn">Commencer l'essai gratuit <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></a>
+      </div>
+    </footer>
+    <div id="google_translate_element" style="display: none"></div>
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          { pageLanguage: "fr", autoDisplay: false },
+          "google_translate_element",
+        );
+      }
+    </script>
+    <script defer type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script defer src="/app.js?v=e3c0d9de4d"></script>
+  </body>
+</html>

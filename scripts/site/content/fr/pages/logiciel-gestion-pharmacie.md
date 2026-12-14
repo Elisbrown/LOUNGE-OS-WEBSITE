@@ -55,7 +55,7 @@ Chaque employé a son compte et son code PIN. Annulations, remboursements et cha
 
 [[cta]]
 
-## Ce que LoungeOS ne fait pas encore
+## Ce que LoungeOS ne fait pas
 
 LoungeOS est un outil de caisse et de stock : il ne vérifie pas les ordonnances ni les interactions et ne remplace pas les registres exigés par votre autorité de tutelle.
 

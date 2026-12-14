@@ -19,7 +19,7 @@ about: ["Loyverse", "LoungeOS", "POS comparison", "Restaurant POS"]
 takeaways:
   - "**Loyverse** is free for the core POS, with paid add-ons per store: US$7 (sales history), US$25 (employee management) and US$25 (advanced inventory) a month in November 2026."
   - "**LoungeOS** is one monthly price in FCFA (6,000, 15,000 or 30,000) that includes staff roles, stock, tables, kitchen and bar screens and customer tabs; accounting and QR ordering from the Business plan."
-  - "Offline, Loyverse keeps selling but disables refunds and hides stock levels. The LoungeOS Windows and Mac tills keep every function for up to 7 days."
+  - "Offline, Loyverse keeps selling but disables refunds and hides stock levels. The LoungeOS Windows and Mac tills keep every function offline, with no time limit."
   - "Pick Loyverse for a single counter with stable internet and one or two staff. Pick LoungeOS for table service, a separate bar and kitchen, several staff and frequent cuts."
 related:
   - /blog/loyverse-alternatives/
@@ -46,7 +46,7 @@ Disclosure: we make LoungeOS. Where Loyverse is the better choice, we say so.
 | Full sales history | Paid add-on: US$7/month per store | Included |
 | Tables and floors | Open tickets and predefined tickets | Floors, tables with status, waiter sections, split by item, move, merge |
 | Kitchen and bar screens | Kitchen display app | Separate kitchen and bar screens, routed by category |
-| Selling without internet | Keeps selling; refunds disabled, stock levels hidden ([Loyverse help](https://help.loyverse.com/help/offline-work-of-pos)) | Windows and Mac tills keep every function for up to 7 days, then sync |
+| Selling without internet | Keeps selling; refunds disabled, stock levels hidden ([Loyverse help](https://help.loyverse.com/help/offline-work-of-pos)) | Windows and Mac tills keep every function, with no time limit, then sync |
 | Mobile money | Custom payment types | MTN MoMo and Orange Money ready, with a transaction reference on each sale |
 | Customer credit | Customer list and loyalty program | Customer tabs (pay later) with balances and part payments |
 | QR table ordering | Not built in | Business and Pro plans |
@@ -66,7 +66,7 @@ If you only need the free core, Loyverse wins on price. If you need control over
 
 Loyverse runs from the cloud and keeps a device selling when the connection drops. Its own help centre lists what stops: refunds, new customers, stock levels and negative-stock alerts, integrated card terminals, and the back office until the device syncs.
 
-The LoungeOS Windows and Mac apps keep a full copy of the business on the till computer. During a cut, staff keep ordering, the kitchen and bar keep receiving tickets, payments, refunds, tabs and stock all work, and everything syncs when the internet is back. A till that has not synced for 7 days becomes read-only until it connects once. See [selling offline](/features/offline-pos/).
+The LoungeOS Windows and Mac apps keep a full copy of the business on the till computer. During a cut, staff keep ordering, the kitchen and bar keep receiving tickets, payments, refunds, tabs and stock all work, and everything syncs when the internet is back. There is no time limit offline. See [selling offline](/features/offline-pos/).
 
 ## Tables, bar and kitchen
 

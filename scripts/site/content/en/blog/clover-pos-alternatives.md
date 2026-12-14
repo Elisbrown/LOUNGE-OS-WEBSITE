@@ -53,7 +53,7 @@ Disclosure: we make LoungeOS, one of the alternatives below.
 - **Tables, kitchen and bar screens, split bills and tabs** for full-service venues.
 - **Staff control:** roles, PINs, manager approvals and an activity log.
 - **Stock, expenses and double-entry accounting** from the Business plan.
-- **Offline selling** on Windows and Mac for up to 7 days.
+- **Offline selling** on Windows and Mac, with no time limit.
 
 From US$10 a month, with a 14-day free trial. [See pricing](/pricing/).
 

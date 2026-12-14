@@ -48,7 +48,7 @@ Transparence : nous faisons LoungeOS, au Cameroun. Nous présentons aussi les au
 
 | | Pendant les coupures | MoMo / OM | Payer en FCFA | Français | Idéal pour |
 |---|---|---|---|---|---|
-| **LoungeOS** | Oui, caisses Windows et Mac, jusqu'à 7 jours | Intégré, avec références | Oui, MoMo, OM ou carte | Oui | Bars, lounges, restaurants, boutiques |
+| **LoungeOS** | Oui, caisses Windows et Mac, sans limite de durée | Intégré, avec références | Oui, MoMo, OM ou carte | Oui | Bars, lounges, restaurants, boutiques |
 | **Loyverse** | En partie : la vente continue, remboursements et stock s'arrêtent | Moyens personnalisés | Modules en US$ par carte | Oui | Un comptoir, internet stable |
 | **Odoo** | En partie : la session de caisse marche hors ligne, le reste a besoin du serveur | Modules partenaires | Par les partenaires locaux | Oui | Entreprises qui veulent un ERP complet |
 | **SambaPOS** | Oui, serveur Windows local | Moyens personnalisés | Par les revendeurs | Oui | Établissements avec support technique |
@@ -64,7 +64,7 @@ LoungeOS est un logiciel de caisse et de gestion développé au Cameroun par Sig
 - **Le prix** : 6 000, 15 000 ou 30 000 FCFA par mois, essai gratuit de 14 jours, payé par mobile money ou carte. Support WhatsApp au +237 689 699 688.
 - **En plus** : [commande par QR code](/fr/fonctionnalites/commande-qr-code/), [sites](/fr/fonctionnalites/multi-etablissements/), comptabilité et [application Android](/fr/fonctionnalites/application-mobile/) avec notifications.
 
-**Limites** : pas encore d'application iPhone (on utilise l'application web), pas de paiement par carte intégré, et pas encore d'articles au poids pour les supermarchés.
+**Limites** : pas d'application iPhone (on utilise l'application web) et pas de paiement par carte intégré.
 
 ## 2. Loyverse : le départ gratuit
 

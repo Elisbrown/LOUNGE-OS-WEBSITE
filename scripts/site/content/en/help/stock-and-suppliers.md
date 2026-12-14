@@ -77,7 +77,7 @@ Open the **Suppliers** tab and press **Add Supplier**: name, contact person, pho
 
 ### Do sales take stock off automatically?
 
-Products with a quantity, and stock items sold on the till, come off at each sale. Ingredients used in cooked dishes are recorded as stock out or by a count; recipes that take off each ingredient are not in LoungeOS yet.
+Products with a quantity, and stock items sold on the till, come off at each sale. Ingredients used in cooked dishes are recorded as stock out or by a count; LoungeOS does not take off each ingredient of a recipe at the sale.
 
 ### How do I find where stock went missing?
 

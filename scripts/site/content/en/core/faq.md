@@ -50,7 +50,7 @@ Yes, for Android 7.0 or later. The Android app needs an internet connection. It 
 
 ### Does LoungeOS work without internet?
 
-Yes, in the Windows and Mac apps. They keep your business's data on the computer, keep selling without internet and sync automatically when the connection comes back. After 7 days without syncing, the till becomes read-only until it reconnects, and a warning shows during the last 2 days. Read-only means past orders, reports, printing and exports still work, but you cannot make new sales or edits. The web app and the Android app need internet. See [offline POS](/features/offline-pos/).
+Yes, in the Windows and Mac apps. They keep your business's data on the computer, keep selling without internet and sync automatically when the connection comes back. There is no time limit: they keep working fully offline for as long as needed. The web app and the Android app need internet. See [offline POS](/features/offline-pos/).
 
 ### What hardware do I need?
 
@@ -106,7 +106,7 @@ Yes. Every plan starts with a 14-day free trial with Business features, and ther
 
 ### What is the difference between the plans?
 
-Starter covers the point of sale, tables, kitchen and bar screens, inventory, customer tabs, receipts and daily reports for 2 users on 2 devices. Business adds expenses, accounting, weekly and monthly reports, QR code table ordering and shifts with cash control, for 5 users on 5 devices. Pro gives unlimited users, 10 or more devices, several branches with an all-branches overview, payroll with payslips, and priority support. Email alerts are coming soon.
+Starter covers the point of sale, tables, kitchen and bar screens, inventory, customer tabs, receipts and daily reports for 2 users on 2 devices. Business adds expenses, accounting, weekly and monthly reports, QR code table ordering and shifts with cash control, for 5 users on 5 devices. Pro gives unlimited users, 10 or more devices, several branches with an all-branches overview, payroll with payslips, and priority support. Email alerts come with Business and Pro.
 
 ### How do I pay?
 

@@ -75,7 +75,7 @@ The app keeps you signed in: there is no automatic sign-out after 30 minutes lik
 
 ### Is there an iPhone app?
 
-Not yet. On an iPhone, open [app.loungeos.app](https://app.loungeos.app) in Safari and use **Share**, **Add to Home Screen**.
+No. On an iPhone, open [app.loungeos.app](https://app.loungeos.app) in Safari and use **Share**, **Add to Home Screen**.
 
 ### Does the phone app work without internet?
 

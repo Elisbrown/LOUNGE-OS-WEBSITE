@@ -49,7 +49,7 @@ Tipping flows, US tax handling and payroll are strengths in the US and irrelevan
 
 | | Best for | Hardware | Offline | Price model |
 |---|---|---|---|---|
-| **LoungeOS** | Restaurants, bars, lounges, hotels, shops anywhere | Your own Windows, Mac, Android or any browser | Windows and Mac tills keep every function up to 7 days | US$10, 25 or 50 a month |
+| **LoungeOS** | Restaurants, bars, lounges, hotels, shops anywhere | Your own Windows, Mac, Android or any browser | Windows and Mac tills keep every function offline, no time limit | US$10, 25 or 50 a month |
 | **Lightspeed Restaurant** | Larger venues in its markets | iPad | Offline mode | From US$69 a month |
 | **TouchBistro** | iPad restaurants in North America | iPad and TouchBistro hardware | Local network | From US$69 a month |
 | **SambaPOS** | Venues with IT support | Windows server and terminals | Local | Licence through resellers |
@@ -60,7 +60,7 @@ Tipping flows, US tax handling and payroll are strengths in the US and irrelevan
 Waiters take orders on a phone or tablet at the table, food goes to the kitchen screen and drinks to the bar screen, and the cashier takes payment with whatever method the guest uses. LoungeOS runs in any modern browser and as apps for Windows, Mac and Android, so you start with the devices you have.
 
 - **Kitchen and bar screens** in every plan, with no per-screen fee.
-- **Offline selling** on Windows and Mac for up to 7 days, with automatic sync.
+- **Offline selling** on Windows and Mac with no time limit, and automatic sync.
 - **Your payment methods:** cash, card on any terminal, transfer and mobile money.
 - **Staff roles, PINs, manager approvals and an activity log** to stop voids and under-ringing.
 - **Stock, expenses and accounting** in the same system.

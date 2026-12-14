@@ -465,7 +465,7 @@
           "name": "Faut-il la fibre pour utiliser LoungeOS ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "<p>Non. Les applications Windows et Mac continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion. N’importe quelle connexion, y compris les données mobiles, permet la synchronisation. Après 7 jours sans synchronisation, la caisse passe en lecture seule jusqu’à ce qu’elle se reconnecte. L’application web et l’application Android ont besoin d’internet.<\/p>"
+            "text": "<p>Non. Les applications Windows et Mac continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion. N’importe quelle connexion, y compris les données mobiles, permet la synchronisation, et il n’y a aucune limite de durée hors ligne. L’application web et l’application Android ont besoin d’internet.<\/p>"
           }
         },
         {
@@ -688,7 +688,7 @@
 <li><strong>Les téléphones et tablettes</strong> fonctionnent sur batterie et se connectent à la caisse par le Wi-Fi, pas par internet.</li>
 <li>Les commandes partent en cuisine et au bar, les additions sont réglées et les stocks mis à jour, <strong>sans internet</strong>. Tout se synchronise automatiquement au retour de la connexion.</li>
 </ol>
-<p>Une caisse peut vendre hors ligne pendant 7 jours. Après 7 jours sans synchronisation, elle passe en lecture seule jusqu’à ce qu’elle se reconnecte ; un avertissement s’affiche pendant les 2 derniers jours. L’application web et l’application Android ont besoin d’internet.</p>
+<p>Une caisse Windows ou Mac fonctionne entièrement hors ligne aussi longtemps que nécessaire, sans limite de durée, et se synchronise au retour de la connexion. L’application web et l’application Android ont besoin d’internet.</p>
 <p>Voir notre guide : <a href="/fr/blog/coupures-courant-internet-restaurant/">gérer un restaurant pendant les coupures de courant et d’internet</a>.</p>
 <h2 id="partout-au-cameroun">Partout au Cameroun</h2>
 <p>LoungeOS équipe des établissements dans toutes les villes du pays : <strong>Douala</strong> (Akwa, Bonapriso, Bonamoussadi, Kotto, Makepe), <strong>Yaoundé</strong> (Bastos, Omnisport, Essos, Mvan, Biyem-Assi), <strong>Bafoussam, Bamenda, Buea, Limbé, Kribi, Garoua, Maroua, Ngaoundéré, Bertoua, Ebolowa</strong>. Le logiciel ne dépend pas de votre localisation : un ordinateur Windows ou un Mac, un téléphone ou une tablette Android, ou tout appareil avec un navigateur récent suffit pour commencer.</p>
@@ -729,14 +729,14 @@
 <h3 id="pouvez-vous-maider-a-installer-loungeos-a-douala-ou-yaounde">Pouvez-vous m’aider à installer LoungeOS à Douala ou Yaoundé ?</h3>
 <p>La plupart des établissements installent LoungeOS eux-mêmes : créez votre compte, répondez à l’assistant de configuration, puis installez l’application Windows ou Mac depuis la <a href="/fr/telecharger/">page Télécharger</a> et connectez-vous avec le même compte. Pour de l’aide, contactez l’assistance à <a href="mailto:support@loungeos.app">support@loungeos.app</a> ou au +237 689 699 688. Pour une démonstration, écrivez à <a href="mailto:info@sigalix.com">info@sigalix.com</a> ou appelez le +237 689 699 688.</p>
 <h3 id="faut-il-la-fibre-pour-utiliser-loungeos">Faut-il la fibre pour utiliser LoungeOS ?</h3>
-<p>Non. Les applications Windows et Mac continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion. N’importe quelle connexion, y compris les données mobiles, permet la synchronisation. Après 7 jours sans synchronisation, la caisse passe en lecture seule jusqu’à ce qu’elle se reconnecte. L’application web et l’application Android ont besoin d’internet.</p>
+<p>Non. Les applications Windows et Mac continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion. N’importe quelle connexion, y compris les données mobiles, permet la synchronisation, et il n’y a aucune limite de durée hors ligne. L’application web et l’application Android ont besoin d’internet.</p>
 <h3 id="loungeos-convient-il-a-un-snack-bar-ou-un-cabaret">LoungeOS convient-il à un snack-bar ou un cabaret ?</h3>
 <p>Oui. Les bars profitent surtout de l’écran bar, du suivi des bouteilles et des annulations contrôlées. Voir <a href="/fr/logiciel-gestion-bar-lounge/">bars et lounges</a>.</p>
 <h3 id="puis-je-payer-mon-abonnement-en-mobile-money">Puis-je payer mon abonnement en Mobile Money ?</h3>
 <p>Oui. Choisissez votre formule sur <a href="https://account.loungeos.app">account.loungeos.app</a> et payez par MTN Mobile Money, Orange Money, carte ou PayPal. Le montant est prélevé en FCFA, et les factures et reçus vous sont envoyés par e-mail. Pour toute question de facturation : <a href="mailto:billing@sigalix.com">billing@sigalix.com</a>.</p>
         </div>
       </section>
-      <section style="padding: 0 1.5rem 1rem"><div class="cta-box">
+      <section style="padding: 0 1.5rem 1rem"><div class="cta-box" data-track="cta">
   <h2>Faites votre prochain service avec LoungeOS</h2>
   <p>Créez votre compte, répondez à l'assistant de configuration et votre activité est prête dès le premier jour. Essai gratuit de 14 jours avec les fonctionnalités Business, sans paiement à l'avance.</p>
   <div class="cta-actions">
@@ -744,7 +744,7 @@
     <a class="btn btn-secondary btn-lg" href="/fr/telecharger/">Télécharger pour Windows</a>
   </div>
 </div></section>
-      <section class="related-section">
+      <section class="related-section" data-track="related">
         <h2 class="section-title">Découvrir aussi</h2>
         <div class="card-grid">
 <a class="post-card" href="/fr/blog/coupures-courant-internet-restaurant/">
@@ -849,6 +849,6 @@
       }
     </script>
     <script defer type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-    <script defer src="/app.js?v=9c10cc5d0b"></script>
+    <script defer src="/app.js?v=e3c0d9de4d"></script>
   </body>
 </html>

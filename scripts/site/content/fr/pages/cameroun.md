@@ -52,7 +52,7 @@ Les coupures font partie du quotidien des commerces camerounais : des délestage
 2. **Les téléphones et tablettes** fonctionnent sur batterie et se connectent à la caisse par le Wi-Fi, pas par internet.
 3. Les commandes partent en cuisine et au bar, les additions sont réglées et les stocks mis à jour, **sans internet**. Tout se synchronise automatiquement au retour de la connexion.
 
-Une caisse peut vendre hors ligne pendant 7 jours. Après 7 jours sans synchronisation, elle passe en lecture seule jusqu'à ce qu'elle se reconnecte ; un avertissement s'affiche pendant les 2 derniers jours. L'application web et l'application Android ont besoin d'internet.
+Une caisse Windows ou Mac fonctionne entièrement hors ligne aussi longtemps que nécessaire, sans limite de durée, et se synchronise au retour de la connexion. L'application web et l'application Android ont besoin d'internet.
 
 Voir notre guide : [gérer un restaurant pendant les coupures de courant et d'internet](/fr/blog/coupures-courant-internet-restaurant/).
 
@@ -80,7 +80,7 @@ La plupart des établissements installent LoungeOS eux-mêmes : créez votre com
 
 ### Faut-il la fibre pour utiliser LoungeOS ?
 
-Non. Les applications Windows et Mac continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion. N'importe quelle connexion, y compris les données mobiles, permet la synchronisation. Après 7 jours sans synchronisation, la caisse passe en lecture seule jusqu'à ce qu'elle se reconnecte. L'application web et l'application Android ont besoin d'internet.
+Non. Les applications Windows et Mac continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion. N'importe quelle connexion, y compris les données mobiles, permet la synchronisation, et il n'y a aucune limite de durée hors ligne. L'application web et l'application Android ont besoin d'internet.
 
 ### LoungeOS convient-il à un snack-bar ou un cabaret ?
 

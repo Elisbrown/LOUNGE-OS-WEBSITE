@@ -54,7 +54,7 @@ Chaque article vendu sort du stock. Livraisons, casse et corrections sont enregi
 
 [[cta]]
 
-## Ce que LoungeOS ne fait pas encore
+## Ce que LoungeOS ne fait pas
 
 LoungeOS ne fait pas de devis ni de bons de livraison, et n'a pas de grille de prix à part pour les professionnels : un responsable modifie le prix d'une vente avec son code PIN. Chaque vente donne un reçu imprimé ou PDF.
 

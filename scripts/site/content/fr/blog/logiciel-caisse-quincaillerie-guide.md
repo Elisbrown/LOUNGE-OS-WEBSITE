@@ -21,7 +21,7 @@ alternates:
   en: /blog/hardware-store-pos-software/
 takeaways:
   - "Une quincaillerie a besoin de trouver vite n'importe quel article, de prix fixes que les vendeurs ne peuvent pas changer, du crédit pour les entrepreneurs avec paiements partiels, et d'alertes de stock."
-  - "**LoungeOS** couvre tout cela dès 10 US$ (6 000 FCFA) par mois, avec plusieurs magasins côte à côte sur Pro. Unités et colis, devis et prix pour professionnels arrivent bientôt."
+  - "**LoungeOS** couvre tout cela dès 10 US$ (6 000 FCFA) par mois, avec plusieurs magasins côte à côte sur Pro, et les unités et colis (une vis ou la boîte)."
   - "**Odoo** convient si vous avez besoin de devis, factures et bons de livraison dès aujourd'hui ; **Zoho Inventory** gère le stock mais n'a pas de caisse."
 related:
   - /fr/logiciel-caisse-quincaillerie/
@@ -45,7 +45,7 @@ Transparence : nous éditons LoungeOS. Nous disons quand un autre produit convie
 
 | | Idéal pour | Crédit chantiers | Devis et bons de livraison | Prix |
 |---|---|---|---|---|
-| **LoungeOS** | Une ou plusieurs quincailleries | Comptes clients avec paiements partiels | Bientôt | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
+| **LoungeOS** | Une ou plusieurs quincailleries | Comptes clients avec paiements partiels | Non, reçus imprimés ou PDF | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
 | **Odoo** | ERP complet | Oui | Oui | Licence plus intégrateur |
 | **Zoho Inventory** | Stock et achats seulement | Via factures | Oui | 29 à 249 US$ par mois, sans caisse |
 | **Loyverse** | Petits comptoirs | Limité | Non | Base gratuite |
@@ -58,7 +58,7 @@ Transparence : nous éditons LoungeOS. Nous disons quand un autre produit convie
 - **Stock, fournisseurs et valeur du stock.**
 - **Plusieurs magasins** en sites, côte à côte sur Pro.
 
-**Bientôt :** unités et colis (une vis ou la boîte), devis, factures et bons de livraison, prix pour professionnels.
+**Également inclus :** unités et colis (une vis ou la boîte), chaque colis avec son prix et son code-barres. **Non inclus :** devis, factures et bons de livraison, et prix pour professionnels. Un responsable modifie le prix d'une vente avec son code PIN.
 
 Voir [LoungeOS pour les quincailleries](/fr/logiciel-caisse-quincaillerie/) et [les tarifs](/fr/tarifs/).
 

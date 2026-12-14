@@ -61,7 +61,7 @@ Oui. Chaque établissement crée ses propres moyens de paiement : ajoutez Wave �
 
 ### Le logiciel fonctionne-t-il sans internet ?
 
-Oui, avec les applications Windows et Mac. La caisse continue de vendre sans internet, les téléphones passent par votre Wi-Fi, et tout se synchronise au retour de la connexion. Après 7 jours sans synchronisation, la caisse passe en lecture seule jusqu'à ce qu'elle se reconnecte ; un avertissement s'affiche pendant les 2 derniers jours. L'application web et l'application Android ont besoin d'internet.
+Oui, avec les applications Windows et Mac. La caisse continue de vendre sans internet, les téléphones passent par votre Wi-Fi, et tout se synchronise au retour de la connexion. Il n'y a aucune limite de durée hors ligne. L'application web et l'application Android ont besoin d'internet.
 
 ### Peut-on suivre la bière par casier ?
 

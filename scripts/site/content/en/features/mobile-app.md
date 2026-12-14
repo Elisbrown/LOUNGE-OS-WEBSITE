@@ -67,11 +67,11 @@ Download the APK from the [download page](/download/) on an Android 7 or later p
 
 ### Is there an iPhone app?
 
-Not yet. iPhone users open [app.loungeos.app](https://app.loungeos.app) in Safari and add it to the home screen.
+No. iPhone users open [app.loungeos.app](https://app.loungeos.app) in Safari and add it to the home screen.
 
 ### Is the app on the Play Store?
 
-Not yet. Install the APK from loungeos.app/download. When a new version comes out, download it again from the same page.
+No. Install the APK from loungeos.app/download. When a new version comes out, download it again from the same page.
 
 ### Does each phone count as a device?
 

@@ -58,7 +58,7 @@ The setup wizard asks for your currency and taxes. XAF (FCFA), USD, EUR, GBP, NG
 
 ### Does LoungeOS connect to the MTN MoMo or Orange Money API?
 
-LoungeOS records mobile money payments with their transaction reference. It does not currently trigger payment requests to the operator. The customer pays to your merchant number or code, and the cashier enters the reference.
+LoungeOS records mobile money payments with their transaction reference. It does not trigger payment requests to the operator. The customer pays to your merchant number or code, and the cashier enters the reference.
 
 ### Can one bill be paid with cash and mobile money?
 

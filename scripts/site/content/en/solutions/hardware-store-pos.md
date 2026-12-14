@@ -53,7 +53,7 @@ Every item sold comes off the stock count. Deliveries, breakages and corrections
 
 [[cta]]
 
-## What LoungeOS does not do yet
+## What LoungeOS does not do
 
 LoungeOS does not make formal quotes or delivery notes, and it has no separate price list for trade customers: a manager changes the price on a sale with their PIN. Every sale gives a printed or PDF receipt.
 

@@ -88,4 +88,4 @@ Yes. Choose the unit that matches how you count, for example bottles for beer so
 
 ### Does inventory work offline?
 
-Yes, in the Windows and Mac apps. Sales keep updating stock levels without internet, and everything syncs automatically when the connection comes back. After 7 days without syncing, the till becomes read-only until it reconnects. The web app and the Android app need internet.
+Yes, in the Windows and Mac apps. Sales keep updating stock levels without internet, and everything syncs automatically when the connection comes back, however long the outage lasts. The web app and the Android app need internet.

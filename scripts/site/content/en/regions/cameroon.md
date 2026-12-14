@@ -53,7 +53,7 @@ Outages are a fact of business life in Cameroon. Load shedding was announced for
 2. **Phones and tablets** run on battery and connect to the till over your Wi-Fi, not over the internet.
 3. Orders reach the kitchen and bar, bills are paid and stock is updated, **without any internet**. Everything syncs automatically when the connection comes back.
 
-A till can sell offline for 7 days. After 7 days without syncing, it becomes read-only until it reconnects, and a warning shows during the last 2 days. The web app and the Android app need internet. Read the full checklist in [running a restaurant during power and internet outages](/blog/run-a-restaurant-during-power-and-internet-outages/).
+A Windows or Mac till keeps working fully offline for as long as needed, with no time limit, and syncs when the connection is back. The web app and the Android app need internet. Read the full checklist in [running a restaurant during power and internet outages](/blog/run-a-restaurant-during-power-and-internet-outages/).
 
 ## Where LoungeOS is used
 
@@ -83,7 +83,7 @@ Yes. Choose your plan on [account.loungeos.app](https://account.loungeos.app) an
 
 ### Do I need fibre internet to use LoungeOS?
 
-No. The Windows and Mac apps keep selling without internet and sync automatically when the connection comes back. Any connection, including mobile data, lets the till sync. After 7 days without syncing, the till becomes read-only until it reconnects. The web app and the Android app need internet.
+No. The Windows and Mac apps keep selling without internet and sync automatically when the connection comes back. Any connection, including mobile data, lets the till sync, and there is no time limit offline. The web app and the Android app need internet.
 
 ### Can you help me set up LoungeOS in Douala or Yaoundé?
 

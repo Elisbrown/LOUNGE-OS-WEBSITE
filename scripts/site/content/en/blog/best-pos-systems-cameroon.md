@@ -45,7 +45,7 @@ Disclosure: we make LoungeOS, in Cameroon. We include the other systems Cameroon
 
 | | Works through cuts | MoMo / OM | Pay in FCFA | French | Best for |
 |---|---|---|---|---|---|
-| **LoungeOS** | Yes, Windows and Mac tills, up to 7 days | Built in, with references | Yes, by MoMo, OM or card | Yes | Bars, lounges, restaurants, shops |
+| **LoungeOS** | Yes, Windows and Mac tills, no time limit | Built in, with references | Yes, by MoMo, OM or card | Yes | Bars, lounges, restaurants, shops |
 | **Loyverse** | Partly: sales continue, refunds and stock levels stop | As custom payment types | Add-ons billed in US$ by card | Yes | One counter, stable internet |
 | **Odoo POS** | Partly: POS session works offline, back office needs the server | Through partner modules | Through local partners | Yes | Businesses that want a full ERP |
 | **SambaPOS** | Yes, local Windows server | As custom payment types | Through resellers | Yes | Venues with IT support |
@@ -61,7 +61,7 @@ LoungeOS is point of sale and management software developed in Cameroon by Sigal
 - **Price:** 6,000, 15,000 or 30,000 FCFA a month, 14-day free trial, paid by mobile money or card. Support on WhatsApp at +237 689 699 688.
 - **Also:** [QR table ordering](/features/qr-code-ordering/), [branches](/features/multi-branch/), accounting, and an [Android app](/features/mobile-app/) with notifications.
 
-**Limits:** no iPhone app yet (iPhone uses the web app), no integrated card processing, and no weighed items for supermarkets yet.
+**Limits:** no iPhone app (iPhone uses the web app) and no integrated card processing.
 
 ## 2. Loyverse: the free start
 

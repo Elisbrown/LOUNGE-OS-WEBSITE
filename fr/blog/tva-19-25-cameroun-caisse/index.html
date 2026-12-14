@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="fr" data-no-autolang>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TVA 19,25 % au Cameroun : calcul et paramétrage de la caisse</title>
+    <meta name="description" content="TVA à 19,25 % au Cameroun (17,5 % plus 10 % de centimes additionnels communaux) : calcul HT et TTC, reçus et paramétrage de la taxe dans votre caisse." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/" />
+    <link rel="alternate" hreflang="en" href="https://loungeos.app/blog/vat-on-sales-cameroon-pos/" />
+    <link rel="alternate" hreflang="fr" href="https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/" />
+    <link rel="alternate" hreflang="x-default" href="https://loungeos.app/blog/vat-on-sales-cameroon-pos/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="LoungeOS" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="TVA 19,25 % au Cameroun : calcul et paramétrage de la caisse" />
+    <meta property="og:description" content="TVA à 19,25 % au Cameroun (17,5 % plus 10 % de centimes additionnels communaux) : calcul HT et TTC, reçus et paramétrage de la taxe dans votre caisse." />
+    <meta property="og:url" content="https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/" />
+    <meta property="og:image" content="https://loungeos.app/images/og-loungeos.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="LoungeOS: offline POS for restaurants, bars and lounges" />
+    <meta property="article:published_time" content="2026-12-14" />
+    <meta property="article:modified_time" content="2026-12-14" data-auto="modified" />
+    <meta property="article:section" content="Gestion et finances" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TVA 19,25 % au Cameroun : calcul et paramétrage de la caisse" />
+    <meta name="twitter:description" content="TVA à 19,25 % au Cameroun (17,5 % plus 10 % de centimes additionnels communaux) : calcul HT et TTC, reçus et paramétrage de la taxe dans votre caisse." />
+    <meta name="twitter:image" content="https://loungeos.app/images/og-loungeos.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css?v=22d45fece2" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="LoungeOS Blog" href="https://loungeos.app/blog/feed.xml" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://loungeos.app/#organization",
+      "name": "LoungeOS",
+      "url": "https://loungeos.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://loungeos.app/images/logo/loungeos-icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://loungeos.app/images/og-loungeos.jpg",
+      "description": "LoungeOS makes point of sale (POS) and business management software for every kind of business that sells: restaurants, bars, lounges, cafés, nightclubs, hotels, retail shops, supermarkets and more. LoungeOS is made by Sigalix.",
+      "email": "info@sigalix.com",
+      "telephone": "+237689699688",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CM"
+      },
+      "areaServed": [
+        "CM",
+        "Africa",
+        "Worldwide"
+      ],
+      "knowsLanguage": [
+        "en",
+        "fr"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "support@loungeos.app",
+          "telephone": "+237689699688",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "info@sigalix.com",
+          "telephone": "+237689699688",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "billing support",
+          "email": "billing@sigalix.com"
+        }
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Sigalix",
+        "url": "https://sigalix.com",
+        "email": "info@sigalix.com"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://loungeos.app/#website",
+      "url": "https://loungeos.app/",
+      "name": "LoungeOS",
+      "publisher": {
+        "@id": "https://loungeos.app/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/#webpage",
+      "url": "https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/",
+      "name": "TVA 19,25 % au Cameroun : calcul et paramétrage de la caisse",
+      "description": "TVA à 19,25 % au Cameroun (17,5 % plus 10 % de centimes additionnels communaux) : calcul HT et TTC, reçus et paramétrage de la taxe dans votre caisse.",
+      "inLanguage": "fr",
+      "isPartOf": {
+        "@id": "https://loungeos.app/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/#breadcrumb"
+      },
+      "dateModified": "2026-12-14",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://loungeos.app/images/screens/loungeos-help-fr-setup-wizard-money.webp"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/#article",
+      "headline": "TVA à 19,25 % au Cameroun : calculs, reçus et paramétrage de votre caisse",
+      "description": "TVA à 19,25 % au Cameroun (17,5 % plus 10 % de centimes additionnels communaux) : calcul HT et TTC, reçus et paramétrage de la taxe dans votre caisse.",
+      "image": [
+        "https://loungeos.app/images/screens/loungeos-help-fr-setup-wizard-money.webp",
+        "https://loungeos.app/images/og-loungeos.jpg"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://loungeos.app/#organization",
+        "name": "LoungeOS",
+        "url": "https://loungeos.app/about/"
+      },
+      "publisher": {
+        "@id": "https://loungeos.app/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/#webpage"
+      },
+      "inLanguage": "fr",
+      "articleSection": "Gestion et finances",
+      "wordCount": 1515,
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "TVA"
+        },
+        {
+          "@type": "Thing",
+          "name": "Cameroun"
+        },
+        {
+          "@type": "Thing",
+          "name": "19,25 %"
+        },
+        {
+          "@type": "Thing",
+          "name": "Paramétrage des taxes"
+        },
+        {
+          "@type": "Thing",
+          "name": "Reçus de caisse"
+        }
+      ],
+      "mentions": {
+        "@id": "https://loungeos.app/#software"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://loungeos.app/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://loungeos.app/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TVA 19,25 % et caisse",
+          "item": "https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loungeos.app/fr/blog/tva-19-25-cameroun-caisse/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel est le taux de TVA au Cameroun en 2026 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Le taux général est de 19,25 % : 17,5 % de TVA plus 10 % de centimes additionnels communaux sur cette TVA. Les exportations sont au taux zéro, et la loi de finances 2026 a ajouté un taux réduit de 10 % pour certaines opérations de logement social. Vérifiez les changements sur impots.cm.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi la TVA est-elle de 19,25 % et pas de 17,5 % ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Parce que les communes perçoivent des centimes additionnels égaux à 10 % de la TVA. 17,5 % x 1,10 = 19,25 %, et c’est ce taux qui s’applique au prix HT.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment calculer le HT à partir d’un prix TTC ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Divisez le prix TTC par 1,1925 pour obtenir le HT ; la différence est la taxe. Pour 5 000 FCFA TTC, le HT est d’environ 4 193 FCFA et la taxe d’environ 807 FCFA.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Une petite boutique doit-elle facturer la TVA au Cameroun ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Selon l’administration fiscale, la TVA est facturée par les entreprises du régime du réel dont le chiffre d’affaires atteint 50 millions de FCFA. Les plus petites ne la facturent en général pas, mais confirmez votre régime auprès de votre centre des impôts.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LoungeOS peut-il ajouter la TVA de 19,25 % à mes ventes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Oui. Activez la taxe sur les ventes et indiquez le taux : LoungeOS l’ajoute à chaque vente et l’enregistre en comptabilité. Vous pouvez garder plusieurs taux et choisir celui par défaut. Faites une vente test pour voir comment elle apparaît sur votre reçu.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LoungeOS fait-il ma déclaration de TVA ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Non. Il enregistre les ventes, la taxe et les paiements et fournit les rapports et états financiers à votre comptable. La déclaration et le paiement restent votre affaire ou celle de votre comptable.<\/p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "x9n1mwb8c5");
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TNP53ZZW7K"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-TNP53ZZW7K");
+    </script>
+    <!-- Usercentrics CMP -->
+    <script id="usercentrics-cmp" src="https://app.usercentrics.eu/browser-ui/latest/loader.js" data-settings-id="SSwfY4ZtHuL22V" async></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+    <nav class="navbar" id="navbar" aria-label="Navigation principale">
+      <div class="nav-content">
+        <div class="nav-left">
+          <a href="/fr/" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.75rem;">
+            <img src="/images/logo/loungeos-logo.svg" alt="LoungeOS" width="148" height="26" class="nav-logo" />
+            <span class="nav-badge">Logiciel de caisse</span>
+          </a>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+          <a class="nav-plain nav-home" href="/fr/">Accueil</a>
+          <div class="nav-dropdown mega" data-mega="0">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="mega-0">Produit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+            <div class="mega-panel" id="mega-0">
+              <div class="mega-inner">
+                <button type="button" class="mega-back">‹ Retour</button>
+                <p class="mega-title">Produit</p>
+                <div class="mega-cols">
+<div class="mega-col"><p class="mega-heading">Vendre</p><ul>
+<li><a class="mega-item" href="/fr/fonctionnalites/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg><span><strong>Caisse</strong><small>Rapide au toucher et à la souris</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/hors-ligne-et-synchronisation/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 4.18-2.65"/><path d="M19 12.86a10 10 0 0 0-2.27-1.62"/><path d="M5 12.86a10 10 0 0 1 5.17-2.69"/><path d="M10.71 5.05A16 16 0 0 1 22 8.82"/><line x1="2" x2="22" y1="2" y2="22"/></svg><span><strong>Vente hors ligne</strong><small>Continue sans internet</small></span></a></li>
+<li><a class="mega-item" href="/fr/fonctionnalites/commande-qr-code/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg><span><strong>Commande par QR code</strong><small>Les clients commandent depuis leur téléphone</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/paiements-et-recus/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg><span><strong>Mobile money et paiements</strong><small>Espèces, MoMo, Orange Money, carte</small></span></a></li>
+<li><a class="mega-item" href="/fr/fonctionnalites/ventes-a-credit/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg><span><strong>Ventes à crédit</strong><small>Vendez maintenant, encaissez plus tard</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Gérer</p><ul>
+<li><a class="mega-item" href="/fr/aide/stocks-et-fournisseurs/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span><strong>Stocks</strong><small>Stock, fournisseurs et alertes</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/ecrans-cuisine-et-bar/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"/><path d="M6 17h12"/></svg><span><strong>Écrans cuisine et bar</strong><small>Chaque commande au bon poste</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/tables-et-salles/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18"/><path d="M5 9v12"/><path d="M19 9v12"/><path d="M3 5h18v4H3z"/></svg><span><strong>Tables et salles</strong><small>Zones, tables, additions partagées</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/comptabilite/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg><span><strong>Dépenses et comptabilité</strong><small>Des comptes qui suivent chaque vente</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/annuler-rembourser-approbation/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg><span><strong>Contrôle et sécurité</strong><small>PIN du responsable et journal</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Grandir</p><ul>
+<li><a class="mega-item" href="/fr/fonctionnalites/multi-etablissements/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg><span><strong>Plusieurs établissements</strong><small>Chaque magasin côte à côte</small></span></a></li>
+<li><a class="mega-item" href="/fr/fonctionnalites/application-mobile/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg><span><strong>Application mobile</strong><small>Ventes et alertes dans la poche</small></span></a></li>
+<li><a class="mega-item" href="/fr/telecharger/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span><strong>Télécharger</strong><small>Windows, Mac, Android et web</small></span></a></li>
+</ul></div>
+                </div>
+                <div class="mega-side"><a class="mega-feature" href="/fr/fonctionnalites/"><img src="/images/screens/loungeos-help-fr-pos-800.webp" alt="" width="800" height="430" loading="lazy" decoding="async" /><strong>Toutes les fonctionnalités</strong><span>Tout ce que fait LoungeOS, en français et en anglais.</span><em>Voir les fonctionnalités <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></em></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="nav-dropdown mega" data-mega="1">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="mega-1">Solutions <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+            <div class="mega-panel" id="mega-1">
+              <div class="mega-inner">
+                <button type="button" class="mega-back">‹ Retour</button>
+                <p class="mega-title">Solutions</p>
+                <div class="mega-cols">
+<div class="mega-col"><p class="mega-heading">Restauration</p><ul>
+<li><a class="mega-item" href="/fr/logiciel-caisse-restaurant/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg><span><strong>Restaurants</strong><small>Tables, cuisine et coût matière</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-bar-lounge/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg><span><strong>Bars, lounges &amp; boîtes de nuit</strong><small>Bouteilles, tables VIP, nuits longues</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-caisse-fast-food/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg><span><strong>Cafés &amp; fast-food</strong><small>Commandes au comptoir en secondes</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-hotel/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg><span><strong>Hôtels &amp; auberges</strong><small>Restaurant, bar et room service</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Commerces</p><ul>
+<li><a class="mega-item" href="/fr/logiciel-caisse-boutique/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg><span><strong>Vêtements, chaussures &amp; boutiques</strong><small>Codes-barres, stock et crédit</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-caisse-supermarche/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span><strong>Supermarchés &amp; épiceries</strong><small>Caisse rapide, plusieurs caisses</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-pharmacie/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg><span><strong>Pharmacies</strong><small>Chaque boîte comptée</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-caisse-quincaillerie/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 12-8.5 8.5c-.83.83-2.17.83-3 0 0 0 0 0 0 0a2.12 2.12 0 0 1 0-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></svg><span><strong>Quincailleries</strong><small>Crédit et livraisons</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-commerce-de-gros/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></svg><span><strong>Commerce de gros &amp; dépôts</strong><small>Cartons, crédit et dépôts</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Pays</p><ul>
+<li><a class="mega-item" href="/fr/cameroun/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Cameroun</strong><small>FCFA, MTN et Orange Money</small></span></a></li>
+<li><a class="mega-item" href="/fr/cote-divoire/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Côte d'Ivoire</strong><small>FCFA et mobile money</small></span></a></li>
+<li><a class="mega-item" href="/fr/senegal/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Sénégal</strong><small>FCFA, Wave et Orange Money</small></span></a></li>
+<li><a class="mega-item" href="/fr/afrique/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Afrique francophone</strong><small>Partout sur le continent</small></span></a></li>
+</ul></div>
+                </div>
+                <div class="mega-side"><a class="mega-feature" href="/fr/solutions/"><img src="/images/screens/loungeos-till-supermarket-800.webp" alt="" width="800" height="430" loading="lazy" decoding="async" /><strong>Chaque type d'activité</strong><span>Choisissez la vôtre pour voir ses écrans et son prix.</span><em>Voir toutes les activités <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></em></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="nav-dropdown mega" data-mega="2">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="mega-2">Ressources <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+            <div class="mega-panel" id="mega-2">
+              <div class="mega-inner">
+                <button type="button" class="mega-back">‹ Retour</button>
+                <p class="mega-title">Ressources</p>
+                <div class="mega-cols">
+<div class="mega-col"><p class="mega-heading">Apprendre</p><ul>
+<li><a class="mega-item" href="/fr/aide/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span><strong>Centre d'aide</strong><small>Guides pas à pas avec captures</small></span></a></li>
+<li><a class="mega-item" href="/blog/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span><strong>Blog</strong><small>Conseils pour mieux gérer</small></span></a></li>
+<li><a class="mega-item" href="/fr/faq/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span><strong>FAQ</strong><small>Réponses rapides avant de commencer</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Comparer</p><ul>
+<li><a class="mega-item" href="/fr/blog/loungeos-ou-loyverse/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span><strong>LoungeOS ou Loyverse</strong><small>Comparaison honnête</small></span></a></li>
+<li><a class="mega-item" href="/fr/blog/meilleur-logiciel-caisse-cameroun/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span><strong>Meilleur logiciel au Cameroun</strong><small>Les options comparées</small></span></a></li>
+<li><a class="mega-item" href="/fr/blog/logiciel-gestion-stock-cameroun/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span><strong>Gestion de stock au Cameroun</strong><small>Le guide</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Entreprise</p><ul>
+<li><a class="mega-item" href="/about/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span><strong>À propos</strong><small>Conçu par Sigalix au Cameroun</small></span></a></li>
+<li><a class="mega-item" href="/fr/contact/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span><strong>Contact</strong><small>Formulaire, WhatsApp et e-mail</small></span></a></li>
+<li><a class="mega-item" href="/fr/carrieres/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><strong>Carrières</strong><small>Rejoignez l'équipe</small></span></a></li>
+<li><a class="mega-item" href="/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>English</strong><small>LoungeOS in English</small></span></a></li>
+</ul></div>
+                </div>
+                <div class="mega-side"><a class="mega-feature" href="https://wa.me/237689699688" target="_blank" rel="noopener"><img src="/images/screens/loungeos-help-fr-pos-cart-800.webp" alt="" width="800" height="430" loading="lazy" decoding="async" /><strong>Écrivez-nous sur WhatsApp</strong><span>Une question avant de commencer ? Nous répondons en français et en anglais.</span><em>Discuter sur WhatsApp <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></em></a></div>
+              </div>
+            </div>
+          </div>
+          <a class="nav-plain" href="/fr/tarifs/">Tarifs</a>
+          <a class="nav-plain" href="/fr/telecharger/">Télécharger</a>
+          <div class="nav-mobile-cta">
+            <a href="https://app.loungeos.app/login" class="btn btn-primary">Essai gratuit</a>
+            <a href="https://app.loungeos.app/login" class="btn btn-secondary">Connexion</a>
+          </div>
+        </div>
+
+        <div class="nav-cta">
+          <div class="lang-selector">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 16px; height: 16px" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg>
+            <select id="customLangSelect" aria-label="Choisir la langue" onchange="changeLanguage(this.value)">
+              <option value="en">English</option>
+              <option value="fr" selected>Français</option>
+              <option value="es">Español</option>
+              <option value="de">Deutsch</option>
+              <option value="zh-CN">中文</option>
+              <option value="ar">العربية</option>
+              <option value="hi">हिन्दी</option>
+              <option value="pt">Português</option>
+              <option value="ru">Русский</option>
+              <option value="ja">日本語</option>
+            </select>
+          </div>
+          <a href="https://app.loungeos.app/login" class="nav-login" id="navLoginBtn">Connexion</a>
+          <a href="https://app.loungeos.app/login" class="btn btn-primary btn-sm" id="navCtaBtn">Essai gratuit</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+    <main id="main-content">
+      <header class="page-hero">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/fr/">Accueil</a> <span aria-hidden="true">›</span> <a href="/blog/">Blog</a> <span aria-hidden="true">›</span> <span aria-current="page">TVA 19,25 % et caisse</span></nav>
+        <p class="section-label">Gestion et finances</p>
+        <h1>TVA à 19,25 % au Cameroun : calculs, reçus et paramétrage de votre caisse</h1>
+        <p class="lead">Au Cameroun, la TVA sur les ventes est de 19,25 %. D'où vient ce chiffre, qui doit la facturer, comment passer du HT au TTC et comment la caisse doit-elle l'afficher ? Un guide pratique pour boutiques, bars, restaurants et hôtels.</p>
+        <div class="article-meta"><span>Par <a href="/about/">l'équipe LoungeOS</a></span><span>Publié le <time datetime="2026-12-14">14 décembre 2026</time></span><span>Mis à jour le <time datetime="2026-12-14" data-auto="modified">14 décembre 2026</time></span><span>7 min de lecture</span></div>
+        
+        
+      </header>
+      <article class="content-section" data-article="/fr/blog/tva-19-25-cameroun-caisse/" data-lang="fr" data-category="Gestion et finances">
+        <div class="prose">
+<figure><img src="/images/screens/loungeos-help-fr-setup-wizard-money.webp" srcset="/images/screens/loungeos-help-fr-setup-wizard-money-800.webp 800w, /images/screens/loungeos-help-fr-setup-wizard-money.webp 1440w" sizes="(max-width: 800px) 100vw, 760px" width="1440" height="900" alt="L&#x27;étape Argent de l&#x27;assistant LoungeOS avec la devise FCFA, l&#x27;option de taxe sur les ventes et les moyens de paiement" fetchpriority="high" decoding="async" /></figure>
+<aside class="key-takeaways" data-track="takeaways"><h2>Points clés</h2><ul>
+<li>Le taux général de TVA au Cameroun est de <strong>19,25 %</strong> : <strong>17,5 % de TVA</strong> majorés de <strong>10 % de centimes additionnels communaux</strong> calculés sur cette TVA. Les exportations sont au taux zéro.</li>
+<li>Selon la DGI, la TVA est facturée par les entreprises au régime du réel dont le chiffre d'affaires annuel atteint <strong>50 millions de FCFA</strong> ; les plus petites ne la facturent en général pas. Vérifiez votre cas auprès de votre centre des impôts.</li>
+<li>Prix HT x <strong>1,1925</strong> = prix TTC. Prix TTC / <strong>1,1925</strong> = prix HT.</li>
+<li>Dans LoungeOS, l'option de <strong>taxe sur les ventes</strong> ajoute le taux choisi à chaque vente, le reçu peut porter votre <strong>NIU</strong>, et la comptabilité enregistre la taxe due. LoungeOS ne fait pas les déclarations et ne se connecte pas au système de facturation des impôts.</li>
+</ul></aside>
+<details class="toc" data-track="toc" open><summary>Dans ce guide</summary><ol>
+<li><a href="#dou-vient-le-taux-de-1925">D’où vient le taux de 19,25 %</a></li>
+<li><a href="#qui-doit-facturer-la-tva">Qui doit facturer la TVA ?</a></li>
+<li><a href="#les-calculs-a-connaitre">Les calculs à connaître</a></li>
+<li><a href="#prix-ttc-ou-prix-ht">Prix TTC ou prix HT ?</a></li>
+<li><a href="#recus-et-factures">Reçus et factures</a></li>
+<li><a href="#parametrer-la-taxe-dans-loungeos">Paramétrer la taxe dans LoungeOS</a></li>
+<li><a href="#ce-que-loungeos-ne-fait-pas">Ce que LoungeOS ne fait pas</a></li>
+<li><a href="#la-routine-mensuelle-avec-le-comptable">La routine mensuelle avec le comptable</a></li>
+<li><a href="#questions-frequentes">Questions fréquentes</a></li>
+</ol></details>
+<p>Le taux général de TVA sur les ventes au Cameroun est de 19,25 % : 17,5 % de TVA majorés de 10 % de centimes additionnels communaux (CAC) calculés sur la TVA elle-même, puisque 17,5 % x 1,10 = 19,25 %. Une entreprise assujettie doit faire apparaître le prix hors taxes, le taux et le montant de la TVA sur ses factures, et déclarer chaque mois. Dans une caisse, on paramètre le taux une fois, on décide si les prix affichés sont TTC ou HT, et la caisse et la comptabilité font les calculs.</p>
+<p>Cet article est une information pratique pour les gérants, pas un conseil fiscal. Les règles changent avec chaque loi de finances. Vérifiez les règles en vigueur auprès de la Direction générale des impôts (DGI) sur impots.cm, de votre centre des impôts ou de votre comptable. Transparence : nous faisons LoungeOS, la caisse utilisée dans les exemples.</p>
+<h2 id="dou-vient-le-taux-de-1925">D’où vient le taux de 19,25 %</h2>
+<p>La <a href="https://impots.cm/sites/default/files/documents/FICHE%20TVA.pdf">fiche TVA de la DGI</a> présente le taux général de 19,25 % comme un taux de 17,5 % majoré des centimes additionnels communaux de 10 %. En pratique, on ne les sépare pas à la caisse : on applique 19,25 % et le comptable fait la ventilation dans la déclaration.</p>
+<div aria-label="Tableau" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Élément</th>
+<th>Taux</th>
+<th>Sur 10 000 FCFA HT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TVA</td>
+<td>17,5 %</td>
+<td>1 750 FCFA</td>
+</tr>
+<tr>
+<td>Centimes additionnels communaux (10 % de la TVA)</td>
+<td>1,75 %</td>
+<td>175 FCFA</td>
+</tr>
+<tr>
+<td><strong>Total des taxes</strong></td>
+<td><strong>19,25 %</strong></td>
+<td><strong>1 925 FCFA</strong></td>
+</tr>
+<tr>
+<td><strong>Prix TTC</strong></td>
+<td></td>
+<td><strong>11 925 FCFA</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>La même fiche prévoit un taux zéro pour les exportations. La loi de finances 2026 a aussi créé un taux réduit de 10 % pour certaines opérations de logement social, qui ne concerne ni les boutiques, ni les bars, ni les restaurants.</p>
+<h2 id="qui-doit-facturer-la-tva">Qui doit facturer la TVA ?</h2>
+<p>Selon la fiche de la DGI et les synthèses fiscales internationales, la TVA s’applique aux entreprises du régime du réel dont le chiffre d’affaires annuel est <strong>égal ou supérieur à 50 millions de FCFA</strong>. Les plus petites relèvent en général d’autres régimes et n’ajoutent pas de TVA à leurs prix.</p>
+<p>Avant d’activer la taxe dans votre caisse :</p>
+<ol>
+<li>Vérifiez votre régime d’imposition sur vos documents fiscaux ou auprès de votre centre des impôts.</li>
+<li>Si vous n’êtes pas assujetti, n’ajoutez pas de TVA à vos ventes : vous encaisseriez un argent qui ne vous revient pas et vous perdriez vos clients.</li>
+<li>Si vous l’êtes, paramétrez le taux, imprimez votre NIU sur les reçus et donnez chaque mois les chiffres à votre comptable.</li>
+</ol>
+<h2 id="les-calculs-a-connaitre">Les calculs à connaître</h2>
+<p>Le FCFA n’a pas de centimes : arrondissez au franc comme votre comptable le recommande.</p>
+<h3 id="du-ht-au-ttc">Du HT au TTC</h3>
+<p><strong>Prix TTC = prix HT x 1,1925.</strong>
+Un plat à 8 000 FCFA HT coûte 9 540 FCFA TTC.</p>
+<h3 id="du-ttc-au-ht">Du TTC au HT</h3>
+<p><strong>Prix HT = prix TTC / 1,1925.</strong>
+Une bière vendue 1 000 FCFA TTC vaut environ 839 FCFA HT, avec environ 161 FCFA de taxe.</p>
+<h3 id="la-taxe-contenue-dans-un-prix-ttc">La taxe contenue dans un prix TTC</h3>
+<p><strong>Taxe = prix TTC x 19,25 / 119,25</strong>, soit environ 16,14 % du prix TTC.</p>
+<div aria-label="Tableau" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Prix TTC</th>
+<th>Prix HT</th>
+<th>Taxe (19,25 %)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 000 FCFA</td>
+<td>839 FCFA</td>
+<td>161 FCFA</td>
+</tr>
+<tr>
+<td>5 000 FCFA</td>
+<td>4 193 FCFA</td>
+<td>807 FCFA</td>
+</tr>
+<tr>
+<td>25 000 FCFA</td>
+<td>20 964 FCFA</td>
+<td>4 036 FCFA</td>
+</tr>
+<tr>
+<td>100 000 FCFA</td>
+<td>83 857 FCFA</td>
+<td>16 143 FCFA</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="prix-ttc-ou-prix-ht">Prix TTC ou prix HT ?</h2>
+<p>Deux façons de faire sont courantes au Cameroun :</p>
+<ul>
+<li><strong>Prix affichés TTC.</strong> Le client paie le prix de l’étiquette ou du menu. C’est l’usage dans les boutiques, supermarchés et pharmacies. Votre marge se calcule sur le HT.</li>
+<li><strong>Prix HT, taxes en sus.</strong> L’addition montre un sous-total puis la taxe. Courant dans les hôtels, certains restaurants et les ventes entre entreprises.</li>
+</ul>
+<p>Choisissez une méthode et tenez-la partout : menus, étiquettes, reçus, listes de prix. Un client n’aime pas une addition plus chère que le menu.</p>
+<h2 id="recus-et-factures">Reçus et factures</h2>
+<p>La fiche de la DGI indique qu’une facture conforme comporte notamment l’identification des parties, le prix hors taxes, le taux et le montant de la TVA. Elle précise aussi que, pour que la TVA soit déductible, les factures doivent être générées à partir du système de facturation de l’administration fiscale. Demandez à votre comptable quels documents vos clients attendent et comment les émettre.</p>
+<p>Un reçu de caisse devrait au moins porter :</p>
+<ul>
+<li>le nom, l’adresse et le numéro d’identifiant unique (NIU) de l’entreprise, et le RCCM si vous le souhaitez ;</li>
+<li>chaque article, le total et le moyen de paiement ;</li>
+<li>la taxe facturée, quand vous en facturez.</li>
+</ul>
+<h2 id="parametrer-la-taxe-dans-loungeos">Paramétrer la taxe dans LoungeOS</h2>
+<p>LoungeOS calcule sur chaque vente les taxes que vous paramétrez et garde les données pour votre comptable.</p>
+<ol>
+<li><strong>À l’installation</strong>, l’étape Argent de l’assistant de configuration propose d’appliquer une taxe sur les ventes : elle s’ajoute à chaque vente au taux choisi. Laissez-la désactivée si vous ne facturez pas la TVA.</li>
+<li><strong>Ensuite</strong>, ouvrez les <strong>Paramètres de l’entreprise</strong>, onglet <strong>Financier</strong>, pour régler la devise et la taxe. Vous pouvez créer plusieurs taux (par exemple TVA à 19,25 %) et choisir celui appliqué par défaut à la caisse. Voir <a href="/fr/aide/paiements-et-recus/">paiements et reçus</a>.</li>
+<li><strong>Les prix :</strong> comme la taxe s’ajoute à chaque vente, saisissez vos prix HT si vous voulez une taxe en sus. Si vos prix affichés sont déjà TTC, saisissez les prix de façon à retomber sur le prix affiché, et faites une vente test pour vérifier l’arrondi.</li>
+<li><strong>Les reçus :</strong> dans l’onglet <strong>Reçu</strong>, ajoutez des lignes comme votre NIU ou votre RCCM ; l’aperçu se met à jour pendant la saisie. Le numéro fiscal peut aussi être saisi dans l’assistant de configuration.</li>
+<li><strong>La comptabilité (Business et Pro) :</strong> chaque vente payée passe une écriture équilibrée, la taxe allant à un compte de taxes dues, pour que votre <a href="/fr/aide/comptabilite/">comptabilité</a> montre ce que vous avez collecté.</li>
+<li><strong>Les rapports :</strong> remettez à votre comptable les rapports de ventes et les états financiers mensuels en PDF ou CSV.</li>
+</ol>
+<figure><img alt="Les réglages du reçu dans LoungeOS avec l'en-tête, les lignes supplémentaires, le pied de page et l'aperçu" decoding="async" height="900" loading="lazy" sizes="(max-width: 800px) 100vw, 960px" src="/images/screens/loungeos-help-fr-config-receipt.webp" srcset="/images/screens/loungeos-help-fr-config-receipt-800.webp 800w, /images/screens/loungeos-help-fr-config-receipt.webp 1440w" width="1440"/><figcaption>Ajoutez votre NIU ou votre RCCM en ligne supplémentaire sur chaque reçu.</figcaption></figure>
+<div class="cta-box" data-track="cta">
+<h2>Faites votre prochain service avec LoungeOS</h2>
+<p>Créez votre compte, répondez à l'assistant de configuration et votre activité est prête dès le premier jour. Essai gratuit de 14 jours avec les fonctionnalités Business, sans paiement à l'avance.</p>
+<div class="cta-actions">
+<a class="btn btn-primary btn-lg" href="https://app.loungeos.app/login">Essai gratuit</a>
+<a class="btn btn-secondary btn-lg" href="/fr/telecharger/">Télécharger pour Windows</a>
+</div>
+</div>
+<h2 id="ce-que-loungeos-ne-fait-pas">Ce que LoungeOS ne fait pas</h2>
+<ul>
+<li>Il <strong>ne fait pas</strong> les déclarations de TVA et ne paie pas l’impôt.</li>
+<li>Il <strong>ne se connecte pas</strong> au système de facturation électronique de l’administration fiscale ni aux dispositifs fiscaux.</li>
+<li>Il <strong>ne choisit pas</strong> votre régime d’imposition : c’est l’affaire de votre centre des impôts et de votre comptable.</li>
+</ul>
+<p>Ce qu’il fait, c’est enregistrer chaque vente, chaque remboursement et chaque moyen de paiement, avec la taxe paramétrée, pour que les chiffres du mois soient prêts et concordent avec l’argent et le mobile money reçus. Voir aussi <a href="/fr/blog/logiciel-comptabilite-pme-cameroun/">logiciel de comptabilité pour PME au Cameroun</a> et <a href="/fr/blog/logiciel-gestion-entreprise-cameroun/">logiciel de gestion d’entreprise</a>.</p>
+<h2 id="la-routine-mensuelle-avec-le-comptable">La routine mensuelle avec le comptable</h2>
+<ol>
+<li>Clôturez chaque journée à la caisse et vérifiez les totaux espèces et MoMo. Notre guide de la <a href="/fr/blog/cloture-de-caisse-journaliere/">clôture de caisse journalière</a> détaille la méthode.</li>
+<li>En fin de mois, exportez le rapport des ventes et le compte de résultat.</li>
+<li>Ajoutez vos factures d’achat pour la TVA déductible.</li>
+<li>Le comptable prépare la déclaration. La fiche de la DGI indique un dépôt avant le 15 du mois suivant.</li>
+</ol>
+<h2 id="questions-frequentes">Questions fréquentes</h2>
+<h3 id="quel-est-le-taux-de-tva-au-cameroun-en-2026">Quel est le taux de TVA au Cameroun en 2026 ?</h3>
+<p>Le taux général est de 19,25 % : 17,5 % de TVA plus 10 % de centimes additionnels communaux sur cette TVA. Les exportations sont au taux zéro, et la loi de finances 2026 a ajouté un taux réduit de 10 % pour certaines opérations de logement social. Vérifiez les changements sur impots.cm.</p>
+<h3 id="pourquoi-la-tva-est-elle-de-1925-et-pas-de-175">Pourquoi la TVA est-elle de 19,25 % et pas de 17,5 % ?</h3>
+<p>Parce que les communes perçoivent des centimes additionnels égaux à 10 % de la TVA. 17,5 % x 1,10 = 19,25 %, et c’est ce taux qui s’applique au prix HT.</p>
+<h3 id="comment-calculer-le-ht-a-partir-dun-prix-ttc">Comment calculer le HT à partir d’un prix TTC ?</h3>
+<p>Divisez le prix TTC par 1,1925 pour obtenir le HT ; la différence est la taxe. Pour 5 000 FCFA TTC, le HT est d’environ 4 193 FCFA et la taxe d’environ 807 FCFA.</p>
+<h3 id="une-petite-boutique-doit-elle-facturer-la-tva-au-cameroun">Une petite boutique doit-elle facturer la TVA au Cameroun ?</h3>
+<p>Selon l’administration fiscale, la TVA est facturée par les entreprises du régime du réel dont le chiffre d’affaires atteint 50 millions de FCFA. Les plus petites ne la facturent en général pas, mais confirmez votre régime auprès de votre centre des impôts.</p>
+<h3 id="loungeos-peut-il-ajouter-la-tva-de-1925-a-mes-ventes">LoungeOS peut-il ajouter la TVA de 19,25 % à mes ventes ?</h3>
+<p>Oui. Activez la taxe sur les ventes et indiquez le taux : LoungeOS l’ajoute à chaque vente et l’enregistre en comptabilité. Vous pouvez garder plusieurs taux et choisir celui par défaut. Faites une vente test pour voir comment elle apparaît sur votre reçu.</p>
+<h3 id="loungeos-fait-il-ma-declaration-de-tva">LoungeOS fait-il ma déclaration de TVA ?</h3>
+<p>Non. Il enregistre les ventes, la taxe et les paiements et fournit les rapports et états financiers à votre comptable. La déclaration et le paiement restent votre affaire ou celle de votre comptable.</p>
+
+        </div>
+      </article>
+      <section class="related-section" data-track="related">
+        <h2 class="section-title">À lire aussi</h2>
+        <div class="card-grid">
+<a class="post-card" href="/fr/blog/logiciel-comptabilite-pme-cameroun/">
+  <img src="/images/screens/loungeos-help-fr-accounting-800.webp" width="800" height="430" alt="La vue d&#x27;ensemble de la comptabilité LoungeOS avec bénéfice net, chiffre d&#x27;affaires, dépenses et marge" loading="lazy" decoding="async" />
+  <div class="post-card-body">
+    <span class="tag">Gestion et finances</span>
+    <h3>Logiciel de comptabilité pour PME au Cameroun</h3>
+    <p>Ventes, dépenses, compte de résultat et bilan, et ce qui reste au comptable.</p>
+    <span class="read-more">Lire le guide →</span>
+  </div>
+</a>
+<a class="post-card" href="/fr/aide/comptabilite/">
+  <img src="/images/screens/loungeos-help-fr-journals-800.webp" width="800" height="430" alt="Les écritures LoungeOS avec le chiffre d&#x27;affaires de chaque commande" loading="lazy" decoding="async" />
+  <div class="post-card-body">
+    <span class="tag"></span>
+    <h3>Comptabilité et états financiers</h3>
+    <p>Écritures automatiques, plan comptable, compte de résultat, bilan, trésorerie.</p>
+    <span class="read-more">En savoir plus →</span>
+  </div>
+</a>
+<a class="post-card" href="/fr/aide/paiements-et-recus/">
+  <img src="/images/screens/loungeos-help-fr-config-receipt-800.webp" width="800" height="430" alt="Paiements, reçus et imprimantes" loading="lazy" decoding="async" />
+  <div class="post-card-body">
+    <span class="tag"></span>
+    <h3>Paiements, reçus et imprimantes</h3>
+    <p>Mobile money, moyens personnalisés, reçu 58 ou 80 mm, bons cuisine, tiroir-caisse.</p>
+    <span class="read-more">En savoir plus →</span>
+  </div>
+</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-grid footer-grid-wide">
+        <div class="footer-brand">
+          <img src="/images/logo/loungeos-logo-white.svg" alt="LoungeOS" width="159" height="28" class="footer-logo" />
+          <p>Logiciel de caisse et de gestion pour toutes les entreprises qui vendent. Conçu par <a href="https://sigalix.com">Sigalix</a> au Cameroun, utilisé en Afrique et au-delà.</p>
+          <div class="footer-worldwide">
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg> Web, Windows, Mac &amp; Android</span>
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg> Français &amp; anglais</span>
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg> Vente hors ligne sur ordinateur</span>
+          </div>
+          <p class="footer-contact">
+            <a href="mailto:support@loungeos.app">support@loungeos.app</a><br />
+            <a href="mailto:info@sigalix.com">info@sigalix.com</a><br />
+            <a href="tel:+237689699688">+237 689 699 688</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Produit</h3>
+          <a href="/fr/fonctionnalites/">Fonctionnalités</a>
+          <a href="/fr/tarifs/">Tarifs</a>
+          <a href="/fr/telecharger/">Télécharger</a>
+          <a href="/fr/faq/">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h3>Solutions</h3>
+          <a href="/fr/logiciel-caisse-restaurant/">Logiciel de caisse restaurant</a>
+          <a href="/fr/logiciel-gestion-bar-lounge/">Logiciel bar &amp; lounge</a>
+          <a href="/fr/logiciel-caisse-fast-food/">Caisse fast-food &amp; café</a>
+          <a href="/fr/logiciel-gestion-hotel/">Logiciel de gestion hôtel</a>
+          <a href="/fr/logiciel-caisse-boutique/">Caisse boutique de vêtements</a>
+          <a href="/fr/logiciel-caisse-supermarche/">Caisse supermarché</a>
+          <a href="/fr/logiciel-gestion-pharmacie/">Logiciel pharmacie</a>
+          <a href="/fr/logiciel-caisse-quincaillerie/">Caisse quincaillerie</a>
+          <a href="/fr/logiciel-gestion-commerce-de-gros/">Commerce de gros</a>
+          <a href="/fr/solutions/">Toutes les activités</a>
+        </div>
+        <div class="footer-col">
+          <h3>Pays</h3>
+          <a href="/fr/cameroun/">Cameroun</a>
+          <a href="/fr/cote-divoire/">Côte d'Ivoire</a>
+          <a href="/fr/senegal/">Sénégal</a>
+          <a href="/cameroon/">Cameroon (EN)</a>
+          <a href="/nigeria/">Nigeria (EN)</a>
+          <a href="/ghana/">Ghana (EN)</a>
+        </div>
+        <div class="footer-col">
+          <h3>Ressources</h3>
+          <a href="/blog/">Blog</a>
+          <a href="/fr/aide/">Centre d'aide</a>
+          <a href="/about/">À propos</a>
+          <a href="/fr/carrieres/">Carrières</a>
+          <a href="/fr/contact/">Contact</a>
+          <a href="/fr/confidentialite/">Confidentialité</a>
+          <a href="/fr/conditions/">Conditions</a>
+          <a href="/fr/mentions-legales/">Mentions légales</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 LoungeOS. Tous droits réservés.</p>
+        <a href="https://app.loungeos.app/login" class="btn btn-outline-light btn-sm" id="footerCtaBtn">Commencer l'essai gratuit <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></a>
+      </div>
+    </footer>
+    <div id="google_translate_element" style="display: none"></div>
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          { pageLanguage: "fr", autoDisplay: false },
+          "google_translate_element",
+        );
+      }
+    </script>
+    <script defer type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script defer src="/app.js?v=e3c0d9de4d"></script>
+  </body>
+</html>

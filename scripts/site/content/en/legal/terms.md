@@ -40,7 +40,7 @@ If a trial or subscription ends and is not renewed, LoungeOS becomes read-only o
 
 ## 7. Offline use and syncing
 
-The Windows and Mac apps keep selling without internet. Phones, tablets and the web app keep taking orders for the person already signed in, and send them when the connection returns. A device that has not synced for 7 days becomes read-only until it reconnects, with a warning during the last 2 days. Connect your devices regularly: changes made on a device that is lost or broken before it syncs cannot be recovered.
+The Windows and Mac apps keep working fully offline for as long as needed, with no time limit, and sync when the connection is back. Phones, tablets and the web app keep taking orders for the person already signed in, and send them when the connection returns. Connect your devices when you can: changes made on a device that is lost or broken before it syncs cannot be recovered.
 
 ## 8. Your data and your customers' data
 

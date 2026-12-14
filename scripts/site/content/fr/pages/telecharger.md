@@ -80,7 +80,7 @@ Si Windows SmartScreen affiche un avertissement, choisissez *Informations compl�
 
 1. **Quel fichier ?** Dans le menu Pomme, ouvrez **À propos de ce Mac**. **Puce** Apple M1 ou plus récente : Apple Silicon. **Processeur** Intel : Mac Intel.
 2. Ouvrez le **.dmg** et faites glisser **LoungeOS** dans **Applications**.
-3. La première fois, macOS peut refuser de l'ouvrir car l'application n'est pas encore notarisée. Ouvrez **Réglages Système > Confidentialité et sécurité** et cliquez sur **Ouvrir quand même**.
+3. La première fois, macOS peut refuser de l'ouvrir car l'application n'est pas notarisée par Apple. Ouvrez **Réglages Système > Confidentialité et sécurité** et cliquez sur **Ouvrir quand même**.
 
 </details>
 
@@ -117,7 +117,7 @@ Astuce : donnez une adresse IP fixe à l'ordinateur dans votre routeur pour qu'e
 | **Android** | Android 7.0 ou plus récent | Continue de prendre les commandes, les envoie ensuite |
 | **Application web** | Tout navigateur récent | Continue de prendre les commandes une fois ouverte, les envoie ensuite |
 
-Les tickets s'impriment sur des imprimantes thermiques 58 mm et 80 mm, ou en PDF. Une tablette ou un téléphone continue de vendre hors ligne seulement pour la personne déjà connectée. Après 7 jours sans synchronisation, un appareil passe en lecture seule jusqu'à sa reconnexion. Rien n'est jamais supprimé : vos données ont aussi une copie dans le cloud, sauvegardée chaque jour. Voir toutes les [fonctionnalités](/fr/fonctionnalites/).
+Les tickets s'impriment sur des imprimantes thermiques 58 mm et 80 mm, ou en PDF. Une tablette ou un téléphone continue de vendre hors ligne seulement pour la personne déjà connectée. Les applications Windows et Mac fonctionnent entièrement hors ligne aussi longtemps que nécessaire, sans limite de durée. Rien n'est jamais supprimé : vos données ont aussi une copie dans le cloud, sauvegardée chaque jour. Voir toutes les [fonctionnalités](/fr/fonctionnalites/).
 
 ## Questions fréquentes
 

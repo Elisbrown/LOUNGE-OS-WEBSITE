@@ -454,7 +454,7 @@
           "name": "How long can LoungeOS run without internet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "<p>A Windows or Mac till keeps selling for 7 days without internet. After 7 days without syncing, it becomes read-only until it reconnects, and a warning shows during the last 2 days. Read-only means past orders, reports, printing and exports still work, but you cannot make new sales or edits.<\/p>"
+            "text": "<p>As long as you need. A Windows or Mac till keeps working fully offline with no time limit: sales, stock, reports and printing all keep running, and it syncs automatically when the connection is back.<\/p>"
           }
         },
         {
@@ -657,7 +657,7 @@
         <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/features/">Features</a> <span aria-hidden="true">›</span> <span aria-current="page">Offline POS</span></nav>
         <p class="section-label">Offline POS</p>
         <h1>An offline POS that keeps selling when the internet doesn't</h1>
-        <p class="lead">Most POS systems treat offline as an emergency mode with tight limits. The LoungeOS Windows and Mac apps keep your business's data on the computer, so the till keeps selling for up to 7 days without internet and syncs when the connection comes back.</p>
+        <p class="lead">Most POS systems treat offline as an emergency mode with tight limits. The LoungeOS Windows and Mac apps keep your business's data on the computer, so the till keeps working fully offline for as long as needed and syncs when the connection comes back.</p>
         
         <div class="hero-actions">
           <a href="https://app.loungeos.app/login" class="btn btn-primary btn-lg">Start free trial <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></a>
@@ -690,10 +690,9 @@
 <li>Sales reports, staff performance and accounting statements</li>
 </ul>
 <p>The <strong>web app and the Android app need internet</strong>. For a till that must keep selling through outages, use the Windows or Mac app.</p>
-<h2 id="the-7-day-rule-and-read-only-mode">The 7-day rule and read-only mode</h2>
-<p>A Windows or Mac till can keep selling without internet for 7 days. After 7 days without syncing, the till becomes <strong>read-only</strong> until it reconnects. A warning shows during the last 2 days, so you have time to connect it.</p>
-<p>Read-only means past orders, reports, printing and exports still work, but you cannot make new sales or edits. As soon as the till reconnects and syncs, it works normally again.</p>
-<p>The same read-only mode applies when a subscription ends: LoungeOS becomes read-only, on the web and on your tills, until you renew. Nothing is ever deleted.</p>
+<h2 id="no-time-limit-offline">No time limit offline</h2>
+<p>A Windows or Mac till keeps working fully offline for as long as needed: a few minutes, a day or several weeks. There is no countdown and no read-only mode because of an outage. Sales, stock, accounts and reports keep working on the till, and everything syncs with the cloud when the connection is back.</p>
+<p>The only time LoungeOS becomes read-only is when a subscription ends: then, on the web and on your tills, you can still see past orders and reports, print and export, until you renew. Nothing is ever deleted.</p>
 <h2 id="offline-first-vs-offline-mode-why-the-difference-matters">Offline-first vs “offline mode”: why the difference matters</h2>
 <p>Cloud POS vendors do offer offline modes, but they come with documented limits. According to their own help centres:</p>
 <ul>
@@ -724,7 +723,7 @@
 <tr>
 <td>Time limit offline</td>
 <td>Often hours (24 hours on Square)</td>
-<td>7 days, then read-only until it syncs</td>
+<td>None: works fully offline for as long as needed</td>
 </tr>
 <tr>
 <td>Reports during outage</td>
@@ -755,7 +754,7 @@
 <p>On a Windows or Mac till, your data is on the computer and in the cloud. LoungeOS keeps a cloud copy of all your data and makes a full backup every day, so there is nothing to copy to a USB drive by hand. If the computer breaks or is stolen, install LoungeOS on another computer and sign in: everything that has synced comes back from the cloud.</p>
 <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 <h3 id="how-long-can-loungeos-run-without-internet">How long can LoungeOS run without internet?</h3>
-<p>A Windows or Mac till keeps selling for 7 days without internet. After 7 days without syncing, it becomes read-only until it reconnects, and a warning shows during the last 2 days. Read-only means past orders, reports, printing and exports still work, but you cannot make new sales or edits.</p>
+<p>As long as you need. A Windows or Mac till keeps working fully offline with no time limit: sales, stock, reports and printing all keep running, and it syncs automatically when the connection is back.</p>
 <h3 id="do-tablets-need-mobile-data-to-connect">Do tablets need mobile data to connect?</h3>
 <p>Not when they use the Windows or Mac app over your Wi-Fi. They connect to the computer through your router and can have mobile data switched off. Phones and tablets that use the web app or the Android app need internet.</p>
 <h3 id="what-happens-if-the-till-computer-turns-off">What happens if the till computer turns off?</h3>
@@ -766,7 +765,7 @@
 <p>No. The web app and the Android app need internet. To keep selling during outages, use the <a href="/download/">Windows or Mac app</a>.</p>
         </div>
       </section>
-      <section style="padding: 0 1.5rem 1rem"><div class="cta-box">
+      <section style="padding: 0 1.5rem 1rem"><div class="cta-box" data-track="cta">
   <h2>Run your next service on LoungeOS</h2>
   <p>Create your account, answer the setup wizard and your business is ready on day one. Try it free for 14 days with Business features. No payment up front.</p>
   <div class="cta-actions">
@@ -774,7 +773,7 @@
     <a class="btn btn-secondary btn-lg" href="/download/">Download for Windows</a>
   </div>
 </div></section>
-      <section class="related-section">
+      <section class="related-section" data-track="related">
         <h2 class="section-title">Explore more</h2>
         <div class="card-grid">
 <a class="post-card" href="/blog/cloud-vs-offline-pos/">
@@ -888,6 +887,6 @@
       }
     </script>
     <script defer type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-    <script defer src="/app.js?v=9c10cc5d0b"></script>
+    <script defer src="/app.js?v=e3c0d9de4d"></script>
   </body>
 </html>

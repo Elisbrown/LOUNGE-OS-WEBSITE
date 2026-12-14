@@ -78,7 +78,7 @@ Ouvrez l'onglet **Fournisseurs** et appuyez sur **Ajouter un fournisseur** : nom
 
 ### Les ventes retirent-elles le stock automatiquement ?
 
-Les produits avec une quantité, et les articles de stock vendus en caisse, sont retirés à chaque vente. Les ingrédients des plats cuisinés s'enregistrent en sortie de stock ou par comptage ; les recettes qui retirent chaque ingrédient ne sont pas encore dans LoungeOS.
+Les produits avec une quantité, et les articles de stock vendus en caisse, sont retirés à chaque vente. Les ingrédients des plats cuisinés s'enregistrent en sortie de stock ou par comptage ; LoungeOS ne retire pas chaque ingrédient d'une recette au moment de la vente.
 
 ### Comment trouver où le stock a disparu ?
 

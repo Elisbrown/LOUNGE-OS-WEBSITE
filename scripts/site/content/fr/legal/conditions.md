@@ -40,7 +40,7 @@ Si un essai ou un abonnement prend fin sans renouvellement, LoungeOS passe en le
 
 ## 7. Hors ligne et synchronisation
 
-Les applications Windows et Mac continuent de vendre sans internet. Les téléphones, tablettes et l'application web continuent de prendre les commandes pour la personne déjà connectée, et les envoient au retour de la connexion. Un appareil qui ne s'est pas synchronisé depuis 7 jours passe en lecture seule jusqu'à sa reconnexion, avec un avertissement pendant les 2 derniers jours. Connectez régulièrement vos appareils : les modifications faites sur un appareil perdu ou cassé avant sa synchronisation ne peuvent pas être récupérées.
+Les applications Windows et Mac fonctionnent entièrement hors ligne aussi longtemps que nécessaire, sans limite de durée, et se synchronisent au retour de la connexion. Les téléphones, tablettes et l'application web continuent de prendre les commandes pour la personne déjà connectée, et les envoient au retour de la connexion. Connectez vos appareils dès que possible : les modifications faites sur un appareil perdu ou cassé avant sa synchronisation ne peuvent pas être récupérées.
 
 ## 8. Vos données et celles de vos clients
 

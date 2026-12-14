@@ -803,7 +803,7 @@ def card_html(p, lang, cta=None, img=None):
 
 def cta_box(lang, title=None, text=None):
     t = T[lang]
-    return f"""<div class="cta-box">
+    return f"""<div class="cta-box" data-track="cta">
   <h2>{title or t['cta_title']}</h2>
   <p>{text or t['cta_text']}</p>
   <div class="cta-actions">
@@ -1409,12 +1409,10 @@ def icon(name, cls="ind-icon"):
 
 IND_T = {
     "en": {"for": "LoungeOS for", "problem": "Sound familiar?", "does": "What LoungeOS does for you",
-           "soon": "Coming next", "soon_note": "Not in the app yet. We say so here, so you can decide with the facts.",
            "pricing": "Pricing for {name}", "pricing_sub": "The price of each plan for this kind of business, straight from our price list.",
            "compare": "Compare prices for every kind of business →", "others": "LoungeOS for other businesses",
            "all": "All kinds of business", "pick": "What kind of business do you run?"},
     "fr": {"for": "LoungeOS pour", "problem": "Ça vous parle ?", "does": "Ce que LoungeOS fait pour vous",
-           "soon": "Bientôt disponible", "soon_note": "Pas encore dans l'application. Nous le disons ici pour que vous choisissiez en connaissance de cause.",
            "pricing": "Tarifs pour {name}", "pricing_sub": "Le prix de chaque formule pour ce type d'activité, tiré directement de notre grille tarifaire.",
            "compare": "Comparer les prix de chaque type d'activité →", "others": "LoungeOS pour d'autres activités",
            "all": "Tous les types d'activité", "pick": "Quel type d'activité gérez-vous ?"},
@@ -1447,8 +1445,8 @@ BY_URL = {}
 
 
 def industry_sections(page):
-    """The landing-page blocks above the long-form text: problems, features,
-    what is still coming, and this type's prices."""
+    """The landing-page blocks above the long-form text: problems, features
+    and this type's prices."""
     lang = page["lang"]
     t = IND_T[lang]
     key = page["biz_type"]
@@ -1470,16 +1468,6 @@ def industry_sections(page):
         cards = "\n".join(
             f'<div class="feat-card">{icon(f[0])}<h3>{esc(f[1])}</h3><p>{md_inline(f[2])}</p></div>'
             for f in page["features"])
-        soon = ""
-        if page.get("soon"):
-            lis = "\n".join(f"<li>{md_inline(s)}</li>" for s in page["soon"])
-            soon = f"""<div class="soon-box">
-            <h3>{icon('clock', 'ind-icon-sm')} {t['soon']}</h3>
-            <ul>
-{lis}
-            </ul>
-            <p>{t['soon_note']}</p>
-          </div>"""
         out.append(f"""      <section class="ind-band">
         <div class="container">
           <p class="section-label">{t['does']}</p>
@@ -1487,7 +1475,6 @@ def industry_sections(page):
           <div class="feat-grid">
 {cards}
           </div>
-          {soon}
         </div>
       </section>""")
     compare = SOLUTIONS_URL[lang].replace("/solutions/", "/tarifs/" if lang == "fr" else "/pricing/")
@@ -1898,18 +1885,18 @@ def build_page(page, by_url, pages):
         tk = ""
         if page.get("takeaways"):
             lis = "\n".join(f"<li>{markdown.markdown(x)[3:-4]}</li>" for x in page["takeaways"])
-            tk = f'<aside class="key-takeaways"><h2>{t["takeaways"]}</h2><ul>\n{lis}\n</ul></aside>'
+            tk = f'<aside class="key-takeaways" data-track="takeaways"><h2>{t["takeaways"]}</h2><ul>\n{lis}\n</ul></aside>'
         toc_html = ""
         toc_items = [x for x in toc if x[1].lower() not in (t["faq_heading"].lower(),)]
         if len(toc) >= 3:
             lis = "\n".join(f'<li><a href="#{i}">{esc(x)}</a></li>' for i, x in toc)
             # Headings that already carry "1. ", "2. " get a plain list, not a second number
             lst = "ul" if any(re.match(r"\d+[.)]\s", x) for _, x in toc) else "ol"
-            toc_html = f'<details class="toc" open><summary>{t["toc"]}</summary><{lst}>\n{lis}\n</{lst}></details>'
+            toc_html = f'<details class="toc" data-track="toc" open><summary>{t["toc"]}</summary><{lst}>\n{lis}\n</{lst}></details>'
         fig = ""
         if page.get("image"):
             fig = f'<figure>{img_tag(page["image"], page.get("image_alt", page["h1"]), hero=True, sizes="(max-width: 800px) 100vw, 760px")}</figure>'
-        article = f"""      <article class="content-section">
+        article = f"""      <article class="content-section" data-article="{esc(page['url'])}" data-lang="{lang}" data-category="{esc(page.get('category', ''))}">
         <div class="prose">
 {fig}
 {tk}
@@ -1942,7 +1929,7 @@ def build_page(page, by_url, pages):
     if rel:
         cards = cards_html([by_url[u] for u in rel if u in by_url or not LENIENT], lang, [page.get("image")])
         heading = t["related"] if page["type"] in ("blog", "help") else t["explore"]
-        parts.append(f"""      <section class="related-section">
+        parts.append(f"""      <section class="related-section" data-track="related">
         <h2 class="section-title">{heading}</h2>
         <div class="card-grid">
 {cards}

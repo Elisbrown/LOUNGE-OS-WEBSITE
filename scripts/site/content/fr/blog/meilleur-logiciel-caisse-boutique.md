@@ -21,7 +21,7 @@ alternates:
   en: /blog/best-pos-for-retail-shops/
 takeaways:
   - "Une boutique a besoin de la lecture des codes-barres, d'un stock mis à jour à chaque vente, du crédit client, de comptes vendeurs avec code PIN et de la validation du gérant pour les changements de prix."
-  - "**LoungeOS** fait tout cela sur Windows, Mac, Android ou navigateur, dans tous les pays et toutes les devises, dès 10 US$ (6 000 FCFA) par mois. Tailles et couleurs sur un même produit arrivent bientôt."
+  - "**LoungeOS** fait tout cela sur Windows, Mac, Android ou navigateur, dans tous les pays et toutes les devises, dès 10 US$ (6 000 FCFA) par mois, avec tailles et couleurs sur un même produit."
   - "**Loyverse** est gratuit pour la caisse de base avec des modules payants ; **Zoho POS** est une caisse de détail facturée par point de vente."
 related:
   - /fr/logiciel-caisse-boutique/
@@ -57,9 +57,10 @@ Transparence : nous éditons LoungeOS. Nous disons quand un autre produit convie
 - **Comptes clients** avec paiements partiels.
 - **Stock et fournisseurs**, alertes et valeur du stock.
 - **Code PIN, validations du gérant et journal d'activité.**
-- **Hors ligne** sur Windows et Mac jusqu'à 7 jours.
+- **Hors ligne** sur Windows et Mac, sans limite de durée.
+- **Tailles et couleurs** sur un même produit, chacune avec son stock, son code-barres et son prix.
 
-**Bientôt :** tailles et couleurs sur un même produit, promotions et prix soldés.
+**Non inclus :** les promotions automatiques. Un responsable applique en caisse les remises que vous avez configurées.
 
 Voir [LoungeOS pour les boutiques](/fr/logiciel-caisse-boutique/) et [les tarifs](/fr/tarifs/).
 
@@ -73,4 +74,4 @@ La caisse de base de Loyverse est gratuite. LoungeOS offre 14 jours d'essai, pui
 
 ### Peut-on utiliser une caisse de boutique sans internet ?
 
-Oui avec LoungeOS sur Windows ou Mac : la caisse vend jusqu'à 7 jours sans internet et se synchronise au retour de la connexion.
+Oui avec LoungeOS sur Windows ou Mac : la caisse fonctionne entièrement hors ligne aussi longtemps que nécessaire et se synchronise au retour de la connexion.

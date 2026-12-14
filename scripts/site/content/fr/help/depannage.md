@@ -90,7 +90,7 @@ Votre formule n'inclut pas cette fonction. Appuyez sur **Passez à la formule su
 
 ### LoungeOS est en lecture seule
 
-Soit l'abonnement a pris fin (payez dans votre compte et tout se rouvre en moins d'une minute), soit une caisse ne s'est pas synchronisée depuis 7 jours (connectez-la une fois à internet).
+L'abonnement a pris fin : payez dans votre compte et tout se rouvre en moins d'une minute. Être hors ligne ne met jamais LoungeOS en lecture seule ; une caisse fonctionne hors ligne aussi longtemps que nécessaire.
 
 ## Contacter le support
 

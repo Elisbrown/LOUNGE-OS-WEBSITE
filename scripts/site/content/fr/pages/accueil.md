@@ -66,7 +66,7 @@ Dans une boutique ou un supermarché, tout se passe à la caisse : vous scannez 
 
 Les applications **Windows et Mac** gardent les données de votre établissement sur l'ordinateur. Si internet coupe, la caisse continue de vendre, et tout se synchronise automatiquement au retour de la connexion. Les téléphones et tablettes connectés au même Wi-Fi peuvent continuer à utiliser l'application de l'ordinateur depuis leur navigateur.
 
-Après 7 jours sans synchronisation, la caisse passe en lecture seule jusqu'à ce qu'elle se reconnecte. Un avertissement s'affiche pendant les 2 derniers jours. En lecture seule, les commandes passées, les rapports, l'impression et les exports fonctionnent toujours.
+Il n'y a aucune limite de durée : la caisse fonctionne entièrement hors ligne aussi longtemps que nécessaire.
 
 L'application web et l'application Android ont besoin d'internet. Pendant une coupure de courant, un petit onduleur sur l'ordinateur (et sur le routeur si vos téléphones s'y connectent) suffit pour continuer.
 
@@ -96,7 +96,7 @@ Vous payez par Mobile Money (MTN, Orange), carte ou PayPal sur [account.loungeos
 
 ### LoungeOS fonctionne-t-il vraiment sans internet ?
 
-Oui, avec les applications Windows et Mac. Elles gardent vos données sur l'ordinateur, continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion. Après 7 jours sans synchronisation, la caisse passe en lecture seule jusqu'à ce qu'elle se reconnecte. L'application web et l'application Android ont besoin d'internet.
+Oui, avec les applications Windows et Mac. Elles gardent vos données sur l'ordinateur, continuent de vendre sans internet et se synchronisent automatiquement au retour de la connexion, sans limite de durée hors ligne. L'application web et l'application Android ont besoin d'internet.
 
 ### Sur quels appareils fonctionne LoungeOS ?
 

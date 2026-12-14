@@ -58,7 +58,7 @@ Transparence : nous éditons LoungeOS, l'une des alternatives ci-dessous.
 - **Stock et fournisseurs** mis à jour à chaque vente.
 - **Dépenses et comptabilité en partie double** dès la formule Business.
 - **Boutiques aussi :** lecture des codes-barres et menu Produits, pour faire tourner le restaurant et la boutique d'un hôtel sur un seul compte.
-- **Vente hors ligne** sur Windows et Mac jusqu'à 7 jours.
+- **Vente hors ligne** sur Windows et Mac, sans limite de durée.
 
 Essai gratuit de 14 jours. [Voir les tarifs](/fr/tarifs/).
 

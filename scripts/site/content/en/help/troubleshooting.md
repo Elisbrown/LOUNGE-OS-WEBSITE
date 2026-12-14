@@ -89,7 +89,7 @@ Your plan does not include that feature. Press **Upgrade to unlock**, or see [Pl
 
 ### LoungeOS is read-only
 
-Either the subscription ended (pay in your account and it opens within a minute), or a till has not synced for 7 days (connect it to the internet once).
+The subscription ended: pay in your account and it opens within a minute. Being offline never makes LoungeOS read-only; a till keeps working offline for as long as needed.
 
 ## Contact support
 
