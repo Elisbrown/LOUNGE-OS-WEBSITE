@@ -1451,3 +1451,47 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     });
   });
 })();
+
+// --- Home page test (seo/home-ab-test.md) ---
+// The home page picks version a, b or c in its <head> (window.loHomeVariant).
+// Every page then tags Google Analytics (home_variant on every event, and a
+// user property) and Microsoft Clarity (custom tag home_variant) so trial and
+// contact clicks can be compared per version, on the home page and on the pages
+// visitors open after it. The version is kept in a first-party cookie (lo_hv,
+// 90 days) only once the visitor has accepted analytics in the cookie banner.
+(function () {
+  var NAMES = { a: 'a_full', b: 'b_short', c: 'c_business_first' };
+  var forced = /[?&]hv=[abc](?:&|$)/.test(location.search);
+  var fromCookie = (document.cookie.match(/(?:^|; )lo_hv=([abc])/) || [])[1];
+  var v = window.loHomeVariant || fromCookie;
+  if (!v || !NAMES[v]) return;
+  var label = NAMES[v];
+  try {
+    if (typeof window.gtag === 'function') {
+      window.gtag('set', { home_variant: label });
+      window.gtag('set', 'user_properties', { home_variant: label });
+      if (window.loHomeVariant) window.gtag('event', 'home_variant_view', { home_variant: label, page_path: location.pathname, forced: forced ? 'yes' : 'no' });
+    }
+  } catch (e) {}
+  try { if (typeof window.clarity === 'function') window.clarity('set', 'home_variant', label); } catch (e) {}
+  if (!window.loHomeVariant || forced || fromCookie) return;
+
+  function consented() {
+    try {
+      var list = window.UC_UI && window.UC_UI.getServicesBaseInfo && window.UC_UI.getServicesBaseInfo();
+      return !!(list && list.some(function (s) {
+        return /clarity|google analytics/i.test(s.name || '') && s.consent && s.consent.status;
+      }));
+    } catch (e) { return false; }
+  }
+  function keep() {
+    if (!consented()) return false;
+    document.cookie = 'lo_hv=' + v + '; Max-Age=7776000; Path=/; SameSite=Lax; Secure';
+    return true;
+  }
+  if (keep()) return;
+  ['UC_UI_INITIALIZED', 'UC_UI_CMP_EVENT', 'UC_UI_VIEW_CHANGED', 'ucEvent'].forEach(function (n) {
+    window.addEventListener(n, function () { setTimeout(keep, 300); });
+  });
+  var tries = 0, timer = setInterval(function () { if (keep() || ++tries > 40) clearInterval(timer); }, 3000);
+})();

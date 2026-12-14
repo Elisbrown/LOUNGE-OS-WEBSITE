@@ -40,6 +40,9 @@ WIN_DOWNLOAD = "/download/"
 SUPPORT_PHONE = "+237 689 699 688"
 SUPPORT_LINK = ('<a href="https://wa.me/237689699688" target="_blank" rel="noopener">WhatsApp '
                 + SUPPORT_PHONE + '</a> (<a href="tel:+237689699688">call</a>)')
+SUPPORT_LINK_FR = SUPPORT_LINK.replace(">call<", ">appeler<")
+# Home page test (seo/home-ab-test.md): the script that picks version a, b or c
+AB_HEAD = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ab_head.html"), encoding="utf-8").read()
 # Hand-maintained pages that generated pages may reference as hreflang alternates
 MANUAL_PAGES = {"/", "/solutions/", "/fr/solutions/"}
 LENIENT = bool(os.environ.get("LENIENT"))
@@ -1689,7 +1692,7 @@ def head_html(page, graph):
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{esc(page['title'])}</title>
+{AB_HEAD if page.get("type") == "home-fr" else ""}    <title>{esc(page['title'])}</title>
     <meta name="description" content="{esc(page['description'])}" />
     <meta name="robots" content="{robots}" />
     <link rel="canonical" href="{url}" />
@@ -1726,6 +1729,10 @@ def head_html(page, graph):
   </head>"""
 
 
+HV_WA_FR = ('\n          <a href="https://wa.me/237689699688?text=Bonjour%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20LoungeOS."'
+            ' target="_blank" rel="noopener" class="btn btn-secondary btn-lg hv-only hv-c" id="heroWhatsappBtn">Nous écrire sur WhatsApp</a>')
+
+
 def hero_html(page, crumbs, minutes=None):
     lang = page["lang"]
     t = T[lang]
@@ -1739,6 +1746,9 @@ def hero_html(page, crumbs, minutes=None):
     bc = f'<nav class="breadcrumbs" aria-label="Breadcrumb">{bc}</nav>' if len(crumbs) > 1 else ""
     label = f'<p class="section-label">{page.get("category") or page.get("label", "")}</p>' if (page.get("category") or page.get("label")) else ""
     lead = f'<p class="lead">{page["lead"]}</p>' if page.get("lead") else ""
+    if page.get("lead_short"):
+        lead = (f'<p class="lead hv-only hv-b hv-c">{page["lead_short"]}</p>\n        '
+                + lead.replace('<p class="lead">', '<p class="lead hv-hide-b hv-hide-c">', 1))
     if page["type"] == "help":
         meta = (f'<div class="article-meta"><span>{t["help_for"]} LoungeOS {APP_VERSION}</span>'
                 f'<span>{t["updated"]} <time datetime="{page["modified"]}" data-auto="modified">{fmt_date(page["modified"], lang)}</time></span>'
@@ -1757,10 +1767,10 @@ def hero_html(page, crumbs, minutes=None):
         sec_label, sec_url = page.get("hero_secondary") or (t["see_pricing"], "/fr/tarifs/" if lang == "fr" else "/pricing/")
         actions = f"""<div class="hero-actions">
           <a href="{SIGNUP}" class="btn btn-primary btn-lg">{t['start_trial']} {ARROW}</a>
-          <a href="{sec_url}" class="btn btn-secondary btn-lg">{sec_label}</a>
+          <a href="{sec_url}" class="btn btn-secondary btn-lg{' hv-hide-c' if page['type'] == 'home-fr' else ''}">{sec_label}</a>{HV_WA_FR if page['type'] == 'home-fr' else ''}
         </div>
         <p class="trust-line">{t['trust']}</p>
-        <p class="help-line">{t['setup_help']} {SUPPORT_LINK}</p>""" if not page.get("no_hero_cta") else ""
+        <p class="help-line">{t['setup_help']} {SUPPORT_LINK_FR if lang == 'fr' else SUPPORT_LINK}</p>""" if not page.get("no_hero_cta") else ""
         media = ""
         if page.get("video"):
             media = video_html(lang)

@@ -1,0 +1,15 @@
+    <!-- Home page test (seo/home-ab-test.md): picks version a, b or c before the page draws -->
+    <script>
+      (function () {
+        var d = document.documentElement, v,
+          q = location.search.match(/[?&]hv=([abc])(?:&|$)/),
+          c = document.cookie.match(/(?:^|; )lo_hv=([abc])/);
+        if (/bot|crawl|spider|slurp|bingpreview|yandex|duckduck|baidu|facebookexternalhit|lighthouse|headless|preview/i.test(navigator.userAgent)) v = "a";
+        else if (q) v = q[1];
+        else if (c) v = c[1];
+        else v = "abc".charAt(Math.floor(Math.random() * 3));
+        d.setAttribute("data-hv", v);
+        window.loHomeVariant = v;
+        if (q) { var m = document.createElement("meta"); m.name = "robots"; m.content = "noindex, follow"; document.head.appendChild(m); }
+      })();
+    </script>

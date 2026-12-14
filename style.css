@@ -4922,3 +4922,32 @@ body.menu-open .setup-help-pill {
   }
   .menu-toggle span { pointer-events: none; }
 }
+
+/* ============================================================
+   Home page test (seo/home-ab-test.md)
+   The script in the home page <head> sets html[data-hv] to a, b or c.
+   a: the full page (control). b: short page. c: business types first,
+   with WhatsApp as the second button. Other pages never get data-hv.
+   ============================================================ */
+.hv-only { display: none; }
+html[data-hv="b"] .hv-only.hv-b,
+html[data-hv="c"] .hv-only.hv-c { display: block; }
+html[data-hv="b"] .hero-actions .hv-only.hv-b,
+html[data-hv="c"] .hero-actions .hv-only.hv-c { display: inline-flex; }
+html[data-hv="b"] .hv-hide-b,
+html[data-hv="c"] .hv-hide-c,
+html[data-hv="b"] .hero .hero-video,
+html[data-hv="c"] .hero .hero-video,
+html[data-hv="b"] .page-hero .hero-video,
+html[data-hv="c"] .page-hero .hero-video { display: none !important; }
+.hv-why { padding: 4rem 1.5rem; background: var(--bg-secondary); }
+.hv-why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+.hv-why-card { background: var(--bg-primary); border: 1px solid var(--border-color, #e5e7eb); border-radius: 14px; padding: 1.5rem; text-align: left; }
+.hv-why-card h3 { font-size: 1.125rem; margin-bottom: 0.5rem; }
+.hv-why-card p { font-size: 0.95rem; line-height: 1.55; color: var(--text-secondary); margin: 0; }
+.hv-why-more { text-align: center; margin-top: 1.75rem; font-weight: 600; }
+@media (max-width: 768px) {
+  html[data-hv="b"] .hero > .hv-only.hv-b,
+  html[data-hv="c"] .hero > .hv-only.hv-c { display: block; }
+  .hv-why { padding: 2.75rem 1.25rem; }
+}
