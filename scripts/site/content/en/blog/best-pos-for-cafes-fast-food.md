@@ -2,7 +2,7 @@
 url: /blog/best-pos-for-cafes-fast-food/
 type: blog
 title: "Best POS for Cafés, Snack Bars and Fast Food (2026)"
-description: "What a café, snack bar or fast-food counter needs: fast ordering, kitchen screens, takeaway and offline selling. Four POS options compared."
+description: "What a café, snack bar or fast-food counter needs from a POS: fast ordering, kitchen screens, takeaway and offline selling. Four POS options compared for 2026."
 h1: "The best POS for cafés, snack bars and fast food in 2026"
 category: "POS buying guides"
 lead: "At a busy counter, every second at the till is a customer waiting. A café or fast-food POS has to be fast, send orders straight to the kitchen and keep going when the internet drops. Here is how the options compare."

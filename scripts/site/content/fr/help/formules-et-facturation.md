@@ -5,7 +5,7 @@ lang: fr
 section: "Compte, données et dépannage"
 order: 2
 title: "Formules LoungeOS, essai gratuit, paiement et factures"
-description: "Formules Starter, Business et Pro, essai gratuit de 14 jours, paiement par Mobile Money ou carte, factures et changement de formule."
+description: "Formules Starter, Business et Pro de LoungeOS, essai gratuit de 14 jours, paiement par Mobile Money, carte ou PayPal, factures et changement de formule."
 h1: "Formules, essai gratuit et facturation"
 lead: "Chaque formule commence par 14 jours d'essai gratuit avec les fonctions Business, sans rien payer d'avance. Vous payez sur account.loungeos.app par mobile money ou carte."
 card_title: "Formules, essai et facturation"

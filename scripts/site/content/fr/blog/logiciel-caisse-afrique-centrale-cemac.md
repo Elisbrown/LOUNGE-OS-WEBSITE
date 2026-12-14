@@ -2,7 +2,7 @@
 url: /fr/blog/logiciel-caisse-afrique-centrale-cemac/
 type: blog
 lang: fr
-title: "Logiciel de caisse en Afrique centrale (CEMAC) : FCFA et hors ligne"
+title: "Logiciel de caisse en Afrique centrale (CEMAC) : FCFA, hors ligne"
 description: "Choisir un logiciel de caisse au Cameroun, Gabon, Congo, Tchad, Centrafrique ou Guinée équatoriale : FCFA, Mobile Money par pays, coupures, OHADA."
 h1: "Logiciel de caisse et de gestion pour l'Afrique centrale (zone CEMAC)"
 category: "Afrique"

@@ -2,7 +2,7 @@
 url: /privacy.html
 output: privacy.html
 type: core
-title: "Privacy Policy | LoungeOS"
+title: "Privacy Policy: How LoungeOS Handles Your Data | LoungeOS"
 description: "How Sigalix handles personal data in LoungeOS: what we collect, where it is stored, the providers we use, how long we keep it and your rights."
 h1: "Privacy Policy"
 label: "Legal"

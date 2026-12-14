@@ -3,7 +3,7 @@ url: /fr/blog/caisse-mobile-money-momo-orange-money/
 type: blog
 lang: fr
 title: "Logiciel de caisse Mobile Money : MTN MoMo et Orange Money"
-description: "Enregistrer MTN MoMo et Orange Money dans votre caisse : références, paiement en deux fois, clôture contre le relevé du compte marchand et captures d'écran truquées."
+description: "Enregistrer MTN MoMo et Orange Money en caisse : références, paiement en deux fois, clôture avec le relevé du compte marchand et captures d'écran truquées."
 h1: "Caisse et Mobile Money : bien enregistrer MTN MoMo et Orange Money, quel que soit votre commerce"
 category: "Opérations"
 lead: "Au Cameroun, une bonne partie des ventes se paie au téléphone. Une caisse qui traite MoMo et Orange Money comme deux moyens de paiement distincts, avec une référence sur chaque vente, transforme la dispute du soir en un contrôle de cinq minutes."

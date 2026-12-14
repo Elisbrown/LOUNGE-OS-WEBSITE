@@ -2,7 +2,7 @@
 url: /blog/supermarket-management-software-cameroon/
 type: blog
 title: "Supermarket Management Software in Cameroon: What to Look For"
-description: "Supermarket software for Cameroon: several tills, barcodes, sell by weight, batches and expiry, packs, cashier PINs, VAT at 19.25%, mobile money and offline sales."
+description: "Supermarket software for Cameroon: several tills, barcodes, sale by weight, batches and expiry, packs, cashier PINs, 19.25% VAT, mobile money and offline sales."
 h1: "Supermarket management software in Cameroon: tills, stock and cash under control"
 category: "POS buying guides"
 lead: "A mini-market in Bastos or a supermarket in Bonapriso runs on three things: a queue that moves, shelves that match the system and tills that balance at night. Here is what software has to do for each, and how to set it up."

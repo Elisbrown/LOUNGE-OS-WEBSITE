@@ -4,7 +4,7 @@ lang: fr
 type: industry
 biz_type: hotel
 pricing_name: "les hôtels et auberges"
-title: "Logiciel de gestion hôtelière : chambres, ménage et caisse | LoungeOS"
+title: "Logiciel hôtelier : chambres, ménage et caisse | LoungeOS"
 description: "Chambres, réservations, prix par saison, groupes, ménage, factures clients et rapport du jour, avec une caisse pour le restaurant, le bar et le room service."
 h1: "Les chambres, le ménage et tous les points de vente de votre hôtel au même endroit"
 label: "Logiciel hôtel"

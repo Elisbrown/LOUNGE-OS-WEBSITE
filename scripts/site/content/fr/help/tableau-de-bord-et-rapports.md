@@ -5,7 +5,7 @@ lang: fr
 section: "Argent et rapports"
 order: 3
 title: "Tableau de bord et rapports de ventes LoungeOS"
-description: "Lire le tableau de bord LoungeOS : ventes nettes, vente moyenne, espèces, À surveiller, meilleures ventes, puis le rapport en PDF ou Excel."
+description: "Lire le tableau de bord LoungeOS : ventes nettes, vente moyenne, espèces, À surveiller, meilleures ventes, puis télécharger le rapport du jour en PDF ou Excel."
 h1: "Le tableau de bord et les rapports de ventes"
 lead: "Le tableau de bord montre la journée d'un coup d'œil, sans cliquer. Le rapport de ventes donne le détail pour toutes les dates, en PDF, Excel ou CSV."
 card_title: "Tableau de bord et rapports"

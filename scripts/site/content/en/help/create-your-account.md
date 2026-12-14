@@ -4,7 +4,7 @@ type: help
 section: "Get started"
 order: 1
 title: "Create Your LoungeOS Account and Set Up Your Business"
-description: "Create a LoungeOS account, start the 14-day free trial and answer the setup wizard: business name, country, mobile number, business type, logo, payments, receipts."
+description: "Create a LoungeOS account, start the 14-day free trial and complete the setup wizard: business name, country, phone, business type, logo, payments and receipts."
 h1: "Create your account and set up your business"
 lead: "Three answers and you can sell. Everything else has sensible defaults you can change later."
 card_title: "Create your account and set up your business"

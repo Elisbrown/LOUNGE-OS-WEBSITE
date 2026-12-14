@@ -5,7 +5,7 @@ lang: fr
 section: "Équipe et sites"
 order: 1
 title: "Ajouter le personnel, les rôles et les codes PIN dans LoungeOS"
-description: "Ajoutez serveurs, caissiers, chefs, barmans, gestionnaires de stock et comptables dans LoungeOS, donnez à chacun un rôle et un code PIN, et voyez qui a fait quoi."
+description: "Ajoutez serveurs, caissiers, chefs, barmans, magasiniers et comptables dans LoungeOS, donnez à chacun un rôle et un code PIN, et voyez qui a fait quoi."
 h1: "Ajouter votre équipe, les rôles et les codes PIN"
 lead: "Chacun a sa propre connexion et un rôle. Le rôle décide de ce qu'il voit, et chaque action sensible est notée dans le journal d'activité à son nom."
 card_title: "Équipe, rôles et codes PIN"

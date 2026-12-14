@@ -2,7 +2,7 @@
 url: /blog/cafe-coffee-shop-pos/
 type: blog
 title: "Café and Coffee Shop POS: What a Café Really Needs"
-description: "How to choose a POS for a café, coffee shop or tea room: fast counter orders, sizes and extras, takeaway cups, regulars on tabs, a drinks screen and mobile money."
+description: "How to choose a POS for a café, coffee shop or tea room: fast counter orders, sizes and extras, takeaway, regulars on tabs, a drinks screen and mobile money."
 h1: "Café and coffee shop POS: what a café, coffee shop or tea room really needs"
 category: "POS buying guides"
 lead: "A café lives on small tickets and regulars. The till has to ring up a cappuccino in seconds, know the difference between small and large, count the cups and lids, and remember who pays at the end of the week."

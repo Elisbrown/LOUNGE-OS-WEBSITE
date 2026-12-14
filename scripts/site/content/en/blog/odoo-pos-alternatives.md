@@ -2,7 +2,7 @@
 url: /blog/odoo-pos-alternatives/
 type: blog
 title: "Odoo POS Alternatives for Restaurants and Bars (2026)"
-description: "Odoo POS is powerful but heavy for a bar or restaurant. When it fits, when it doesn't, and the alternatives: LoungeOS, Loyverse and SambaPOS, for Africa and beyond."
+description: "Odoo POS is powerful but heavy for a bar or restaurant. When it fits, when it doesn't, and the alternatives (LoungeOS, Loyverse, SambaPOS) in Africa and beyond."
 h1: "Odoo POS alternatives: when a full ERP is more than your restaurant needs"
 category: "POS buying guides"
 lead: "Odoo can run a whole company. That is its strength and its cost: modules to configure, an integrator to pay, upgrades to plan. If what you need is a fast till, kitchen screens and control over cash and stock, there are lighter options."

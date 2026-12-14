@@ -3,7 +3,7 @@ url: /fr/blog/meilleur-logiciel-caisse-guinee-equatoriale/
 type: blog
 lang: fr
 title: "Logiciel de caisse en Guinée équatoriale (2026) : Malabo, Bata"
-description: "Logiciels de caisse et de gestion hôtelière à Malabo et Bata en 2026 : hôtels, restaurants, bars, carte et espèces, FCFA, TVA à 15 %, et la question de l'espagnol."
+description: "Logiciels de caisse et de gestion hôtelière à Malabo et Bata en 2026 : hôtels, restaurants, bars, carte et espèces, FCFA, TVA à 15 % et langue espagnole."
 h1: "Les meilleurs logiciels de caisse en Guinée équatoriale en 2026"
 category: "Guides d’achat"
 lead: "Hôtels, restaurants et bars de Malabo et Bata reçoivent une clientèle du secteur pétrolier qui attend une addition nette, un paiement par carte rapide et une facture propre. Voici comment choisir sa caisse là-bas, langue comprise."

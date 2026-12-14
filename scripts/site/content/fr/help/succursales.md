@@ -5,7 +5,7 @@ lang: fr
 section: "Équipe et sites"
 order: 2
 title: "Ouvrir et gérer plusieurs sites dans LoungeOS"
-description: "Ouvrez un site LoungeOS avec une copie du menu, des tables, des réglages et de l'équipe, changez de site, comparez les ventes. Pro."
+description: "Ouvrez un site LoungeOS avec une copie du menu, des tables, des réglages et de l'équipe, passez d'un site à l'autre et comparez les ventes (formule Pro)."
 h1: "Sites : plusieurs établissements, un seul compte"
 lead: "Chaque site garde ses ventes, son stock, son personnel et ses caisses. Vous l'ouvrez en une minute depuis le premier, et vous voyez les ventes de tous côte à côte."
 card_title: "Ouvrir et gérer des sites"

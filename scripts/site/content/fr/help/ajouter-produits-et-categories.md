@@ -5,7 +5,7 @@ lang: fr
 section: "Bien démarrer"
 order: 4
 title: "Ajouter produits, prix, photos et catégories dans LoungeOS"
-description: "Ajoutez ce que vous vendez dans LoungeOS : nom, prix, photo, code-barres et quantité, rangés en catégories qui envoient les plats en cuisine et les boissons au bar."
+description: "Ajoutez vos produits dans LoungeOS : nom, prix, photo, code-barres et quantité, rangés en catégories qui envoient les plats en cuisine et les boissons au bar."
 h1: "Ajouter produits, photos et catégories"
 lead: "Tout ce que vous vendez est un produit avec un nom, un prix et une catégorie. La catégorie décide si la commande part en cuisine ou au bar."
 card_title: "Ajouter produits, photos et catégories"

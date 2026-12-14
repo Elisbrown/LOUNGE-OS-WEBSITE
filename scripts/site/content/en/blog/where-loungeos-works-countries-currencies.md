@@ -2,7 +2,7 @@
 url: /blog/where-loungeos-works-countries-currencies/
 type: blog
 title: "Where LoungeOS Works: Countries, Currencies, Languages, Billing"
-description: "Which countries can use LoungeOS, which currencies and languages it supports, how billing works in FCFA or US$, which devices it needs, and what is not included."
+description: "Which countries can use LoungeOS, which currencies and languages it supports, how billing works in FCFA or US$, which devices it needs, and what it leaves out."
 h1: "Where LoungeOS works: countries, currencies, languages and billing"
 category: "Africa"
 lead: "Short, direct answers to the questions people ask before they sign up: can I use LoungeOS in my country, in my currency and my language, how do I pay for it, and what does it not do?"

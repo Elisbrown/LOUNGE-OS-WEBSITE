@@ -3,7 +3,7 @@ url: /fr/blog/logiciel-gestion-bar-cameroun/
 type: blog
 lang: fr
 title: "Logiciel de gestion de bar au Cameroun : casiers et caisse"
-description: "Logiciel de gestion de bar au Cameroun : casiers et bouteilles, livraisons des brasseries, tournées offertes, ardoises, MoMo et Orange Money, même sans internet."
+description: "Logiciel de gestion de bar au Cameroun : casiers et bouteilles, livraisons des brasseries, tournées offertes, ardoises, MoMo et Orange Money, même hors ligne."
 h1: "Logiciel de gestion de bar au Cameroun : chaque casier, chaque bouteille, chaque franc"
 category: "Opérations"
 lead: "Un bar camerounais gagne sur le volume et perd par petites sommes : une tournée offerte, une bouteille « cassée », un paiement MoMo jamais arrivé. Un logiciel de gestion de bar sert à voir ces fuites."

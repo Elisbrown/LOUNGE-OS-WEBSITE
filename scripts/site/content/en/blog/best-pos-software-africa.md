@@ -2,7 +2,7 @@
 url: /blog/best-pos-software-africa/
 type: blog
 title: "Best POS Software in Africa (2026): Every Business, Every Region"
-description: "The best POS and business management software in Africa in 2026 for shops, bars, hotels and pharmacies, by region: offline use, mobile money, currency and tax rules."
+description: "The best POS and business software in Africa in 2026 for shops, bars, hotels and pharmacies, by region: offline use, mobile money, currencies and tax rules."
 h1: "The best POS and business management software in Africa in 2026"
 category: "Africa"
 lead: "Africa is not one market. A pharmacy in Libreville, a maquis in Abidjan, a duka in Nairobi and a bottle store in Johannesburg need different things from a till. This guide explains what to check in each region and which software fits which business."

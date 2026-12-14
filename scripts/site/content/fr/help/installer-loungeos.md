@@ -5,7 +5,7 @@ lang: fr
 section: "Bien démarrer"
 order: 2
 title: "Installer LoungeOS sur Windows, Mac et Android"
-description: "Installez la caisse LoungeOS sur Windows ou Mac, connectez-la avec un code, choisissez votre PIN et installez l'application Android."
+description: "Installez la caisse LoungeOS sur Windows ou Mac, connectez-la à votre compte avec un code, choisissez votre PIN et installez l'application Android. Pas à pas."
 h1: "Installer LoungeOS sur votre caisse et votre téléphone"
 lead: "L'application web fonctionne dans tout navigateur. Installez l'application Windows ou Mac sur la caisse pour vendre sans internet, et l'application Android sur votre téléphone pour les notifications."
 card_title: "Installer LoungeOS sur Windows, Mac et Android"

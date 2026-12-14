@@ -3,7 +3,7 @@ url: /fr/blog/meilleur-logiciel-caisse-senegal/
 type: blog
 lang: fr
 title: "Meilleur logiciel de caisse au Sénégal (2026) : Dakar"
-description: "Le meilleur logiciel de caisse au Sénégal en 2026 pour restaurants, dibiteries, boutiques et hôtels de la Petite Côte : Wave, Orange Money, Mixx, FCFA, hors ligne."
+description: "Le meilleur logiciel de caisse au Sénégal en 2026 pour restaurants, dibiteries, boutiques et hôtels de Dakar et de la Petite Côte : Wave, Orange Money, FCFA."
 h1: "Le meilleur logiciel de caisse au Sénégal en 2026"
 category: "Afrique"
 lead: "De la dibiterie de la Médina à l'hôtel de Saly, les commerces sénégalais ont besoin d'une caisse qui enregistre Wave et Orange Money avec la référence, suit la viande et les boissons et tient quand la connexion saute. Voici le comparatif."

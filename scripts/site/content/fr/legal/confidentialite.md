@@ -2,8 +2,8 @@
 url: /fr/confidentialite/
 type: core
 lang: fr
-title: "Politique de confidentialité | LoungeOS"
-description: "Comment Sigalix traite les données personnelles dans LoungeOS : ce que nous collectons, où c'est stocké, nos prestataires, la durée de conservation et vos droits."
+title: "Politique de confidentialité et données personnelles | LoungeOS"
+description: "Comment Sigalix traite les données personnelles dans LoungeOS : ce que nous collectons, où c'est stocké, nos prestataires, la durée de conservation, vos droits."
 h1: "Politique de confidentialité"
 label: "Mentions légales"
 lead: "Dernière mise à jour : 26 novembre 2026. Les données personnelles que LoungeOS collecte, pourquoi, où elles sont conservées et ce que vous pouvez nous demander."

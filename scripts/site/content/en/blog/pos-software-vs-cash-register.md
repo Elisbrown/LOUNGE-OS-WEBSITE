@@ -2,7 +2,7 @@
 url: /blog/pos-software-vs-cash-register/
 type: blog
 title: "POS Software vs Cash Register: Cost, Control and When to Switch"
-description: "Cash register or POS software? Compare costs, stock, theft control and reports, see when it is time to switch, and move from a notebook to LoungeOS in a weekend."
+description: "Cash register or POS software? Compare cost, stock, theft control and reports, see when it is time to switch, and move from a notebook to LoungeOS in a weekend."
 h1: "POS software vs cash register: which one does your business need?"
 category: "POS buying guides"
 lead: "A cash register adds up sales and holds the cash. POS software does that and also tells you what was sold, by whom, what is left in stock and where the money went. Here is how they compare in cost and control, and how to switch in one weekend."

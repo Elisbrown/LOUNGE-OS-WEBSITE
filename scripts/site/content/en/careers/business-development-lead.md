@@ -4,7 +4,7 @@ type: core
 schema_type: WebPage
 job: business-development-lead
 title: "Business Development Lead job at LoungeOS (Yaoundé)"
-description: "Sigalix is hiring a Business Development Lead for LoungeOS in Yaoundé: field sales, client onboarding, support and social media. Full-time, hybrid. Apply by 15 December 2026."
+description: "Sigalix is hiring a Business Development Lead for LoungeOS in Yaoundé, Cameroon: field sales, client onboarding, support and social media. Full-time, hybrid."
 h1: "Business Development Lead"
 label: "Careers · Full-time · Yaoundé, hybrid"
 lead: "Sales, client success and social media for LoungeOS. Bring LoungeOS to new businesses, make sure every client succeeds with it, and be the voice of the brand online."

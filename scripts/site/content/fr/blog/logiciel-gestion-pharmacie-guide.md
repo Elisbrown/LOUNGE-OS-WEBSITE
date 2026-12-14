@@ -3,7 +3,7 @@ url: /fr/blog/logiciel-gestion-pharmacie-guide/
 type: blog
 lang: fr
 title: "Logiciel de gestion de pharmacie : comment choisir (2026)"
-description: "Ce qu'une pharmacie attend de sa caisse : codes-barres, alertes de stock, fournisseurs, personnel, lots et péremption. Un guide honnête."
+description: "Ce qu'une pharmacie attend de sa caisse et de son logiciel de gestion : codes-barres, alertes de stock, fournisseurs, personnel, lots et dates de péremption."
 h1: "Logiciel de gestion de pharmacie : comment choisir en 2026"
 category: "Guides d’achat"
 lead: "Une pharmacie perd de l'argent de deux façons : le médicament en rupture, et la boîte qui sort sans être vendue. Le bon logiciel règle les deux. Voici quoi regarder, et quel outil convient à quel besoin."

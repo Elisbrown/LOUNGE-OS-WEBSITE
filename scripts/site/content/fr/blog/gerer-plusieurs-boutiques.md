@@ -2,7 +2,7 @@
 url: /fr/blog/gerer-plusieurs-boutiques/
 type: blog
 lang: fr
-title: "Gérer plusieurs boutiques ou points de vente avec un seul logiciel"
+title: "Gérer plusieurs boutiques ou points de vente avec un logiciel"
 description: "Gérer plusieurs boutiques, bars ou points de vente depuis un compte : copier produits et réglages, séparer stock et caisses, voir toutes les ventes ensemble."
 h1: "Gérer plusieurs boutiques ou points de vente avec un seul logiciel"
 category: "Opérations"

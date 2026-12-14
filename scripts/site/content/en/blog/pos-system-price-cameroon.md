@@ -2,7 +2,7 @@
 url: /blog/pos-system-price-cameroon/
 type: blog
 title: "How Much Does a POS System Cost in Cameroon? (2026)"
-description: "POS system price in Cameroon in 2026: software from 6,000 FCFA a month, printer, scanner and drawer prices, and first-year budgets for a bar, shop and restaurant."
+description: "POS system price in Cameroon in 2026: software from 6,000 FCFA a month, printer, scanner and drawer prices, and first-year budgets for a bar, shop and café."
 h1: "How much does a POS system cost in Cameroon in 2026?"
 category: "POS buying guides"
 lead: "A POS in Cameroon is two bills: the software, paid every month or year, and the hardware, paid once. Here are real software prices in FCFA, typical hardware ranges and three complete first-year budgets."

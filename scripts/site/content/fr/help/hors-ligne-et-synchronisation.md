@@ -5,7 +5,7 @@ lang: fr
 section: "Compte, données et dépannage"
 order: 1
 title: "Vendre hors ligne et synchronisation LoungeOS (coupures)"
-description: "Comment les caisses LoungeOS Windows et Mac vendent sans internet, se synchronisent au retour, l'état de synchronisation et l'absence de limite de durée hors ligne."
+description: "Comment les caisses LoungeOS Windows et Mac vendent sans internet, sans limite de durée, puis se synchronisent quand la connexion revient. Où voir l'état."
 h1: "Vendre hors ligne et synchronisation"
 lead: "Les caisses Windows et Mac gardent tout sur l'ordinateur et vendent pendant les coupures d'internet. Quand la connexion revient, elles se synchronisent toutes seules."
 card_title: "Hors ligne et synchronisation"

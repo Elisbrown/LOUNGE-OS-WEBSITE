@@ -3,7 +3,7 @@ url: /fr/blog/meilleur-logiciel-caisse-kenya/
 type: blog
 lang: fr
 title: "Meilleur logiciel de caisse au Kenya (2026) : M-Pesa et eTIMS"
-description: "Le meilleur logiciel de caisse au Kenya en 2026 pour restaurants, bars, boutiques et hôtels : références M-Pesa, eTIMS expliqué honnêtement, shilling et hors ligne."
+description: "Le meilleur logiciel de caisse au Kenya en 2026 pour restaurants, bars, boutiques et hôtels : références M-Pesa, eTIMS expliqué, shilling et caisse hors ligne."
 h1: "Le meilleur logiciel de caisse au Kenya en 2026"
 category: "Afrique"
 lead: "À Nairobi et à Mombasa, toute discussion sur la caisse finit par deux mots : M-Pesa et eTIMS. Voici comment choisir un logiciel qui contrôle le personnel, le stock et l'argent, et comment l'eTIMS s'organise à côté, sans prétendre qu'un seul outil fait tout."

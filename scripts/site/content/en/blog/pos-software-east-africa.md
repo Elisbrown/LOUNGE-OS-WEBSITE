@@ -2,7 +2,7 @@
 url: /blog/pos-software-east-africa/
 type: blog
 title: "POS Software for East Africa: M-Pesa, MoMo, eTIMS and EBM"
-description: "Choosing POS software in Kenya, Rwanda, Uganda, Tanzania or DR Congo: M-Pesa and Airtel Money, offline selling, and the fiscal rules (eTIMS, EBM) to check first."
+description: "Choosing POS software in Kenya, Rwanda, Uganda, Tanzania or DR Congo: M-Pesa and Airtel Money, offline selling, and the fiscal rules (eTIMS, EBM) to check."
 h1: "POS software for East Africa: payments, offline selling and fiscal rules"
 category: "Africa"
 lead: "East Africa has the most advanced mobile money and the strictest electronic tax rules on the continent. Before you compare tills on features, check what your tax authority requires at the point of sale."
