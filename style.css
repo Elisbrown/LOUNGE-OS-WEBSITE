@@ -4957,3 +4957,22 @@ html[data-hv="c"] .page-hero .hero-video { display: none !important; }
 .continent-card p { color: var(--text-secondary); line-height: 1.55; }
 .continent-card .link-pills { justify-content: flex-start; margin-top: 0.75rem; }
 .hero-subnote #heroPricingLink { font-weight: 600; }
+
+/* Sticky bar on phones (app.js), shown after the first screen */
+.sticky-cta { display: none; }
+@media (max-width: 768px) {
+  .hero > .hero-subnote { margin-top: 0; }
+  .sticky-cta {
+    position: fixed; left: 64px; right: 0; bottom: 0; z-index: 1450; border-top-left-radius: 14px;
+    display: flex; gap: 0.6rem; padding: 0.65rem 0.9rem calc(0.65rem + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.97); border-top: 1px solid var(--border-color, #e5e7eb);
+    box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.08);
+    transform: translateY(110%); transition: transform 0.25s ease;
+  }
+  .sticky-cta .btn { flex: 1; min-height: 46px; padding: 0.6rem 0.8rem; font-size: 0.95rem; }
+  .sticky-cta .btn-secondary { flex: 0 0 38%; }
+  body.has-sticky-cta .sticky-cta { transform: none; }
+  body.has-sticky-cta .wa-float,
+  body.has-sticky-cta .setup-help-pill { display: none; }
+  body.has-sticky-cta { padding-bottom: 72px; }
+}
