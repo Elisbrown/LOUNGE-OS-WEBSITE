@@ -1729,8 +1729,8 @@ def head_html(page, graph):
   </head>"""
 
 
-HV_BOOK_FR = ('<a href="https://wa.me/237689699688?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20d%C3%A9mo%20LoungeOS%20en%20t%C3%AAte-%C3%A0-t%C3%AAte."'
-              ' target="_blank" rel="noopener" class="btn btn-secondary btn-lg" id="heroBookBtn" data-track="book_demo">Réserver une démo en tête-à-tête</a>')
+HV_BOOK_FR = ('<a href="https://wa.me/237689699688?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20d%C3%A9mo%20gratuite%20de%20LoungeOS."'
+              ' target="_blank" rel="noopener" class="btn btn-secondary btn-lg" id="heroBookBtn" data-track="book_demo">Réserver une démo gratuite</a>')
 
 
 def hero_html(page, crumbs, minutes=None):

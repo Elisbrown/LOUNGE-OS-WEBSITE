@@ -10,7 +10,7 @@ banner (Usercentrics).
 | Event | When | Key event in GA4? |
 |---|---|---|
 | start_trial | Any link to app.loungeos.app (Start free trial, Essai gratuit) | No (generate_lead counts it) |
-| book_demo | "Book a one-on-one" / "Réserver une démo" | No (generate_lead counts it) |
+| book_demo | "Book a free demo" / "Réserver une démo gratuite" | No (generate_lead counts it) |
 | whatsapp_click | Any WhatsApp link, including the floating button and sticky bar | No (generate_lead counts it) |
 | phone_click | Any tel: link | No (generate_lead counts it) |
 | email_click | Any mailto: link | No (generate_lead counts it) |
