@@ -11,14 +11,14 @@ Ship mode: PR for review (owner merges; main deploys to loungeos.app on Hostinge
 - Plans: Starter US$10/mo (6,000 FCFA), 2 users, 2 devices; Business US$25/mo (15,000 FCFA), 5 users, 5 devices; Pro US$50/mo (30,000 FCFA), unlimited users, 10+ devices. Yearly = 10x monthly. [scripts/site/build.py PRICES; app.js PLANS]
 - 14-day free trial on every plan with Business features, no payment up front. [build.py TRIAL_DAYS]
 - Business adds expenses and accounting (gated in app), weekly and monthly reports (reports over one day are gated, "reports_advanced"). [LoungeOS src/lib/plan-shared.ts]
-- NOT BUILT as of 2026-11-11, so the site says "coming soon": shifts and cash control, email alerts, several branches, payroll. [LoungeOS claude/foundation; grep shows no shift module]
-- Platforms: web app (app.loungeos.app), Windows 10/11 64-bit, Mac (Apple Silicon and Intel), Android 6+. Windows and Mac sell offline, read-only after 7 days without sync. [content/en/core/download.md, faq.md]
+- Nothing is "coming soon" (owner, Dec 2026): never write "coming soon", "not yet", "on our roadmap", "bientôt" or "pas encore" about a LoungeOS feature. Shifts and cash control and email alerts are on Business and Pro; several branches and payroll are on Pro. Things LoungeOS does not do are stated plainly as "does not", never as coming. [owner instruction, Dec 2026]
+- Platforms: web app (app.loungeos.app), Windows 10/11 64-bit, Mac (Apple Silicon and Intel), Android 6+. Windows and Mac work fully offline for as long as needed, with no time limit, and sync when the connection is back. Read-only applies only when a subscription ends. [owner instruction, Dec 2026]
 - Languages: app in English and French. [LoungeOS src/locales/en.json, fr.json]
 - Business types in setup: lounge, restaurant, café, shop/boutique, supermarket/grocery, pharmacy, hardware, wholesale, hotel, other. Shops see "Products" instead of "Menu"; tables/kitchen/bar/events switch on per type. [LoungeOS src/lib/business-types.ts]
 - Shipped in 2.0.7 to 2.0.9 (Nov 2026): barcode scanning, split bills (item, equal shares, amounts), move orders, guests per order, Pay later customer tabs, cash drawer open, kitchen/bar tickets printing only changes, manager approval or PIN for cancels/refunds/reopen/price changes, daily sales report, photo search (free images), English/French documents. [project notes loungeos-documents-2-0-8, loungeos-till-2-0-7]
-- Not supported: weighed items, expiry dates and batches, hotel rooms/bookings/charge to room. [LoungeOS business-types.ts; project notes loungeos-feature-gaps]
+- Now built (see solution and help pages): selling by weight, batches and expiry dates, units and packs, sizes and colours, hotel rooms, bookings, housekeeping and charge to room. Not included: integrated card processing, delivery-app integrations, e-invoicing/fiscal device connections, connections to external hotel PMS systems, quotes/invoices/delivery notes, price tiers, automatic promotions. [solution pages, Dec 2026]
 - Payment methods are the business's own (cash, MTN MoMo, Orange Money, card...). LoungeOS records them; it does not process POS payments. [project notes]
-- Contacts: info@sigalix.com, +237 689 699 688 (sales); support@loungeos.app, +237 679 690 703 (support); billing@sigalix.com. [content/en/core/contact.md]
+- Contacts: info@sigalix.com, +237 689 699 688 (sales, company WhatsApp); support@loungeos.app, +237 689 699 688 (support); billing@sigalix.com. Never use any other phone number. [content/en/core/contact.md]
 
 ## Competitors (first pass, 2026-11-11, from web search)
 

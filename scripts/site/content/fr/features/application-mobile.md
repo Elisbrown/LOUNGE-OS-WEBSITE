@@ -70,11 +70,11 @@ Téléchargez l'APK depuis la [page Télécharger](/fr/telecharger/) sur un tél
 
 ### Y a-t-il une application iPhone ?
 
-Pas encore. Sur iPhone, ouvrez [app.loungeos.app](https://app.loungeos.app) dans Safari et ajoutez-la à l'écran d'accueil.
+Non. Sur iPhone, ouvrez [app.loungeos.app](https://app.loungeos.app) dans Safari et ajoutez-la à l'écran d'accueil.
 
 ### L'application est-elle sur le Play Store ?
 
-Pas encore. Installez l'APK depuis loungeos.app/fr/telecharger. Quand une nouvelle version sort, téléchargez-la de nouveau sur la même page.
+Non. Installez l'APK depuis loungeos.app/fr/telecharger. Quand une nouvelle version sort, téléchargez-la de nouveau sur la même page.
 
 ### Chaque téléphone compte-t-il comme un appareil ?
 

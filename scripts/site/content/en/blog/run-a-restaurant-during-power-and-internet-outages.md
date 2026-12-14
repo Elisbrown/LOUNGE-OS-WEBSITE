@@ -43,7 +43,7 @@ Most restaurants suffer from internet outages only because their POS depends on 
 
 With an **offline-first POS** the system runs on a computer inside your restaurant, and waiters' phones connect to it through your Wi-Fi router. The internet isn't involved in taking an order. When the internet goes down, nothing changes for your team.
 
-In LoungeOS this is the Windows or Mac app: it keeps selling without internet and syncs automatically when the connection comes back. A till can stay offline for up to 7 days, then it becomes read-only until it reconnects. The LoungeOS web app and Android app need internet, so during an outage, phones and tablets reach the Windows or Mac app through their browser on the venue Wi-Fi.
+In LoungeOS this is the Windows or Mac app: it keeps selling without internet and syncs automatically when the connection comes back. A till can stay offline for as long as needed, with no time limit. The LoungeOS web app and Android app need internet, so during an outage, phones and tablets reach the Windows or Mac app through their browser on the venue Wi-Fi.
 
 If you use a cloud POS, learn exactly what its offline mode can and can't do. Some cannot close checks, process refunds or show stock levels offline, and some limit offline card payments by time. Train your team on the workarounds. See our comparison of [offline restaurant POS systems](/blog/best-offline-restaurant-pos-systems/).
 

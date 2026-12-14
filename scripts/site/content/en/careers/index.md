@@ -35,4 +35,4 @@ alternates:
 
 ## Questions
 
-For questions about a role, call or WhatsApp [+237 679 690 703](https://wa.me/237679690703), or email [info@sigalix.com](mailto:info@sigalix.com). LoungeOS is made by [Sigalix](https://sigalix.com/en/careers/), where you can also see the company's other open roles and internships.
+For questions about a role, call or WhatsApp [+237 689 699 688](https://wa.me/237689699688), or email [info@sigalix.com](mailto:info@sigalix.com). LoungeOS is made by [Sigalix](https://sigalix.com/en/careers/), where you can also see the company's other open roles and internships.

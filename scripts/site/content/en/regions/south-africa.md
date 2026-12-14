@@ -44,15 +44,15 @@ Visitors in South Africa see prices in US$. The plans and features are the same 
 
 Starter costs US$10 a month, Business US$25 and Pro US$50. Pay yearly and get 2 months free. You pay on [account.loungeos.app](https://account.loungeos.app) by Mobile Money (MTN, Orange), card or PayPal. The amount is charged in FCFA, and the US$ prices are the same amounts shown converted. See the [pricing page](/pricing/).
 
-## What LoungeOS doesn't do (yet)
+## What LoungeOS doesn't do
 
-To help you decide: LoungeOS does not currently integrate with delivery platforms such as Uber Eats or Mr D, and it does not process card payments itself. If online ordering is central to your business, you may need it alongside LoungeOS. If your priority is reliable dine-in service, stock control and staff accountability, LoungeOS is built for that.
+To help you decide: LoungeOS does not integrate with delivery platforms such as Uber Eats or Mr D, and it does not process card payments itself. If online ordering is central to your business, you may need it alongside LoungeOS. If your priority is reliable dine-in service, stock control and staff accountability, LoungeOS is built for that.
 
 ## Frequently asked questions
 
 ### Will LoungeOS run during load-shedding?
 
-Yes, with the Windows or Mac app, if the computer and the Wi-Fi router have backup power. Use a UPS, an inverter, or a laptop. Phones and tablets run on battery, and the till keeps selling without internet for up to 7 days. After that, it becomes read-only until it syncs again.
+Yes, with the Windows or Mac app, if the computer and the Wi-Fi router have backup power. Use a UPS, an inverter, or a laptop. Phones and tablets run on battery, and the till keeps working fully offline for as long as needed, then syncs when the connection is back.
 
 ### Do I need to change my card machine?
 

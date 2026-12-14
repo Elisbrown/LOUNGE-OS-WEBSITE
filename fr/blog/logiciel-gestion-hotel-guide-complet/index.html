@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="fr" data-no-autolang>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logiciel de gestion hôtelière : le guide complet LoungeOS</title>
+    <meta name="description" content="Chaque fonction hôtel de LoungeOS expliquée : chambres, réservations, prix par saison, ménage, facturation sur la chambre, factures et rapport du jour." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/" />
+    <link rel="alternate" hreflang="en" href="https://loungeos.app/blog/hotel-management-software-guide/" />
+    <link rel="alternate" hreflang="fr" href="https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/" />
+    <link rel="alternate" hreflang="x-default" href="https://loungeos.app/blog/hotel-management-software-guide/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="LoungeOS" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Logiciel de gestion hôtelière : le guide complet LoungeOS" />
+    <meta property="og:description" content="Chaque fonction hôtel de LoungeOS expliquée : chambres, réservations, prix par saison, ménage, facturation sur la chambre, factures et rapport du jour." />
+    <meta property="og:url" content="https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/" />
+    <meta property="og:image" content="https://loungeos.app/images/og-loungeos.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="LoungeOS: offline POS for restaurants, bars and lounges" />
+    <meta property="article:published_time" content="2026-12-14" />
+    <meta property="article:modified_time" content="2026-12-14" data-auto="modified" />
+    <meta property="article:section" content="Opérations" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Logiciel de gestion hôtelière : le guide complet LoungeOS" />
+    <meta name="twitter:description" content="Chaque fonction hôtel de LoungeOS expliquée : chambres, réservations, prix par saison, ménage, facturation sur la chambre, factures et rapport du jour." />
+    <meta name="twitter:image" content="https://loungeos.app/images/og-loungeos.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css?v=c9f44249b0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="LoungeOS Blog" href="https://loungeos.app/blog/feed.xml" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://loungeos.app/#organization",
+      "name": "LoungeOS",
+      "url": "https://loungeos.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://loungeos.app/images/logo/loungeos-icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://loungeos.app/images/og-loungeos.jpg",
+      "description": "LoungeOS makes point of sale (POS) and business management software for every kind of business that sells: restaurants, bars, lounges, cafés, nightclubs, hotels, retail shops, supermarkets and more. LoungeOS is made by Sigalix.",
+      "email": "info@sigalix.com",
+      "telephone": "+237689699688",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CM"
+      },
+      "areaServed": [
+        "CM",
+        "Africa",
+        "Worldwide"
+      ],
+      "knowsLanguage": [
+        "en",
+        "fr"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "support@loungeos.app",
+          "telephone": "+237689699688",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "info@sigalix.com",
+          "telephone": "+237689699688",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "billing support",
+          "email": "billing@sigalix.com"
+        }
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Sigalix",
+        "url": "https://sigalix.com",
+        "email": "info@sigalix.com"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://loungeos.app/#website",
+      "url": "https://loungeos.app/",
+      "name": "LoungeOS",
+      "publisher": {
+        "@id": "https://loungeos.app/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/#webpage",
+      "url": "https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/",
+      "name": "Logiciel de gestion hôtelière : le guide complet LoungeOS",
+      "description": "Chaque fonction hôtel de LoungeOS expliquée : chambres, réservations, prix par saison, ménage, facturation sur la chambre, factures et rapport du jour.",
+      "inLanguage": "fr",
+      "isPartOf": {
+        "@id": "https://loungeos.app/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/#breadcrumb"
+      },
+      "dateModified": "2026-12-14",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://loungeos.app/images/screens/loungeos-hotel-rooms-fr.webp"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/#article",
+      "headline": "Logiciel de gestion hôtelière : le guide complet pour faire tourner un hôtel avec LoungeOS",
+      "description": "Chaque fonction hôtel de LoungeOS expliquée : chambres, réservations, prix par saison, ménage, facturation sur la chambre, factures et rapport du jour.",
+      "image": [
+        "https://loungeos.app/images/screens/loungeos-hotel-rooms-fr.webp",
+        "https://loungeos.app/images/og-loungeos.jpg"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://loungeos.app/#organization",
+        "name": "LoungeOS",
+        "url": "https://loungeos.app/about/"
+      },
+      "publisher": {
+        "@id": "https://loungeos.app/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/#webpage"
+      },
+      "inLanguage": "fr",
+      "articleSection": "Opérations",
+      "wordCount": 2618,
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Logiciel de gestion hôtelière"
+        },
+        {
+          "@type": "Thing",
+          "name": "PMS hôtel"
+        },
+        {
+          "@type": "Thing",
+          "name": "Caisse hôtel"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ménage"
+        }
+      ],
+      "mentions": {
+        "@id": "https://loungeos.app/#software"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://loungeos.app/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://loungeos.app/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Guide complet logiciel hôtel",
+          "item": "https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loungeos.app/fr/blog/logiciel-gestion-hotel-guide-complet/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel est le meilleur logiciel de gestion pour un petit hôtel ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Celui que votre personnel utilisera vraiment chaque jour : des états de chambres clairs, un planning, le ménage sur le téléphone, et le restaurant et le bar sur la même note. LoungeOS réunit tout cela dès 6 000 FCFA par mois, ce qui convient aux hôtels et auberges d’environ 5 à 60 chambres qui vendent aussi à boire et à manger.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LoungeOS peut-il remplacer un PMS et une caisse restaurant ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Pour la plupart des petits et moyens hôtels, oui : chambres, réservations, arrivées, notes, ménage et rapports sont à côté de la caisse du restaurant, du bar et du room service. Il ne se connecte pas aux agences de voyage en ligne : un hôtel qui dépend de nombreux canaux peut garder un gestionnaire de canaux.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment fonctionne la facturation sur la chambre ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Au paiement, au restaurant ou au bar, choisissez Facturer sur la chambre et sélectionnez le client. La vente s’ajoute à sa note avec les nuits, et il règle tout au départ. Seul un client présent peut être facturé ainsi.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les prix par saison sont-ils calculés automatiquement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Oui. Vous fixez un prix par type de chambre et par saison, et chaque nuit du séjour est facturée au prix de sa date. La réservation affiche le détail nuit par nuit et le total avant validation.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les agents d’entretien peuvent-ils utiliser leur propre téléphone ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Oui. Donnez-leur le rôle Agent d’entretien : ils ne voient que l’écran Ménage avec leurs chambres. Ils appuient sur Commencer et Terminé, signalent les problèmes, et la réception est prévenue quand une chambre de départ est prête.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le logiciel marche-t-il pendant une coupure d’internet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Oui. Les applications Windows et Mac fonctionnent entièrement sans internet et se synchronisent au retour de la connexion. Les téléphones du personnel se connectent à la caisse par le Wi-Fi de l’hôtel.<\/p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on l’essayer avant de payer ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Oui. Chaque formule commence par un essai gratuit de 14 jours avec les fonctions Business, sans paiement à l’avance. Vous pouvez créer vos chambres, faire quelques réservations de test et former l’équipe avant de décider.<\/p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "x9n1mwb8c5");
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TNP53ZZW7K"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-TNP53ZZW7K");
+    </script>
+    <!-- Usercentrics CMP -->
+    <script id="usercentrics-cmp" src="https://app.usercentrics.eu/browser-ui/latest/loader.js" data-settings-id="SSwfY4ZtHuL22V" async></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+    <nav class="navbar" id="navbar" aria-label="Navigation principale">
+      <div class="nav-content">
+        <div class="nav-left">
+          <a href="/fr/" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.75rem;">
+            <img src="/images/logo/loungeos-logo.svg" alt="LoungeOS" width="148" height="26" class="nav-logo" />
+            <span class="nav-badge">Logiciel de caisse</span>
+          </a>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+          <a class="nav-plain nav-home" href="/fr/">Accueil</a>
+          <div class="nav-dropdown mega" data-mega="0">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="mega-0">Produit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+            <div class="mega-panel" id="mega-0">
+              <div class="mega-inner">
+                <button type="button" class="mega-back">‹ Retour</button>
+                <p class="mega-title">Produit</p>
+                <div class="mega-cols">
+<div class="mega-col"><p class="mega-heading">Vendre</p><ul>
+<li><a class="mega-item" href="/fr/fonctionnalites/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg><span><strong>Caisse</strong><small>Rapide au toucher et à la souris</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/hors-ligne-et-synchronisation/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 4.18-2.65"/><path d="M19 12.86a10 10 0 0 0-2.27-1.62"/><path d="M5 12.86a10 10 0 0 1 5.17-2.69"/><path d="M10.71 5.05A16 16 0 0 1 22 8.82"/><line x1="2" x2="22" y1="2" y2="22"/></svg><span><strong>Vente hors ligne</strong><small>Continue sans internet</small></span></a></li>
+<li><a class="mega-item" href="/fr/fonctionnalites/commande-qr-code/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg><span><strong>Commande par QR code</strong><small>Les clients commandent depuis leur téléphone</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/paiements-et-recus/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg><span><strong>Mobile money et paiements</strong><small>Espèces, MoMo, Orange Money, carte</small></span></a></li>
+<li><a class="mega-item" href="/fr/fonctionnalites/ventes-a-credit/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg><span><strong>Ventes à crédit</strong><small>Vendez maintenant, encaissez plus tard</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Gérer</p><ul>
+<li><a class="mega-item" href="/fr/aide/stocks-et-fournisseurs/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span><strong>Stocks</strong><small>Stock, fournisseurs et alertes</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/ecrans-cuisine-et-bar/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"/><path d="M6 17h12"/></svg><span><strong>Écrans cuisine et bar</strong><small>Chaque commande au bon poste</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/tables-et-salles/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18"/><path d="M5 9v12"/><path d="M19 9v12"/><path d="M3 5h18v4H3z"/></svg><span><strong>Tables et salles</strong><small>Zones, tables, additions partagées</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/comptabilite/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg><span><strong>Dépenses et comptabilité</strong><small>Des comptes qui suivent chaque vente</small></span></a></li>
+<li><a class="mega-item" href="/fr/aide/annuler-rembourser-approbation/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg><span><strong>Contrôle et sécurité</strong><small>PIN du responsable et journal</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Grandir</p><ul>
+<li><a class="mega-item" href="/fr/fonctionnalites/multi-etablissements/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg><span><strong>Plusieurs établissements</strong><small>Chaque magasin côte à côte</small></span></a></li>
+<li><a class="mega-item" href="/fr/fonctionnalites/application-mobile/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg><span><strong>Application mobile</strong><small>Ventes et alertes dans la poche</small></span></a></li>
+<li><a class="mega-item" href="/fr/telecharger/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span><strong>Télécharger</strong><small>Windows, Mac, Android et web</small></span></a></li>
+</ul></div>
+                </div>
+                <div class="mega-side"><a class="mega-feature" href="/fr/fonctionnalites/"><img src="/images/screens/loungeos-help-fr-pos-800.webp" alt="" width="800" height="430" loading="lazy" decoding="async" /><strong>Toutes les fonctionnalités</strong><span>Tout ce que fait LoungeOS, en français et en anglais.</span><em>Voir les fonctionnalités <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></em></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="nav-dropdown mega" data-mega="1">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="mega-1">Solutions <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+            <div class="mega-panel" id="mega-1">
+              <div class="mega-inner">
+                <button type="button" class="mega-back">‹ Retour</button>
+                <p class="mega-title">Solutions</p>
+                <div class="mega-cols">
+<div class="mega-col"><p class="mega-heading">Restauration</p><ul>
+<li><a class="mega-item" href="/fr/logiciel-caisse-restaurant/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg><span><strong>Restaurants</strong><small>Tables, cuisine et coût matière</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-bar-lounge/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg><span><strong>Bars, lounges &amp; boîtes de nuit</strong><small>Bouteilles, tables VIP, nuits longues</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-caisse-fast-food/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg><span><strong>Cafés &amp; fast-food</strong><small>Commandes au comptoir en secondes</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-hotel/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg><span><strong>Hôtels &amp; auberges</strong><small>Restaurant, bar et room service</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Commerces</p><ul>
+<li><a class="mega-item" href="/fr/logiciel-caisse-boutique/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg><span><strong>Vêtements, chaussures &amp; boutiques</strong><small>Codes-barres, stock et crédit</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-caisse-supermarche/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span><strong>Supermarchés &amp; épiceries</strong><small>Caisse rapide, plusieurs caisses</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-pharmacie/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg><span><strong>Pharmacies</strong><small>Chaque boîte comptée</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-caisse-quincaillerie/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 12-8.5 8.5c-.83.83-2.17.83-3 0 0 0 0 0 0 0a2.12 2.12 0 0 1 0-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></svg><span><strong>Quincailleries</strong><small>Crédit et livraisons</small></span></a></li>
+<li><a class="mega-item" href="/fr/logiciel-gestion-commerce-de-gros/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></svg><span><strong>Commerce de gros &amp; dépôts</strong><small>Cartons, crédit et dépôts</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Pays</p><ul>
+<li><a class="mega-item" href="/fr/cameroun/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Cameroun</strong><small>FCFA, MTN et Orange Money</small></span></a></li>
+<li><a class="mega-item" href="/fr/cote-divoire/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Côte d'Ivoire</strong><small>FCFA et mobile money</small></span></a></li>
+<li><a class="mega-item" href="/fr/senegal/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Sénégal</strong><small>FCFA, Wave et Orange Money</small></span></a></li>
+<li><a class="mega-item" href="/fr/afrique/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Afrique francophone</strong><small>Partout sur le continent</small></span></a></li>
+</ul></div>
+                </div>
+                <div class="mega-side"><a class="mega-feature" href="/fr/solutions/"><img src="/images/screens/loungeos-till-supermarket-800.webp" alt="" width="800" height="430" loading="lazy" decoding="async" /><strong>Chaque type d'activité</strong><span>Choisissez la vôtre pour voir ses écrans et son prix.</span><em>Voir toutes les activités <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></em></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="nav-dropdown mega" data-mega="2">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="mega-2">Ressources <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+            <div class="mega-panel" id="mega-2">
+              <div class="mega-inner">
+                <button type="button" class="mega-back">‹ Retour</button>
+                <p class="mega-title">Ressources</p>
+                <div class="mega-cols">
+<div class="mega-col"><p class="mega-heading">Apprendre</p><ul>
+<li><a class="mega-item" href="/fr/aide/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span><strong>Centre d'aide</strong><small>Guides pas à pas avec captures</small></span></a></li>
+<li><a class="mega-item" href="/blog/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span><strong>Blog</strong><small>Conseils pour mieux gérer</small></span></a></li>
+<li><a class="mega-item" href="/fr/faq/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span><strong>FAQ</strong><small>Réponses rapides avant de commencer</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Comparer</p><ul>
+<li><a class="mega-item" href="/fr/blog/loungeos-ou-loyverse/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span><strong>LoungeOS ou Loyverse</strong><small>Comparaison honnête</small></span></a></li>
+<li><a class="mega-item" href="/fr/blog/meilleur-logiciel-caisse-cameroun/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span><strong>Meilleur logiciel au Cameroun</strong><small>Les options comparées</small></span></a></li>
+<li><a class="mega-item" href="/fr/blog/logiciel-gestion-stock-cameroun/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span><strong>Gestion de stock au Cameroun</strong><small>Le guide</small></span></a></li>
+</ul></div>
+<div class="mega-col"><p class="mega-heading">Entreprise</p><ul>
+<li><a class="mega-item" href="/about/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span><strong>À propos</strong><small>Conçu par Sigalix au Cameroun</small></span></a></li>
+<li><a class="mega-item" href="/contact/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span><strong>Contact</strong><small>E-mail, téléphone et WhatsApp</small></span></a></li>
+<li><a class="mega-item" href="/fr/carrieres/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><strong>Carrières</strong><small>Rejoignez l'équipe</small></span></a></li>
+<li><a class="mega-item" href="/"><svg class="mega-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>English</strong><small>LoungeOS in English</small></span></a></li>
+</ul></div>
+                </div>
+                <div class="mega-side"><a class="mega-feature" href="https://wa.me/237689699688" target="_blank" rel="noopener"><img src="/images/screens/loungeos-help-fr-pos-cart-800.webp" alt="" width="800" height="430" loading="lazy" decoding="async" /><strong>Écrivez-nous sur WhatsApp</strong><span>Une question avant de commencer ? Nous répondons en français et en anglais.</span><em>Discuter sur WhatsApp <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></em></a></div>
+              </div>
+            </div>
+          </div>
+          <a class="nav-plain" href="/fr/tarifs/">Tarifs</a>
+          <a class="nav-plain" href="/fr/telecharger/">Télécharger</a>
+          <div class="nav-mobile-cta">
+            <a href="https://app.loungeos.app/login" class="btn btn-primary">Essai gratuit</a>
+            <a href="https://app.loungeos.app/login" class="btn btn-secondary">Connexion</a>
+          </div>
+        </div>
+
+        <div class="nav-cta">
+          <div class="lang-selector">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 16px; height: 16px" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg>
+            <select id="customLangSelect" aria-label="Choisir la langue" onchange="changeLanguage(this.value)">
+              <option value="en">English</option>
+              <option value="fr" selected>Français</option>
+              <option value="es">Español</option>
+              <option value="de">Deutsch</option>
+              <option value="zh-CN">中文</option>
+              <option value="ar">العربية</option>
+              <option value="hi">हिन्दी</option>
+              <option value="pt">Português</option>
+              <option value="ru">Русский</option>
+              <option value="ja">日本語</option>
+            </select>
+          </div>
+          <a href="https://app.loungeos.app/login" class="nav-login" id="navLoginBtn">Connexion</a>
+          <a href="https://app.loungeos.app/login" class="btn btn-primary btn-sm" id="navCtaBtn">Essai gratuit</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+    <main id="main-content">
+      <header class="page-hero">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/fr/">Accueil</a> <span aria-hidden="true">›</span> <a href="/blog/">Blog</a> <span aria-hidden="true">›</span> <span aria-current="page">Guide complet logiciel hôtel</span></nav>
+        <p class="section-label">Opérations</p>
+        <h1>Logiciel de gestion hôtelière : le guide complet pour faire tourner un hôtel avec LoungeOS</h1>
+        <p class="lead">Ce guide passe en revue chaque fonction hôtel de LoungeOS, une par une, de l'état des chambres à la réception jusqu'au rapport que le propriétaire lit le soir. De quoi décider si l'outil convient à votre établissement, puis former votre équipe.</p>
+        <div class="article-meta"><span>Par <a href="/about/">l'équipe LoungeOS</a></span><span>Publié le <time datetime="2026-12-14">14 décembre 2026</time></span><span>Mis à jour le <time datetime="2026-12-14" data-auto="modified">14 décembre 2026</time></span><span>12 min de lecture</span></div>
+        
+        
+      </header>
+      <article class="content-section" data-article="/fr/blog/logiciel-gestion-hotel-guide-complet/" data-lang="fr" data-category="Opérations">
+        <div class="prose">
+<figure><img src="/images/screens/loungeos-hotel-rooms-fr.webp" srcset="/images/screens/loungeos-hotel-rooms-fr-800.webp 800w, /images/screens/loungeos-hotel-rooms-fr.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="1600" height="861" alt="L&#x27;écran Chambres de LoungeOS avec les chambres occupées, en arrivée, libres et hors service, et les compteurs du jour" fetchpriority="high" decoding="async" /></figure>
+<aside class="key-takeaways" data-track="takeaways"><h2>Points clés</h2><ul>
+<li>LoungeOS gère <strong>chambres, réservations, arrivées et départs, ménage et notes clients</strong> sur le même système que <strong>la caisse du restaurant, du bar et du room service</strong>.</li>
+<li>Chaque nuit d'un séjour est facturée <strong>au prix de sa date</strong> : un séjour qui déborde sur les fêtes est facturé juste, sans calculatrice.</li>
+<li>Les agents d'entretien reçoivent <strong>leurs chambres sur leur téléphone</strong>, appuient sur Commencer puis Terminé, et la réception est prévenue dès qu'une chambre de départ est prête.</li>
+<li>Le <strong>rapport du jour</strong> donne arrivées, départs, taux d'occupation, revenu des chambres, prix moyen par nuit et revenu par chambre disponible, en PDF ou Excel.</li>
+<li>Les applications Windows et Mac <strong>fonctionnent entièrement sans internet</strong> et se synchronisent au retour de la connexion. Formules dès 6 000 FCFA par mois, essai gratuit de 14 jours.</li>
+</ul></aside>
+<details class="toc" data-track="toc" open><summary>Dans ce guide</summary><ul>
+<li><a href="#comment-lhotel-est-organise-dans-loungeos">Comment l’hôtel est organisé dans LoungeOS</a></li>
+<li><a href="#1-les-chambres-et-leurs-etats">1. Les chambres et leurs états</a></li>
+<li><a href="#2-le-planning-des-reservations-sur-deux-semaines">2. Le planning des réservations sur deux semaines</a></li>
+<li><a href="#3-les-clients-sans-reservation">3. Les clients sans réservation</a></li>
+<li><a href="#4-types-de-chambre-et-prix-par-saison">4. Types de chambre et prix par saison</a></li>
+<li><a href="#5-les-reservations-de-groupe">5. Les réservations de groupe</a></li>
+<li><a href="#6-larrivee-et-le-registre-des-clients">6. L’arrivée et le registre des clients</a></li>
+<li><a href="#7-la-facturation-sur-la-chambre">7. La facturation sur la chambre</a></li>
+<li><a href="#8-acomptes-paiements-et-services-sur-la-note">8. Acomptes, paiements et services sur la note</a></li>
+<li><a href="#9-le-depart">9. Le départ</a></li>
+<li><a href="#10-facture-fiche-denregistrement-et-confirmation-de-reservation">10. Facture, fiche d’enregistrement et confirmation de réservation</a></li>
+<li><a href="#11-le-rapport-du-jour">11. Le rapport du jour</a></li>
+<li><a href="#12-le-menage-sur-le-telephone">12. Le ménage sur le téléphone</a></li>
+<li><a href="#13-chaque-point-de-vente-comme-une-zone">13. Chaque point de vente comme une zone</a></li>
+<li><a href="#14-les-ecrans-cuisine-et-bar">14. Les écrans cuisine et bar</a></li>
+<li><a href="#15-evenements-et-banquets">15. Événements et banquets</a></li>
+<li><a href="#16-le-stock-restauration-et-minibar">16. Le stock restauration et minibar</a></li>
+<li><a href="#17-depenses-et-comptabilite">17. Dépenses et comptabilité</a></li>
+<li><a href="#18-personnel-roles-et-codes-pin">18. Personnel, rôles et codes PIN</a></li>
+<li><a href="#19-hors-ligne-quand-internet-ou-le-courant-lache">19. Hors ligne : quand internet ou le courant lâche</a></li>
+<li><a href="#ce-que-loungeos-ne-fait-pas">Ce que LoungeOS ne fait pas</a></li>
+<li><a href="#quelle-formule-pour-quel-hotel">Quelle formule pour quel hôtel</a></li>
+<li><a href="#questions-frequentes">Questions fréquentes</a></li>
+</ul></details>
+<p><strong>LoungeOS est un logiciel de gestion hôtelière qui réunit l’hébergement et la restauration sur un seul système.</strong> La réception réserve et accueille les clients sur un planning de deux semaines, les agents d’entretien reçoivent leurs chambres sur leur téléphone, chaque point de vente encaisse depuis la même caisse, et tout ce qu’un client consomme peut aller directement sur la note de sa chambre. Le soir, un seul rapport donne le taux d’occupation, le revenu des chambres et ce que chaque client doit encore.</p>
+<p>Dans beaucoup d’hôtels et d’auberges, on jongle entre un logiciel de réservation (le fameux PMS) qui ignore le restaurant, une caisse qui ignore les chambres, et un cahier entre les deux. Ce guide explique chaque fonction hôtel de LoungeOS avec des mots simples : à quoi elle sert et comment un hôtel l’utilise au quotidien, que vous gériez une auberge de 8 chambres ou un hôtel de 60.</p>
+<p>Transparence : nous faisons LoungeOS. Nous décrivons ce que le logiciel fait aujourd’hui et disons clairement ce qu’il ne fait pas.</p>
+<h2 id="comment-lhotel-est-organise-dans-loungeos">Comment l’hôtel est organisé dans LoungeOS</h2>
+<p>À la création du compte, l’assistant de configuration demande votre type d’activité. Choisissez <strong>Hôtel ou auberge</strong> : LoungeOS active les chambres, les tables, les écrans cuisine et bar et les événements, et propose des catégories comme Petit-déjeuner, Service en chambre, Restaurant, Bar, Minibar et Blanchisserie. Vous indiquez aussi la devise (par exemple le FCFA), les taxes, les moyens de paiement acceptés et les horaires.</p>
+<p>L’hôtel vit ensuite dans quelques écrans :</p>
+<div aria-label="Tableau" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Écran</th>
+<th>Qui l’utilise</th>
+<th>À quoi il sert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Chambres</strong> (Aujourd’hui, Planning, Registre des clients, Rapport du jour)</td>
+<td>Réception, gérant</td>
+<td>États des chambres, réservations, arrivées, notes, départs, chiffres du jour</td>
+</tr>
+<tr>
+<td><strong>Ménage</strong></td>
+<td>Agents d’entretien, gouvernante</td>
+<td>Chambres à faire, Commencer et Terminé, problèmes</td>
+</tr>
+<tr>
+<td><strong>Caisse</strong></td>
+<td>Serveurs, barmans, caissiers</td>
+<td>Commandes du restaurant, du bar et du room service, facturation sur la chambre</td>
+</tr>
+<tr>
+<td><strong>Écrans cuisine et bar</strong></td>
+<td>Cuisiniers, barmans</td>
+<td>Commandes à préparer</td>
+</tr>
+<tr>
+<td><strong>Événements</strong></td>
+<td>Gérant, commercial</td>
+<td>Séminaires, mariages, banquets</td>
+</tr>
+<tr>
+<td><strong>Stock, Dépenses, Comptabilité, Rapports</strong></td>
+<td>Gérant, magasinier, comptable</td>
+<td>Le stock, les sorties d’argent, les comptes</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-les-chambres-et-leurs-etats">1. Les chambres et leurs états</h2>
+<p>L’écran <strong>Chambres</strong> s’ouvre sur la journée. Quatre compteurs en haut : <strong>Occupées</strong> (par exemple 1/5, avec le pourcentage), <strong>Arrivées du jour</strong>, <strong>Départs du jour</strong> et <strong>À nettoyer</strong>. En dessous, chaque chambre a sa carte avec son numéro, son type, son prix à la nuit et son état :</p>
+<ul>
+<li><strong>Libre</strong> : propre et prête à vendre, avec le bouton Client sans réservation.</li>
+<li><strong>Arrivée</strong> : réservée pour aujourd’hui, avec le bouton <strong>Faire l’arrivée</strong>.</li>
+<li><strong>Occupée</strong> : un client est là, avec le bouton <strong>Note</strong>.</li>
+<li><strong>Départ</strong> : faire le départ et régler la note.</li>
+<li><strong>À nettoyer</strong> : le client est parti, le ménage n’est pas fini.</li>
+<li><strong>Hors service</strong> : bloquée jusqu’à une date, avec la raison (une clim qui fuit, par exemple).</li>
+</ul>
+<p>Résultat : la réceptionniste n’appelle plus l’agent d’entretien pour savoir si la 104 est prête. La carte le dit.</p>
+<h2 id="2-le-planning-des-reservations-sur-deux-semaines">2. Le planning des réservations sur deux semaines</h2>
+<p>L’onglet <strong>Planning</strong> montre chaque chambre sur les deux semaines à venir. La réception voit d’un coup d’œil quelles nuits sont prises et où placer un nouveau séjour. <strong>Nouvelle réservation</strong> ouvre le formulaire : client, chambre, dates, et si vous le souhaitez la formule repas, l’heure d’arrivée prévue et la société du client. LoungeOS affiche le prix nuit par nuit et le total avant validation. Une chambre mise hors service quitte le planning jusqu’à sa date de retour : personne ne vend une chambre dont la clim est en panne. Le détail est dans notre article sur le <a href="/fr/blog/planning-reservations-chambres-hotel/">planning des réservations</a>.</p>
+<h2 id="3-les-clients-sans-reservation">3. Les clients sans réservation</h2>
+<p>Un client arrive à 22 h sans avoir réservé. Appuyez sur <strong>Client sans réservation</strong>, en haut de l’écran ou sur la carte d’une chambre libre, saisissez le client et le nombre de nuits : la chambre est réservée et l’arrivée faite en une seule étape.</p>
+<h2 id="4-types-de-chambre-et-prix-par-saison">4. Types de chambre et prix par saison</h2>
+<p>Chaque chambre a un <strong>type</strong> (Standard, Deluxe, Suite…) avec son prix habituel à la nuit. Vous ajoutez des <strong>saisons</strong> avec leurs propres prix : les fêtes de fin d’année, la semaine d’un festival, les vacances à la plage. Quand un séjour passe d’une saison à l’autre, chaque nuit est facturée au prix de sa date. La réservation affiche le détail : le client arrivé le 22 décembre et parti le 27 voit quelles nuits coûtent plus cher, et la note correspond au prix annoncé au téléphone.</p>
+<h2 id="5-les-reservations-de-groupe">5. Les réservations de groupe</h2>
+<p>Une famille, une équipe de football, une délégation pour un séminaire : réservez plusieurs chambres en une fois. Les chambres restent <strong>liées</strong> : depuis la note d’un client, vous ouvrez celles du groupe. Chaque chambre garde sa propre note, ce qui règle la discussion habituelle au départ : chacun paie sa chambre, ou l’organisateur règle tout.</p>
+<h2 id="6-larrivee-et-le-registre-des-clients">6. L’arrivée et le registre des clients</h2>
+<p>Au moment de <strong>Faire l’arrivée</strong>, la réception note ce que les hôtels doivent tenir : pièce d’identité, nationalité, adresse, provenance et destination suivante. Ces lignes forment l’onglet <strong>Registre des clients</strong>, prêt à imprimer ou à télécharger pour les autorités, à la place du registre manuscrit illisible en fin de mois.</p>
+<h2 id="7-la-facturation-sur-la-chambre">7. La facturation sur la chambre</h2>
+<p>C’est la fonction qui relie l’hôtel à ses points de vente. Un client dîne au restaurant ou prend deux bières au bar de la piscine. Au paiement, le serveur ou le caissier choisit <strong>Facturer sur la chambre</strong> et sélectionne le client. La vente s’ajoute à sa note, à côté des nuits. Cette option ne marche que pour un client <strong>présent</strong>, arrivé et pas encore parti : impossible de mettre un repas sur la note de quelqu’un parti hier.</p>
+<h2 id="8-acomptes-paiements-et-services-sur-la-note">8. Acomptes, paiements et services sur la note</h2>
+<p>La <strong>note</strong> du client réunit tout : les nuits, les consommations du restaurant et du bar, les <strong>services</strong>, les <strong>acomptes</strong> et les <strong>paiements</strong>. Les services sont les extras vendus à la réception, rangés dans une liste avec leurs prix : blanchisserie, navette aéroport, lit supplémentaire. Deux gestes pour en ajouter un.</p>
+<p>Acomptes et paiements sont enregistrés avec le moyen utilisé : espèces, MTN Mobile Money, Orange Money, carte, virement ou tout moyen que vous avez créé, avec la référence de transaction quand vous l’exigez. LoungeOS enregistre ces paiements, il ne les traite pas lui-même : l’argent arrive sur vos propres comptes marchands. Voir notre article sur la <a href="/fr/blog/caisse-mobile-money-momo-orange-money/">caisse et le mobile money</a>.</p>
+<h2 id="9-le-depart">9. Le départ</h2>
+<p>Au départ, LoungeOS ajoute les nuits passées, met la chambre <strong>à nettoyer</strong> et l’envoie au ménage. Le départ <strong>attend le règlement de la note</strong>, sauf si un responsable décide de laisser partir le client avec un solde. Cette seule règle ferme la fuite la plus courante des petits hôtels : le client qui « envoie l’argent par MoMo demain ».</p>
+<h2 id="10-facture-fiche-denregistrement-et-confirmation-de-reservation">10. Facture, fiche d’enregistrement et confirmation de réservation</h2>
+<p>Depuis la note, trois documents en PDF :</p>
+<ul>
+<li>La <strong>facture client</strong>, avec les nuits, les services, les consommations, les acomptes et les paiements.</li>
+<li>La <strong>fiche d’enregistrement</strong>, à faire signer à l’arrivée.</li>
+<li>La <strong>confirmation de réservation</strong>, à envoyer <strong>par WhatsApp d’un geste</strong>, pratique pour les clients qui réservent par téléphone.</li>
+</ul>
+<p>Chaque document existe en français et en anglais, utile au Cameroun comme pour la clientèle étrangère.</p>
+<h2 id="11-le-rapport-du-jour">11. Le rapport du jour</h2>
+<p>L’onglet <strong>Rapport du jour</strong>, c’est la page que le propriétaire lit le soir. Il montre les arrivées, les départs, les clients présents, le <strong>taux d’occupation</strong>, le <strong>revenu des chambres</strong>, le <strong>prix moyen par nuit</strong> (le PMC ou ADR) et le <strong>revenu par chambre disponible</strong> (RevPAR), avec ce que chaque client doit encore. Téléchargement en PDF ou Excel. Le tableau de bord général affiche aussi l’occupation, les arrivées, les départs et le revenu des chambres à côté des ventes du restaurant et du bar (<a href="/fr/aide/tableau-de-bord-et-rapports/">lire le tableau de bord</a>).</p>
+<div aria-label="Tableau" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Indicateur</th>
+<th>Calcul</th>
+<th>Ce qu’il vous dit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Taux d’occupation</td>
+<td>Chambres vendues ÷ chambres disponibles</td>
+<td>Le remplissage</td>
+</tr>
+<tr>
+<td>Prix moyen par nuit</td>
+<td>Revenu des chambres ÷ chambres vendues</td>
+<td>Si vous bradez trop</td>
+</tr>
+<tr>
+<td>RevPAR</td>
+<td>Revenu des chambres ÷ chambres disponibles</td>
+<td>Les deux à la fois, le meilleur chiffre unique</td>
+</tr>
+</tbody>
+</table></div>
+<div class="cta-box" data-track="cta">
+<h2>Faites votre prochain service avec LoungeOS</h2>
+<p>Créez votre compte, répondez à l'assistant de configuration et votre activité est prête dès le premier jour. Essai gratuit de 14 jours avec les fonctionnalités Business, sans paiement à l'avance.</p>
+<div class="cta-actions">
+<a class="btn btn-primary btn-lg" href="https://app.loungeos.app/login">Essai gratuit</a>
+<a class="btn btn-secondary btn-lg" href="/fr/telecharger/">Télécharger pour Windows</a>
+</div>
+</div>
+<h2 id="12-le-menage-sur-le-telephone">12. Le ménage sur le téléphone</h2>
+<p>L’écran <strong>Ménage</strong> est pensé pour le téléphone. Chaque matin, il liste les chambres à faire : départs, recouches et demandes de la réception. Des compteurs affichent <strong>À faire</strong>, <strong>En cours</strong>, <strong>Fait aujourd’hui</strong> et <strong>Hors service</strong>, et des onglets filtrent <strong>À faire</strong>, <strong>Les miennes</strong>, <strong>Faites</strong> et <strong>Toutes</strong>. La réception ou le gérant appuie sur <strong>Répartir les chambres</strong> et chacun voit sa liste.</p>
+<p>L’agent appuie sur <strong>Commencer</strong> puis <strong>Terminé</strong>. Quand une chambre de départ est terminée, elle revient à la vente et la réception reçoit une notification. <strong>Signaler un problème</strong> (robinet qui fuit, lampe cassée) ouvre un ticket pour le gérant, et la réception peut mettre la chambre <strong>hors service</strong> jusqu’à une date. Avec le rôle <strong>Agent d’entretien</strong>, la personne ne voit que cet écran. Tout le fonctionnement est détaillé dans notre article sur l’<a href="/fr/blog/application-gouvernante-menage-hotel/">application ménage pour hôtel</a>.</p>
+<figure><img alt="Écran Ménage de LoungeOS avec les chambres à faire, en cours, faites et hors service" decoding="async" height="861" loading="lazy" sizes="(max-width: 800px) 100vw, 960px" src="/images/screens/loungeos-hotel-housekeeping-fr.webp" srcset="/images/screens/loungeos-hotel-housekeeping-fr-800.webp 800w, /images/screens/loungeos-hotel-housekeeping-fr.webp 1600w" width="1600"/><figcaption>Les chambres réparties entre les agents, avec Commencer, Terminé et Signaler un problème.</figcaption></figure>
+<h2 id="13-chaque-point-de-vente-comme-une-zone">13. Chaque point de vente comme une zone</h2>
+<p>Un hôtel vend à boire et à manger à plusieurs endroits. Dans LoungeOS, chacun est une <strong>zone</strong> avec ses tables et son personnel : <em>Restaurant</em>, <em>Bar du hall</em>, <em>Bar piscine</em>, <em>Terrasse</em>, <em>Room service</em>. Le serveur de la piscine ne voit que ses tables. Les rapports montrent chaque zone et le total : le gérant sait enfin si la terrasse paie son personnel.</p>
+<p>Pour le <strong>room service</strong>, créez une zone avec une « table » par étage ou par groupe de chambres. Le plateau se paie à la livraison en espèces, par carte ou mobile money, ou va sur la note avec Facturer sur la chambre.</p>
+<h2 id="14-les-ecrans-cuisine-et-bar">14. Les écrans cuisine et bar</h2>
+<p>Les commandes du restaurant, du bar et du room service vont au bon écran : les plats en cuisine, les boissons au bar. Une seule cuisine sert plusieurs zones sans bons papier qui circulent entre les étages, et les commandes en retard ressortent. Voir les <a href="/fr/aide/ecrans-cuisine-et-bar/">écrans cuisine et bar</a>.</p>
+<h2 id="15-evenements-et-banquets">15. Événements et banquets</h2>
+<p>Le module <strong>Événements</strong> prépare séminaires, mariages, conférences et soirées à thème avec les dates, le lieu et la capacité. Le chiffre des événements peut aller sur son propre compte <em>Prestations événementielles</em> : la salle de conférence ne se noie plus dans « ventes restaurant ».</p>
+<h2 id="16-le-stock-restauration-et-minibar">16. Le stock restauration et minibar</h2>
+<p>Un seul <a href="/fr/aide/stocks-et-fournisseurs/">stock</a> pour tous les points de vente : boissons, nourriture, minibar, avec fournisseurs, réceptions, alertes de stock bas et pertes enregistrées. Le stock baisse à chaque vente, y compris celles facturées sur une chambre. C’est là que fuient les marges d’un hôtel : réassort du minibar, surplus des banquets, produits périmés.</p>
+<h2 id="17-depenses-et-comptabilite">17. Dépenses et comptabilité</h2>
+<p>Avec les formules Business et Pro, enregistrez les <a href="/fr/aide/depenses/">dépenses</a> dans vos catégories (gasoil du groupe électrogène, produits de blanchisserie, réparations) et tenez une <a href="/fr/aide/comptabilite/">comptabilité</a> en partie double : journaux, compte de résultat, bilan et flux de trésorerie par période, avec des comptes de produits séparés pour la nourriture, les boissons et les événements. Exportez-les pour votre comptable.</p>
+<h2 id="18-personnel-roles-et-codes-pin">18. Personnel, rôles et codes PIN</h2>
+<p>Chaque employé a un rôle : Responsable, Caissier, Serveur, Barman, Chef, Gestionnaire de stock, Comptable, Agent d’entretien. Le rôle décide de ce qu’il voit. Sur une caisse partagée, chacun se connecte avec son code PIN, et les annulations, remboursements et changements de prix demandent la validation d’un responsable, notée dans le journal d’activité. Voir <a href="/fr/aide/ajouter-votre-equipe/">ajouter votre équipe</a>.</p>
+<h2 id="19-hors-ligne-quand-internet-ou-le-courant-lache">19. Hors ligne : quand internet ou le courant lâche</h2>
+<p>Hors des grandes villes, internet coupe souvent, et une réception ne peut pas s’arrêter pour autant. Les <strong>applications Windows et Mac de LoungeOS fonctionnent entièrement sans internet</strong> et se synchronisent avec le cloud au retour de la connexion. Les téléphones et tablettes du personnel ouvrent la caisse par le Wi-Fi de l’hôtel, donc les points de vente continuent de prendre les commandes. Un petit onduleur sur l’ordinateur et le routeur, et la coupure ENEO ne se remarque plus. Plus de détails : <a href="/fr/blog/logiciel-caisse-sans-internet/">un logiciel de caisse qui marche sans internet</a>.</p>
+<h2 id="ce-que-loungeos-ne-fait-pas">Ce que LoungeOS ne fait pas</h2>
+<p>Pour éviter les surprises : LoungeOS ne traite pas lui-même les paiements par carte ou mobile money (il les enregistre) et ne se connecte pas aux agences de voyage en ligne ni à d’autres PMS. Les réservations reçues par téléphone, WhatsApp ou un site de réservation sont saisies par la réception sur le planning. Un hôtel qui reçoit chaque jour des dizaines de réservations en ligne par plusieurs canaux voudra peut-être un gestionnaire de canaux en plus.</p>
+<h2 id="quelle-formule-pour-quel-hotel">Quelle formule pour quel hôtel</h2>
+<div aria-label="Tableau" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Établissement</th>
+<th>Formule</th>
+<th>Pourquoi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Auberge, propriétaire et une réceptionniste</td>
+<td>Starter, 6 000 FCFA par mois</td>
+<td>2 utilisateurs, 2 appareils, chambres, caisse, écrans, stock</td>
+</tr>
+<tr>
+<td>Hôtel avec restaurant, bar et agents d’entretien</td>
+<td>Business, 15 000 FCFA</td>
+<td>5 utilisateurs, 5 appareils, dépenses, comptabilité, commande QR</td>
+</tr>
+<tr>
+<td>Grand hôtel ou plusieurs établissements</td>
+<td>Pro, 30 000 FCFA</td>
+<td>Utilisateurs illimités, 10 appareils et plus, plusieurs sites avec une vue d’ensemble</td>
+</tr>
+</tbody>
+</table></div>
+<p>En payant à l’année, vous avez deux mois offerts (60 000, 150 000 ou 300 000 FCFA). Chaque formule commence par un <strong>essai gratuit de 14 jours</strong> avec les fonctions Business, sans paiement à l’avance. Voir les <a href="/fr/tarifs/">tarifs</a> et la page <a href="/fr/logiciel-gestion-hotel/">logiciel de gestion hôtel</a>.</p>
+<h2 id="questions-frequentes">Questions fréquentes</h2>
+<h3 id="quel-est-le-meilleur-logiciel-de-gestion-pour-un-petit-hotel">Quel est le meilleur logiciel de gestion pour un petit hôtel ?</h3>
+<p>Celui que votre personnel utilisera vraiment chaque jour : des états de chambres clairs, un planning, le ménage sur le téléphone, et le restaurant et le bar sur la même note. LoungeOS réunit tout cela dès 6 000 FCFA par mois, ce qui convient aux hôtels et auberges d’environ 5 à 60 chambres qui vendent aussi à boire et à manger.</p>
+<h3 id="loungeos-peut-il-remplacer-un-pms-et-une-caisse-restaurant">LoungeOS peut-il remplacer un PMS et une caisse restaurant ?</h3>
+<p>Pour la plupart des petits et moyens hôtels, oui : chambres, réservations, arrivées, notes, ménage et rapports sont à côté de la caisse du restaurant, du bar et du room service. Il ne se connecte pas aux agences de voyage en ligne : un hôtel qui dépend de nombreux canaux peut garder un gestionnaire de canaux.</p>
+<h3 id="comment-fonctionne-la-facturation-sur-la-chambre">Comment fonctionne la facturation sur la chambre ?</h3>
+<p>Au paiement, au restaurant ou au bar, choisissez Facturer sur la chambre et sélectionnez le client. La vente s’ajoute à sa note avec les nuits, et il règle tout au départ. Seul un client présent peut être facturé ainsi.</p>
+<h3 id="les-prix-par-saison-sont-ils-calcules-automatiquement">Les prix par saison sont-ils calculés automatiquement ?</h3>
+<p>Oui. Vous fixez un prix par type de chambre et par saison, et chaque nuit du séjour est facturée au prix de sa date. La réservation affiche le détail nuit par nuit et le total avant validation.</p>
+<h3 id="les-agents-dentretien-peuvent-ils-utiliser-leur-propre-telephone">Les agents d’entretien peuvent-ils utiliser leur propre téléphone ?</h3>
+<p>Oui. Donnez-leur le rôle Agent d’entretien : ils ne voient que l’écran Ménage avec leurs chambres. Ils appuient sur Commencer et Terminé, signalent les problèmes, et la réception est prévenue quand une chambre de départ est prête.</p>
+<h3 id="le-logiciel-marche-t-il-pendant-une-coupure-dinternet">Le logiciel marche-t-il pendant une coupure d’internet ?</h3>
+<p>Oui. Les applications Windows et Mac fonctionnent entièrement sans internet et se synchronisent au retour de la connexion. Les téléphones du personnel se connectent à la caisse par le Wi-Fi de l’hôtel.</p>
+<h3 id="peut-on-lessayer-avant-de-payer">Peut-on l’essayer avant de payer ?</h3>
+<p>Oui. Chaque formule commence par un essai gratuit de 14 jours avec les fonctions Business, sans paiement à l’avance. Vous pouvez créer vos chambres, faire quelques réservations de test et former l’équipe avant de décider.</p>
+
+        </div>
+      </article>
+      <section class="related-section" data-track="related">
+        <h2 class="section-title">À lire aussi</h2>
+        <div class="card-grid">
+<a class="post-card" href="/fr/logiciel-gestion-hotel/">
+  <img src="/images/screens/loungeos-hotel-housekeeping-fr-800.webp" width="800" height="430" alt="Écran Ménage de LoungeOS avec les chambres à faire, en cours et un problème signalé" loading="lazy" decoding="async" />
+  <div class="post-card-body">
+    <span class="tag">Logiciel hôtel</span>
+    <h3>Hôtels &amp; auberges</h3>
+    <p>Chambres, réservations, ménage, factures clients, restaurant, bar et room service sur un seul système.</p>
+    <span class="read-more">En savoir plus →</span>
+  </div>
+</a>
+<a class="post-card" href="/fr/blog/application-gouvernante-menage-hotel/">
+  <img src="/images/screens/loungeos-pos-order-screen-800.webp" width="800" height="430" alt="Application ménage pour hôtel" loading="lazy" decoding="async" />
+  <div class="post-card-body">
+    <span class="tag">Opérations</span>
+    <h3>Application ménage pour hôtel</h3>
+    <p>États des chambres, chambres sur le téléphone, problèmes signalés et checklist du jour.</p>
+    <span class="read-more">Lire le guide →</span>
+  </div>
+</a>
+<a class="post-card" href="/fr/blog/planning-reservations-chambres-hotel/">
+  <img src="/images/screens/loungeos-kitchen-display-system-800.webp" width="800" height="430" alt="Planning des réservations et prix des chambres" loading="lazy" decoding="async" />
+  <div class="post-card-body">
+    <span class="tag">Opérations</span>
+    <h3>Planning des réservations et prix des chambres</h3>
+    <p>Le planning sur deux semaines, les saisons, les groupes, les acomptes et la surréservation.</p>
+    <span class="read-more">Lire le guide →</span>
+  </div>
+</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-grid footer-grid-wide">
+        <div class="footer-brand">
+          <img src="/images/logo/loungeos-logo-white.svg" alt="LoungeOS" width="159" height="28" class="footer-logo" />
+          <p>Logiciel de caisse et de gestion pour toutes les entreprises qui vendent. Conçu par <a href="https://sigalix.com">Sigalix</a> au Cameroun, utilisé en Afrique et au-delà.</p>
+          <div class="footer-worldwide">
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg> Web, Windows, Mac &amp; Android</span>
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg> Français &amp; anglais</span>
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg> Vente hors ligne sur ordinateur</span>
+          </div>
+          <p class="footer-contact">
+            <a href="mailto:support@loungeos.app">support@loungeos.app</a><br />
+            <a href="mailto:info@sigalix.com">info@sigalix.com</a><br />
+            <a href="tel:+237689699688">+237 689 699 688</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Produit</h3>
+          <a href="/fr/fonctionnalites/">Fonctionnalités</a>
+          <a href="/fr/tarifs/">Tarifs</a>
+          <a href="/fr/telecharger/">Télécharger</a>
+          <a href="/fr/faq/">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h3>Solutions</h3>
+          <a href="/fr/logiciel-caisse-restaurant/">Logiciel de caisse restaurant</a>
+          <a href="/fr/logiciel-gestion-bar-lounge/">Logiciel bar &amp; lounge</a>
+          <a href="/fr/logiciel-caisse-fast-food/">Caisse fast-food &amp; café</a>
+          <a href="/fr/logiciel-gestion-hotel/">Logiciel de gestion hôtel</a>
+          <a href="/fr/logiciel-caisse-boutique/">Caisse boutique de vêtements</a>
+          <a href="/fr/logiciel-caisse-supermarche/">Caisse supermarché</a>
+          <a href="/fr/logiciel-gestion-pharmacie/">Logiciel pharmacie</a>
+          <a href="/fr/logiciel-caisse-quincaillerie/">Caisse quincaillerie</a>
+          <a href="/fr/logiciel-gestion-commerce-de-gros/">Commerce de gros</a>
+          <a href="/fr/solutions/">Toutes les activités</a>
+        </div>
+        <div class="footer-col">
+          <h3>Pays</h3>
+          <a href="/fr/cameroun/">Cameroun</a>
+          <a href="/fr/cote-divoire/">Côte d'Ivoire</a>
+          <a href="/fr/senegal/">Sénégal</a>
+          <a href="/cameroon/">Cameroon (EN)</a>
+          <a href="/nigeria/">Nigeria (EN)</a>
+          <a href="/ghana/">Ghana (EN)</a>
+        </div>
+        <div class="footer-col">
+          <h3>Ressources</h3>
+          <a href="/blog/">Blog</a>
+          <a href="/fr/aide/">Centre d'aide</a>
+          <a href="/about/">À propos</a>
+          <a href="/fr/carrieres/">Carrières</a>
+          <a href="/contact/">Contact</a>
+          <a href="/fr/confidentialite/">Confidentialité</a>
+          <a href="/fr/conditions/">Conditions</a>
+          <a href="/fr/mentions-legales/">Mentions légales</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 LoungeOS. Tous droits réservés.</p>
+        <a href="https://app.loungeos.app/login" class="btn btn-outline-light btn-sm" id="footerCtaBtn">Commencer l'essai gratuit <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></a>
+      </div>
+    </footer>
+    <div id="google_translate_element" style="display: none"></div>
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          { pageLanguage: "fr", autoDisplay: false },
+          "google_translate_element",
+        );
+      }
+    </script>
+    <script defer type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script defer src="/app.js?v=dc5c4abdc7"></script>
+  </body>
+</html>

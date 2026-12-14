@@ -5,11 +5,11 @@ lang: fr
 section: "Compte, données et dépannage"
 order: 1
 title: "Vendre hors ligne et synchronisation LoungeOS (coupures)"
-description: "Comment les caisses LoungeOS Windows et Mac vendent sans internet, se synchronisent au retour, l'état de synchronisation et la limite de 7 jours."
+description: "Comment les caisses LoungeOS Windows et Mac vendent sans internet, se synchronisent au retour, l'état de synchronisation et l'absence de limite de durée hors ligne."
 h1: "Vendre hors ligne et synchronisation"
 lead: "Les caisses Windows et Mac gardent tout sur l'ordinateur et vendent pendant les coupures d'internet. Quand la connexion revient, elles se synchronisent toutes seules."
 card_title: "Hors ligne et synchronisation"
-card_desc: "Ce qui marche hors ligne, l'état de synchronisation, Synchroniser, la limite de 7 jours."
+card_desc: "Ce qui marche hors ligne, l'état de synchronisation, Synchroniser, aucune limite de durée."
 image: loungeos-help-fr-pos-cart
 published: 2026-11-12
 modified: 2026-11-12
@@ -50,11 +50,11 @@ L'icône nuage en haut de la caisse vous dit où vous en êtes :
 
 Appuyez sur **Synchroniser** pour envoyer tout de suite au retour de la connexion. Vous n'en avez jamais besoin pendant un service normal.
 
-## La limite de 7 jours
+## Aucune limite de durée hors ligne
 
-Une caisse qui ne s'est pas synchronisée depuis 7 jours passe en lecture seule : vous voyez tout, mais vous ne pouvez plus enregistrer de ventes jusqu'à la reconnexion. Se connecter une fois, même par le partage de connexion d'un téléphone pendant une minute, suffit à remettre le compteur à zéro. Rien n'est jamais supprimé.
+Une caisse Windows ou Mac fonctionne entièrement hors ligne aussi longtemps que nécessaire. Il n'y a pas de compte à rebours : elle continue d'enregistrer les ventes, les stocks et les paiements, et envoie tout au retour de la connexion. Se connecter une fois, même par le partage de connexion d'un téléphone pendant une minute, suffit à synchroniser. Rien n'est jamais supprimé.
 
-Le même mode lecture seule s'applique quand un abonnement prend fin, jusqu'au renouvellement.
+LoungeOS ne passe en lecture seule que lorsqu'un abonnement prend fin, jusqu'au renouvellement. C'est une question de facturation, pas de connexion.
 
 ## Coupures de courant
 

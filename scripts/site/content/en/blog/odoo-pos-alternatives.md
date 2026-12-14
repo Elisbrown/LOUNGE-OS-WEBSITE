@@ -62,7 +62,7 @@ Odoo's POS session can keep taking orders when the connection drops and send the
 
 | | Best for | Offline | Accounting | Price model |
 |---|---|---|---|---|
-| **LoungeOS** | Bars, lounges, restaurants, shops in Africa | Windows and Mac tills keep every function up to 7 days | Built in (Business and Pro) | From 6,000 FCFA a month, all-in |
+| **LoungeOS** | Bars, lounges, restaurants, shops in Africa | Windows and Mac tills keep every function offline, no time limit | Built in (Business and Pro) | From 6,000 FCFA a month, all-in |
 | **Loyverse** | One counter, stable internet | Selling continues, refunds and stock levels stop | Through integrations | Free core, paid add-ons per store |
 | **SambaPOS** | Venues with IT support | Local Windows server | Through other software | Licence through resellers |
 

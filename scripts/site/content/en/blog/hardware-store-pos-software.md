@@ -20,7 +20,7 @@ alternates:
   fr: /fr/blog/logiciel-caisse-quincaillerie-guide/
 takeaways:
   - "Hardware stores need search and barcode sales across thousands of items, fixed prices sellers can't change, credit for builders with part payments, and stock alerts."
-  - "**LoungeOS** covers these from US$10 a month, with several shops side by side on Pro. Units and packs, quotes and trade price tiers are coming soon."
+  - "**LoungeOS** covers these from US$10 a month, with several shops side by side on Pro, and units and packs (one screw or the box)."
   - "**Odoo** suits stores that need quotes, invoices and delivery notes today; **Zoho Inventory** manages stock but has no till."
 related:
   - /hardware-store-pos/
@@ -44,7 +44,7 @@ Disclosure: we make LoungeOS. We say where another product fits better.
 
 | | Best for | Builder credit | Quotes and delivery notes | Price |
 |---|---|---|---|---|
-| **LoungeOS** | Single and multi-shop hardware stores | Customer tabs with part payments | Coming soon | US$10, 25 or 50 a month |
+| **LoungeOS** | Single and multi-shop hardware stores | Customer tabs with part payments | No, printed or PDF receipts | US$10, 25 or 50 a month |
 | **Odoo** | Stores wanting a full ERP | Yes | Yes | Licence plus integrator |
 | **Zoho Inventory** | Stock and purchasing only | Through invoices | Yes | US$29 to 249 a month, no till |
 | **Loyverse** | Small counters | Limited | No | Free core, add-ons |
@@ -57,7 +57,7 @@ Disclosure: we make LoungeOS. We say where another product fits better.
 - **Stock, suppliers and the value of stock you hold.**
 - **Several shops** as branches with their own stock and team, side by side on Pro.
 
-**Coming soon:** units and packs (one screw or the box), quotes, invoices and delivery notes, trade price tiers.
+**Also included:** units and packs (one screw or the box), each pack with its own price and barcode. **Not included:** quotes, invoices and delivery notes, and trade price tiers. A manager changes the price on a sale with their PIN.
 
 See [LoungeOS for hardware stores](/hardware-store-pos/) and [pricing](/pricing/).
 

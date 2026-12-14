@@ -58,7 +58,7 @@ L'écran cuisine coûte **30 US$ par écran et par mois** dans toutes les formul
 
 - **Tables et plan de salle**, commandes prises sur téléphone ou tablette.
 - **Écrans cuisine et bar** par catégorie, inclus dans chaque formule.
-- **Vente hors ligne** sur les caisses Windows et Mac jusqu'à 7 jours.
+- **Vente hors ligne** sur les caisses Windows et Mac, sans limite de durée.
 - **Rôles, code PIN, validation du gérant** pour annulations, remboursements et changements de prix, et journal d'activité complet.
 - **Stock, fournisseurs, dépenses et comptabilité en partie double** dès la formule Business.
 - **Toutes devises, français et anglais**, vos propres moyens de paiement.

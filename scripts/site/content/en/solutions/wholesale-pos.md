@@ -50,7 +50,7 @@ Each depot is a branch with its own stock, team and reports. On the Pro plan you
 
 [[cta]]
 
-## What LoungeOS does not do yet
+## What LoungeOS does not do
 
 LoungeOS has no separate price lists for different kinds of customers, and it does not make quotes, invoices or delivery notes. A manager can change the price on a sale with their PIN, and every sale gives a printed or PDF receipt.
 

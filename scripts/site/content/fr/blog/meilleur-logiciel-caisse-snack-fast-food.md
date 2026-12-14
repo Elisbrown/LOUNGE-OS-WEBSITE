@@ -46,7 +46,7 @@ Transparence : nous éditons LoungeOS. Nous disons quand un autre produit convie
 
 | | Idéal pour | Écran cuisine | Hors ligne | Prix |
 |---|---|---|---|---|
-| **LoungeOS** | Cafés, snacks, fast-foods, boulangeries | Inclus | Caisses Windows et Mac jusqu'à 7 jours | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
+| **LoungeOS** | Cafés, snacks, fast-foods, boulangeries | Inclus | Caisses Windows et Mac, sans limite de durée | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
 | **Loyverse** | Un petit café | Option payante | Partiel | Base gratuite, options |
 | **SambaPOS** | Avec un informaticien | Oui | Local | Licence via revendeurs |
 
@@ -56,7 +56,7 @@ Transparence : nous éditons LoungeOS. Nous disons quand un autre produit convie
 - **Écrans cuisine et bar** inclus, par catégorie.
 - **À emporter, sur place et tables** sur une même caisse.
 - **Espèces, carte et Mobile Money**, paiements fractionnés.
-- **Hors ligne** sur Windows et Mac jusqu'à 7 jours.
+- **Hors ligne** sur Windows et Mac, sans limite de durée.
 - **Stock, emballages, dépenses et rapports du jour.**
 
 Voir [LoungeOS pour les fast-foods](/fr/logiciel-caisse-fast-food/) et [les tarifs](/fr/tarifs/).

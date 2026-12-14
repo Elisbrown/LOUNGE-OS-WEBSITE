@@ -20,7 +20,7 @@ alternates:
   fr: /fr/blog/meilleur-logiciel-caisse-boutique/
 takeaways:
   - "Look for barcode scanning, stock that updates with every sale, customer credit (tabs), staff accounts with PINs and a manager's approval for price changes."
-  - "**LoungeOS** does all of this on Windows, Mac, Android or any browser, in any country and currency, from US$10 a month. Sizes and colours on one product are coming soon."
+  - "**LoungeOS** does all of this on Windows, Mac, Android or any browser, in any country and currency, from US$10 a month, with sizes and colours on one product."
   - "**Loyverse** is free for the core POS with paid add-ons; **Zoho POS** is a retail POS priced per location; **Shopify POS** fits shops that also sell online on Shopify."
 related:
   - /retail-pos/
@@ -57,9 +57,10 @@ Disclosure: we make LoungeOS. We say where another product fits better.
 - **Customer tabs** with part payments.
 - **Stock and suppliers**, low-stock alerts and the value of stock you hold.
 - **PINs, manager approvals and an activity log** on every sale, cancel and price change.
-- **Offline** on Windows and Mac tills for up to 7 days.
+- **Offline** on Windows and Mac tills, with no time limit.
+- **Sizes and colours** on one product, each with its own stock, barcode and price.
 
-**Coming soon:** sizes and colours on one product, promotions and sale prices. If you need size-and-colour variants today, Loyverse or Shopify POS handle them.
+**Not included:** automatic promotions. A manager applies the discounts you have set up at the till.
 
 See [LoungeOS for retail shops](/retail-pos/) and [pricing](/pricing/).
 
@@ -73,4 +74,4 @@ Loyverse's core POS is free. LoungeOS has a 14-day free trial, then starts at US
 
 ### Can I use a POS for my shop without internet?
 
-Yes with LoungeOS on Windows or Mac: the till keeps selling for up to 7 days and syncs when the connection is back.
+Yes with LoungeOS on Windows or Mac: the till keeps working fully offline for as long as needed and syncs when the connection is back.

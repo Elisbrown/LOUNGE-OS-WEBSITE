@@ -76,7 +76,7 @@ L'application garde votre session ouverte : pas de déconnexion automatique apr�
 
 ### Y a-t-il une application iPhone ?
 
-Pas encore. Sur iPhone, ouvrez [app.loungeos.app](https://app.loungeos.app) dans Safari et utilisez **Partager**, **Sur l'écran d'accueil**.
+Non. Sur iPhone, ouvrez [app.loungeos.app](https://app.loungeos.app) dans Safari et utilisez **Partager**, **Sur l'écran d'accueil**.
 
 ### L'application mobile marche-t-elle sans internet ?
 

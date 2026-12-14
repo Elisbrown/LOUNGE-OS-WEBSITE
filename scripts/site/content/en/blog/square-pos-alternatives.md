@@ -61,7 +61,7 @@ On the [US pricing page](https://squareup.com/us/en/point-of-sale/restaurants/pr
 LoungeOS is point of sale and business management for restaurants, bars, lounges, cafés, hotels and shops. You create your own payment methods (cash, card on any terminal, bank transfer, MTN MoMo, Orange Money, M-Pesa or anything else) and the till records them, so it works wherever you trade.
 
 - **Kitchen and bar screens included**, with no per-device fee.
-- **Keeps selling offline:** the Windows and Mac tills keep every function for up to 7 days without internet, and phones and tablets on the same Wi-Fi keep working through them.
+- **Keeps selling offline:** the Windows and Mac tills keep every function without internet, with no time limit, and phones and tablets on the same Wi-Fi keep working through them.
 - **Staff control:** roles, a quick PIN on shared tills, manager approval for cancels and refunds, and an activity log with a name on every action.
 - **Accounting built in** from the Business plan: chart of accounts, journal, P&L.
 - **English and French**, any currency and tax setup.

@@ -51,7 +51,7 @@ Chaque dépôt est un site avec son stock, son équipe et ses rapports. Avec la 
 
 [[cta]]
 
-## Ce que LoungeOS ne fait pas encore
+## Ce que LoungeOS ne fait pas
 
 LoungeOS n'a pas de grilles de prix par type de client et ne fait pas de devis, de factures ni de bons de livraison. Un responsable peut modifier le prix d'une vente avec son code PIN, et chaque vente donne un reçu imprimé ou PDF.
 

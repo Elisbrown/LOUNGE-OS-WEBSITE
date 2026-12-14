@@ -37,7 +37,7 @@ When you create your account, the setup wizard asks for your business type, name
 
 ## Dumsor-proof service
 
-Use the Windows or Mac app on the till, and put the computer and the Wi-Fi router on a small UPS or inverter, or use a laptop. Phones run on battery. The till keeps selling without internet, so a power cut that also takes down your ISP doesn't stop orders reaching the kitchen and bar. After 7 days without syncing, the till becomes read-only until it reconnects, with a warning during the last 2 days. The web app and the Android app need internet. See [offline POS](/features/offline-pos/).
+Use the Windows or Mac app on the till, and put the computer and the Wi-Fi router on a small UPS or inverter, or use a laptop. Phones run on battery. The till keeps selling without internet, so a power cut that also takes down your ISP doesn't stop orders reaching the kitchen and bar. It keeps working fully offline for as long as needed and syncs when the connection is back. The web app and the Android app need internet. See [offline POS](/features/offline-pos/).
 
 ## Pricing in US$
 

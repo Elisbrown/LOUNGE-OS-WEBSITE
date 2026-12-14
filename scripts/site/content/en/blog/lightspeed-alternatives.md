@@ -65,7 +65,7 @@ The Kitchen Display System is **US$30 per screen per month** on every plan, and 
 
 - **Tables and floors**, orders on phones and tablets at the table.
 - **Kitchen and bar screens** routed by category, included in every plan.
-- **Offline selling** on the Windows and Mac tills for up to 7 days.
+- **Offline selling** on the Windows and Mac tills, with no time limit.
 - **Staff roles, PINs, manager approvals** for cancels, refunds and price changes, and a full activity log.
 - **Stock, suppliers, expenses and double-entry accounting** from the Business plan.
 - **Any currency, English and French**, and your own payment methods.

@@ -62,7 +62,7 @@ Disclosure: we make LoungeOS. We say plainly what it does for hotels today.
 - **F&B stock** with movements, suppliers and alerts.
 - **Expenses and accounting** for the food and drink side.
 
-**Coming soon:** housekeeping on the phone app. Rooms, bookings and charge to room arrived in version 2.3.0.
+**Also included:** housekeeping on the phone, where each housekeeper sees their rooms for the day. Rooms, bookings and charge to room arrived in version 2.3.0.
 
 See [LoungeOS for hotels](/hotel-pos/) and [pricing](/pricing/).
 

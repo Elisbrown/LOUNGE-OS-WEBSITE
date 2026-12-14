@@ -49,7 +49,7 @@ When you create your account, the setup wizard asks for your business type, name
 | ISP or mobile data goes down | The Windows or Mac till keeps selling, phones keep ordering over your Wi-Fi, and it syncs when the internet is back |
 | Diesel runs out late at night | A laptop till and router on an inverter keep service going for hours |
 
-A till can sell offline for 7 days. After 7 days without syncing, it becomes read-only until it reconnects, with a warning during the last 2 days. The web app and the Android app need internet. Read our [power and internet outage checklist](/blog/run-a-restaurant-during-power-and-internet-outages/).
+A Windows or Mac till keeps working fully offline for as long as needed, with no time limit, and syncs when the connection is back. The web app and the Android app need internet. Read our [power and internet outage checklist](/blog/run-a-restaurant-during-power-and-internet-outages/).
 
 ## Pricing in US$
 

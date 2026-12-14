@@ -17,7 +17,7 @@ LoungeOS is point of sale and business management software for restaurants, bars
 **Pricing:** from US$10/month, free trial 14 days, no card needed.
 **Platforms:** Web, Windows, Mac, Android.
 **Languages:** English, French.
-**Support:** support@loungeos.app, +237 679 690 703. Sales: info@sigalix.com, +237 689 699 688.
+**Support:** support@loungeos.app, +237 689 699 688. Sales: info@sigalix.com, +237 689 699 688.
 
 ## Where
 

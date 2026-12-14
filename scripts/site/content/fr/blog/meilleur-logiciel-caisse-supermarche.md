@@ -21,7 +21,7 @@ alternates:
   en: /blog/best-supermarket-pos-software/
 takeaways:
   - "Un supermarché a besoin d'un encaissement rapide par code-barres, de plusieurs caisses et caissiers, d'un stock mis à jour à chaque vente, de la validation du gérant pour les annulations et d'une caisse qui vend hors ligne."
-  - "**LoungeOS** couvre tout cela dès 10 US$ (6 000 FCFA) par mois. La vente au poids et le suivi des lots et dates de péremption arrivent bientôt."
+  - "**LoungeOS** couvre tout cela dès 10 US$ (6 000 FCFA) par mois, y compris la vente au poids et le suivi des lots et dates de péremption."
   - "**Odoo** convient aux groupes qui veulent un ERP complet ; **uniCenta oPOS** est gratuit et open source pour qui sait l'installer."
 related:
   - /fr/logiciel-caisse-supermarche/
@@ -46,7 +46,7 @@ Transparence : nous éditons LoungeOS. Nous disons quand un autre produit convie
 
 | | Idéal pour | Plusieurs caisses | Hors ligne | Prix |
 |---|---|---|---|---|
-| **LoungeOS** | Supérettes et supermarchés, tous pays | 2, 5 ou 10+ appareils selon la formule | Caisses Windows et Mac jusqu'à 7 jours | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
+| **LoungeOS** | Supérettes et supermarchés, tous pays | 2, 5 ou 10+ appareils selon la formule | Caisses Windows et Mac, sans limite de durée | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
 | **Odoo** | Groupes voulant un ERP complet | Oui | Session de caisse seulement | Licence plus intégrateur |
 | **uniCenta oPOS** | Gérants techniques | Oui | Local | Gratuit, open source |
 | **Loyverse** | Petits commerces | Oui | Partiel | Base gratuite |
@@ -59,7 +59,7 @@ Transparence : nous éditons LoungeOS. Nous disons quand un autre produit convie
 - **Code PIN du gérant** pour annulations, remboursements et changements de prix.
 - **Vente hors ligne** sur Windows et Mac.
 
-**Bientôt :** vente au poids avec balances à code-barres, lots et dates de péremption, unités et colis, promotions.
+**Également inclus :** vente au poids avec les étiquettes imprimées par votre balance, lots et dates de péremption avec le lot le plus ancien vendu d'abord, et unités et colis (une bouteille ou le casier). **Non inclus :** les promotions automatiques.
 
 Voir [LoungeOS pour les supermarchés](/fr/logiciel-caisse-supermarche/) et [les tarifs](/fr/tarifs/).
 

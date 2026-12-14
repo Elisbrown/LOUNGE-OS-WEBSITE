@@ -63,7 +63,7 @@ A restaurant needs orders by table, courses sent to a kitchen screen, drinks to 
 - **Stock and suppliers** that move with every sale.
 - **Expenses and double-entry accounting:** chart of accounts, journal and P&L, from the Business plan.
 - **Shops too:** barcode scanning and a Products menu for retail, so a hotel's restaurant and its boutique can run on one account.
-- **Offline selling** on Windows and Mac for up to 7 days.
+- **Offline selling** on Windows and Mac, with no time limit.
 
 From US$10 a month, with a 14-day free trial. [See pricing](/pricing/).
 

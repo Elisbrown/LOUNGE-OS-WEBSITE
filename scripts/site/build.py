@@ -37,9 +37,9 @@ APP_VERSION = RELEASE["version"]
 SIGNUP = "https://app.loungeos.app/login"  # sign-up is on the sign-in page
 WIN_DOWNLOAD = "/download/"
 # Support line for installation and setup help (WhatsApp or phone)
-SUPPORT_PHONE = "+237 679 690 703"
-SUPPORT_LINK = ('<a href="https://wa.me/237679690703" target="_blank" rel="noopener">WhatsApp '
-                + SUPPORT_PHONE + '</a> (<a href="tel:+237679690703">call</a>)')
+SUPPORT_PHONE = "+237 689 699 688"
+SUPPORT_LINK = ('<a href="https://wa.me/237689699688" target="_blank" rel="noopener">WhatsApp '
+                + SUPPORT_PHONE + '</a> (<a href="tel:+237689699688">call</a>)')
 # Hand-maintained pages that generated pages may reference as hreflang alternates
 MANUAL_PAGES = {"/", "/solutions/", "/fr/solutions/"}
 LENIENT = bool(os.environ.get("LENIENT"))
@@ -67,7 +67,7 @@ T = {
         "faq_heading": "Frequently asked questions",
         "og_locale": "en_US",
         "help": "Help centre", "help_for": "For", "help_toc": "On this page",
-        "help_stuck": "Stuck on a step? Write to support@loungeos.app or WhatsApp +237 679 690 703 and say which page you are on.",
+        "help_stuck": "Stuck on a step? Write to support@loungeos.app or WhatsApp +237 689 699 688 and say which page you are on.",
         "help_back": "All help articles",
     },
     "fr": {
@@ -85,7 +85,7 @@ T = {
         "faq_heading": "Questions fréquentes",
         "og_locale": "fr_FR",
         "help": "Centre d'aide", "help_for": "Pour", "help_toc": "Sur cette page",
-        "help_stuck": "Bloqué à une étape ? Écrivez à support@loungeos.app ou sur WhatsApp au +237 679 690 703 en précisant la page.",
+        "help_stuck": "Bloqué à une étape ? Écrivez à support@loungeos.app ou sur WhatsApp au +237 689 699 688 en précisant la page.",
         "help_back": "Tous les articles d'aide",
     },
 }
@@ -324,7 +324,7 @@ MEGA = {
                     ("users", "Careers", "Join the team", "/careers/"),
                     ("globe", "Français", "LoungeOS en français", "/fr/"),
                 ]),
-            ], ("Talk to us on WhatsApp", "Questions before you start? We answer in English and French.", "https://wa.me/237679690703", "Chat on WhatsApp", "loungeos-help-pos-cart")),
+            ], ("Talk to us on WhatsApp", "Questions before you start? We answer in English and French.", "https://wa.me/237689699688", "Chat on WhatsApp", "loungeos-help-pos-cart")),
         ],
         "links": [("Pricing", "/pricing/"), ("Download", "/download/")],
         "login": "Log in", "cta": "Start free trial", "back": "Back", "menu": "Menu",
@@ -391,7 +391,7 @@ MEGA = {
                     ("users", "Carrières", "Rejoignez l'équipe", "/fr/carrieres/"),
                     ("globe", "English", "LoungeOS in English", "/"),
                 ]),
-            ], ("Écrivez-nous sur WhatsApp", "Une question avant de commencer ? Nous répondons en français et en anglais.", "https://wa.me/237679690703", "Discuter sur WhatsApp", "loungeos-help-fr-pos-cart")),
+            ], ("Écrivez-nous sur WhatsApp", "Une question avant de commencer ? Nous répondons en français et en anglais.", "https://wa.me/237689699688", "Discuter sur WhatsApp", "loungeos-help-fr-pos-cart")),
         ],
         "links": [("Tarifs", "/fr/tarifs/"), ("Télécharger", "/fr/telecharger/")],
         "login": "Connexion", "cta": "Essai gratuit", "back": "Retour", "menu": "Menu",
@@ -569,7 +569,7 @@ def footer_html(lang):
           <p class="footer-contact">
             <a href="mailto:support@loungeos.app">support@loungeos.app</a><br />
             <a href="mailto:info@sigalix.com">info@sigalix.com</a><br />
-            <a href="tel:+237679690703">+237 679 690 703</a>
+            <a href="tel:+237689699688">+237 689 699 688</a>
           </p>
         </div>
 {cols}
@@ -625,13 +625,13 @@ ORG = {
     "image": SITE + "/images/og-loungeos.jpg",
     "description": "LoungeOS makes point of sale (POS) and business management software for every kind of business that sells: restaurants, bars, lounges, cafés, nightclubs, hotels, retail shops, supermarkets and more. LoungeOS is made by Sigalix.",
     "email": "info@sigalix.com",
-    "telephone": "+237679690703",
+    "telephone": "+237689699688",
     "address": {"@type": "PostalAddress", "addressCountry": "CM"},
     "areaServed": ["CM", "Africa", "Worldwide"],
     "knowsLanguage": ["en", "fr"],
     "contactPoint": [
         {"@type": "ContactPoint", "contactType": "customer support", "email": "support@loungeos.app",
-         "telephone": "+237679690703", "availableLanguage": ["English", "French"]},
+         "telephone": "+237689699688", "availableLanguage": ["English", "French"]},
         {"@type": "ContactPoint", "contactType": "sales", "email": "info@sigalix.com",
          "telephone": "+237689699688", "availableLanguage": ["English", "French"]},
         {"@type": "ContactPoint", "contactType": "billing support", "email": "billing@sigalix.com"},
@@ -803,7 +803,7 @@ def card_html(p, lang, cta=None, img=None):
 
 def cta_box(lang, title=None, text=None):
     t = T[lang]
-    return f"""<div class="cta-box">
+    return f"""<div class="cta-box" data-track="cta">
   <h2>{title or t['cta_title']}</h2>
   <p>{text or t['cta_text']}</p>
   <div class="cta-actions">
@@ -1298,12 +1298,10 @@ def icon(name, cls="ind-icon"):
 
 IND_T = {
     "en": {"for": "LoungeOS for", "problem": "Sound familiar?", "does": "What LoungeOS does for you",
-           "soon": "Coming next", "soon_note": "Not in the app yet. We say so here, so you can decide with the facts.",
            "pricing": "Pricing for {name}", "pricing_sub": "The price of each plan for this kind of business, straight from our price list.",
            "compare": "Compare prices for every kind of business →", "others": "LoungeOS for other businesses",
            "all": "All kinds of business", "pick": "What kind of business do you run?"},
     "fr": {"for": "LoungeOS pour", "problem": "Ça vous parle ?", "does": "Ce que LoungeOS fait pour vous",
-           "soon": "Bientôt disponible", "soon_note": "Pas encore dans l'application. Nous le disons ici pour que vous choisissiez en connaissance de cause.",
            "pricing": "Tarifs pour {name}", "pricing_sub": "Le prix de chaque formule pour ce type d'activité, tiré directement de notre grille tarifaire.",
            "compare": "Comparer les prix de chaque type d'activité →", "others": "LoungeOS pour d'autres activités",
            "all": "Tous les types d'activité", "pick": "Quel type d'activité gérez-vous ?"},
@@ -1336,8 +1334,8 @@ BY_URL = {}
 
 
 def industry_sections(page):
-    """The landing-page blocks above the long-form text: problems, features,
-    what is still coming, and this type's prices."""
+    """The landing-page blocks above the long-form text: problems, features
+    and this type's prices."""
     lang = page["lang"]
     t = IND_T[lang]
     key = page["biz_type"]
@@ -1359,16 +1357,6 @@ def industry_sections(page):
         cards = "\n".join(
             f'<div class="feat-card">{icon(f[0])}<h3>{esc(f[1])}</h3><p>{md_inline(f[2])}</p></div>'
             for f in page["features"])
-        soon = ""
-        if page.get("soon"):
-            lis = "\n".join(f"<li>{md_inline(s)}</li>" for s in page["soon"])
-            soon = f"""<div class="soon-box">
-            <h3>{icon('clock', 'ind-icon-sm')} {t['soon']}</h3>
-            <ul>
-{lis}
-            </ul>
-            <p>{t['soon_note']}</p>
-          </div>"""
         out.append(f"""      <section class="ind-band">
         <div class="container">
           <p class="section-label">{t['does']}</p>
@@ -1376,7 +1364,6 @@ def industry_sections(page):
           <div class="feat-grid">
 {cards}
           </div>
-          {soon}
         </div>
       </section>""")
     compare = SOLUTIONS_URL[lang].replace("/solutions/", "/tarifs/" if lang == "fr" else "/pricing/")
@@ -1787,18 +1774,18 @@ def build_page(page, by_url, pages):
         tk = ""
         if page.get("takeaways"):
             lis = "\n".join(f"<li>{markdown.markdown(x)[3:-4]}</li>" for x in page["takeaways"])
-            tk = f'<aside class="key-takeaways"><h2>{t["takeaways"]}</h2><ul>\n{lis}\n</ul></aside>'
+            tk = f'<aside class="key-takeaways" data-track="takeaways"><h2>{t["takeaways"]}</h2><ul>\n{lis}\n</ul></aside>'
         toc_html = ""
         toc_items = [x for x in toc if x[1].lower() not in (t["faq_heading"].lower(),)]
         if len(toc) >= 3:
             lis = "\n".join(f'<li><a href="#{i}">{esc(x)}</a></li>' for i, x in toc)
             # Headings that already carry "1. ", "2. " get a plain list, not a second number
             lst = "ul" if any(re.match(r"\d+[.)]\s", x) for _, x in toc) else "ol"
-            toc_html = f'<details class="toc" open><summary>{t["toc"]}</summary><{lst}>\n{lis}\n</{lst}></details>'
+            toc_html = f'<details class="toc" data-track="toc" open><summary>{t["toc"]}</summary><{lst}>\n{lis}\n</{lst}></details>'
         fig = ""
         if page.get("image"):
             fig = f'<figure>{img_tag(page["image"], page.get("image_alt", page["h1"]), hero=True, sizes="(max-width: 800px) 100vw, 760px")}</figure>'
-        article = f"""      <article class="content-section">
+        article = f"""      <article class="content-section" data-article="{esc(page['url'])}" data-lang="{lang}" data-category="{esc(page.get('category', ''))}">
         <div class="prose">
 {fig}
 {tk}
@@ -1831,7 +1818,7 @@ def build_page(page, by_url, pages):
     if rel:
         cards = cards_html([by_url[u] for u in rel if u in by_url or not LENIENT], lang, [page.get("image")])
         heading = t["related"] if page["type"] in ("blog", "help") else t["explore"]
-        parts.append(f"""      <section class="related-section">
+        parts.append(f"""      <section class="related-section" data-track="related">
         <h2 class="section-title">{heading}</h2>
         <div class="card-grid">
 {cards}

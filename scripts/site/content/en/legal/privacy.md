@@ -99,4 +99,4 @@ We update this policy when LoungeOS changes. The date at the top shows the lates
 
 ## Contact
 
-Privacy questions: [info@sigalix.com](mailto:info@sigalix.com). Billing: [billing@sigalix.com](mailto:billing@sigalix.com). Support: [support@loungeos.app](mailto:support@loungeos.app) or WhatsApp +237 679 690 703.
+Privacy questions: [info@sigalix.com](mailto:info@sigalix.com). Billing: [billing@sigalix.com](mailto:billing@sigalix.com). Support: [support@loungeos.app](mailto:support@loungeos.app) or WhatsApp +237 689 699 688.

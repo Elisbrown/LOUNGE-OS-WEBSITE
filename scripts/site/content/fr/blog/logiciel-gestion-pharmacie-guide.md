@@ -21,7 +21,7 @@ alternates:
   en: /blog/pharmacy-pos-software-guide/
 takeaways:
   - "Une pharmacie a besoin de ventes par code-barres, d'un stock avec alertes, du suivi des fournisseurs et livraisons, de comptes du personnel avec code PIN, et du suivi des lots et dates de péremption."
-  - "**LoungeOS** couvre aujourd'hui les ventes par code-barres, le stock, les fournisseurs, le contrôle du personnel et les rapports, dès 10 US$ (6 000 FCFA) par mois. Lots, péremption et vente à la plaquette arrivent bientôt."
+  - "**LoungeOS** couvre aujourd'hui les ventes par code-barres, le stock, les fournisseurs, le contrôle du personnel, les rapports, les lots, la péremption et la vente à la plaquette, dès 10 US$ (6 000 FCFA) par mois."
   - "Si la réglementation exige le suivi des lots et de la péremption en caisse dès aujourd'hui, choisissez un logiciel spécialisé ou un ERP comme Odoo en attendant."
 related:
   - /fr/logiciel-gestion-pharmacie/
@@ -47,7 +47,7 @@ Transparence : nous éditons LoungeOS. Ce guide dit clairement ce qu'il fait auj
 
 | | Codes-barres et stock | Contrôle du personnel | Lots et péremption | Prix |
 |---|---|---|---|---|
-| **LoungeOS** | Oui | Oui | Bientôt | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
+| **LoungeOS** | Oui | Oui | Oui | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
 | **Logiciel spécialisé pharmacie** | Oui | Variable | Oui | Licence plus installation, en général |
 | **Odoo (ERP)** | Oui | Oui | Oui, avec lots et péremption | Licence plus intégrateur |
 
@@ -59,7 +59,10 @@ Transparence : nous éditons LoungeOS. Ce guide dit clairement ce qu'il fait auj
 - **L'assurance comme moyen de paiement**, à côté des espèces et du Mobile Money.
 - **Rapport des ventes du jour** sur le web ou le téléphone.
 
-**Pas encore :** numéros de lot, dates de péremption et vente à la plaquette. C'est sur notre feuille de route.
+- **Lots et dates de péremption :** saisis à la réception d'une livraison ; LoungeOS liste ce qui expire bientôt, vous prévient sur le tableau de bord et vend le lot le plus ancien d'abord.
+- **Vente à la plaquette ou à la boîte :** un seul stock pour les deux, chaque conditionnement avec son prix et son code-barres.
+
+**Non inclus :** la vérification des ordonnances et des interactions. LoungeOS ne remplace pas les registres exigés par votre autorité de tutelle.
 
 Voir [LoungeOS pour les pharmacies](/fr/logiciel-gestion-pharmacie/) et [les tarifs](/fr/tarifs/).
 
@@ -69,7 +72,7 @@ Voir [LoungeOS pour les pharmacies](/fr/logiciel-gestion-pharmacie/) et [les tar
 
 ### LoungeOS suit-il les dates de péremption ?
 
-Pas encore. Les lots et dates de péremption avec alertes arrivent bientôt.
+Oui. Saisissez le numéro de lot et la date de péremption à la réception d'une livraison. LoungeOS liste ce qui expire bientôt, vous prévient sur le tableau de bord et vend le lot le plus ancien d'abord.
 
 ### Peut-on enregistrer les paiements par assurance ?
 

@@ -113,7 +113,7 @@ Yes. The owner invites each staff member by email and gives them a role, and wai
 
 ### Will it work in a hotel with poor internet?
 
-Yes, with the Windows or Mac app. It keeps selling without internet and syncs when the connection comes back, and outlets connect to it over the hotel's Wi-Fi. After 7 days without syncing, the till becomes read-only until it reconnects, with a warning during the last 2 days.
+Yes, with the Windows or Mac app. It keeps selling without internet and syncs when the connection comes back, and outlets connect to it over the hotel's Wi-Fi. It keeps working fully offline for as long as needed, with no time limit.
 
 ### Which plan suits a hotel?
 

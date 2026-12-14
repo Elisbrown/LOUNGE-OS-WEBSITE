@@ -45,7 +45,7 @@ Disclosure: we make LoungeOS. We say where another product fits better.
 
 | | Best for | Kitchen screen | Offline | Price |
 |---|---|---|---|---|
-| **LoungeOS** | Cafés, snack bars, fast food, bakeries | Included | Windows and Mac tills up to 7 days | US$10, 25 or 50 a month |
+| **LoungeOS** | Cafés, snack bars, fast food, bakeries | Included | Windows and Mac tills, no time limit | US$10, 25 or 50 a month |
 | **Loyverse** | One small café | Paid add-on | Partial | Free core, add-ons |
 | **Square for Restaurants** | Counters in Square's 8 countries | US$20 to 30 a month per device | Check with Square | Free plan, then Plus and Premium |
 | **SambaPOS** | Venues with IT support | Yes | Local | Licence through resellers |
@@ -56,7 +56,7 @@ Disclosure: we make LoungeOS. We say where another product fits better.
 - **Kitchen and bar screens** included, routed by category.
 - **Takeaway, eat-in and tables** on one till.
 - **Cash, card and mobile money**, split between methods.
-- **Offline** on Windows and Mac for up to 7 days.
+- **Offline** on Windows and Mac, with no time limit.
 - **Stock, expenses and daily reports.**
 
 See [LoungeOS for cafés and fast food](/cafe-pos/) and [pricing](/pricing/).

@@ -5,7 +5,7 @@ title: "Offline POS System: Keep Selling Without Internet | LoungeOS"
 description: "The LoungeOS Windows and Mac apps keep selling without internet: orders, kitchen screens, payments and receipts work on your Wi-Fi and sync later."
 h1: "An offline POS that keeps selling when the internet doesn't"
 label: "Offline POS"
-lead: "Most POS systems treat offline as an emergency mode with tight limits. The LoungeOS Windows and Mac apps keep your business's data on the computer, so the till keeps selling for up to 7 days without internet and syncs when the connection comes back."
+lead: "Most POS systems treat offline as an emergency mode with tight limits. The LoungeOS Windows and Mac apps keep your business's data on the computer, so the till keeps working fully offline for as long as needed and syncs when the connection comes back."
 image: loungeos-pos-menu-grid
 image_alt: "LoungeOS point of sale menu grid that keeps selling without internet"
 card_title: "Offline POS"
@@ -44,13 +44,11 @@ On a Windows or Mac till, everything used during service works offline:
 
 The **web app and the Android app need internet**. For a till that must keep selling through outages, use the Windows or Mac app.
 
-## The 7-day rule and read-only mode
+## No time limit offline
 
-A Windows or Mac till can keep selling without internet for 7 days. After 7 days without syncing, the till becomes **read-only** until it reconnects. A warning shows during the last 2 days, so you have time to connect it.
+A Windows or Mac till keeps working fully offline for as long as needed: a few minutes, a day or several weeks. There is no countdown and no read-only mode because of an outage. Sales, stock, accounts and reports keep working on the till, and everything syncs with the cloud when the connection is back.
 
-Read-only means past orders, reports, printing and exports still work, but you cannot make new sales or edits. As soon as the till reconnects and syncs, it works normally again.
-
-The same read-only mode applies when a subscription ends: LoungeOS becomes read-only, on the web and on your tills, until you renew. Nothing is ever deleted.
+The only time LoungeOS becomes read-only is when a subscription ends: then, on the web and on your tills, you can still see past orders and reports, print and export, until you renew. Nothing is ever deleted.
 
 ## Offline-first vs "offline mode": why the difference matters
 
@@ -66,7 +64,7 @@ These are reasonable designs for markets with reliable internet. In places where
 |---|---|---|
 | Where data lives | Vendor's cloud servers | On your computer, with a copy in the cloud |
 | Internet outage | Limited mode, sync later | Keeps selling, syncs when back online |
-| Time limit offline | Often hours (24 hours on Square) | 7 days, then read-only until it syncs |
+| Time limit offline | Often hours (24 hours on Square) | None: works fully offline for as long as needed |
 | Reports during outage | Delayed until sync | Available on the till |
 | Hardware | Often vendor tablets or terminals | Windows and Mac computers, Android devices, any modern browser |
 | Extra devices | Often charged per device | 2, 5 or 10+ devices included in your plan |
@@ -89,7 +87,7 @@ On a Windows or Mac till, your data is on the computer and in the cloud. LoungeO
 
 ### How long can LoungeOS run without internet?
 
-A Windows or Mac till keeps selling for 7 days without internet. After 7 days without syncing, it becomes read-only until it reconnects, and a warning shows during the last 2 days. Read-only means past orders, reports, printing and exports still work, but you cannot make new sales or edits.
+As long as you need. A Windows or Mac till keeps working fully offline with no time limit: sales, stock, reports and printing all keep running, and it syncs automatically when the connection is back.
 
 ### Do tablets need mobile data to connect?
 

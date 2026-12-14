@@ -20,7 +20,7 @@ alternates:
   fr: /fr/blog/meilleur-logiciel-caisse-supermarche/
 takeaways:
   - "A supermarket needs fast barcode checkout, several tills and cashiers, stock updated by every sale, manager approval for voids, and a till that keeps selling offline."
-  - "**LoungeOS** covers all of these from US$10 a month, on Windows, Mac, Android or any browser. Selling by weight and batch and expiry tracking are coming soon."
+  - "**LoungeOS** covers all of these from US$10 a month, on Windows, Mac, Android or any browser, including selling by weight and batch and expiry tracking."
   - "**Odoo** fits groups that want a full ERP; **uniCenta oPOS** is free and open source for those who can install it; **Loyverse** suits small shops."
 related:
   - /supermarket-pos/
@@ -45,7 +45,7 @@ Disclosure: we make LoungeOS. We say where another product fits better.
 
 | | Best for | Several tills | Offline | Price |
 |---|---|---|---|---|
-| **LoungeOS** | Mini-markets and supermarkets, any country | 2, 5 or 10+ devices by plan | Windows and Mac tills up to 7 days | US$10, 25 or 50 a month |
+| **LoungeOS** | Mini-markets and supermarkets, any country | 2, 5 or 10+ devices by plan | Windows and Mac tills, no time limit | US$10, 25 or 50 a month |
 | **Odoo** | Groups wanting a full ERP | Yes | POS session only | Licence plus integrator |
 | **uniCenta oPOS** | Technical owners | Yes | Local | Free, open source |
 | **Loyverse** | Small shops | Yes | Partial | Free core, add-ons |
@@ -58,7 +58,7 @@ Disclosure: we make LoungeOS. We say where another product fits better.
 - **Manager PIN** for voids, refunds and price changes.
 - **Keeps selling offline** on Windows and Mac.
 
-**Coming soon:** selling by weight with scale barcodes, batches and expiry dates, units and packs, promotions. If you sell a lot of fresh produce by weight today, check that your POS supports scale barcodes.
+**Also included:** selling by weight with the labels your scale prints, batches and expiry dates with the oldest batch sold first, and units and packs (a bottle or the whole crate). **Not included:** automatic promotions.
 
 See [LoungeOS for supermarkets](/supermarket-pos/) and [pricing](/pricing/).
 

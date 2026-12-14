@@ -49,7 +49,7 @@ The Windows and Mac apps keep your business's data on the computer too. When the
 
 That gives you three practical benefits:
 
-- **Service keeps going during an internet outage.** On a Windows or Mac till, ordering, kitchen and bar screens, payments and receipts keep running. After 7 days without syncing, the till becomes read-only until it reconnects, and a warning shows during the last 2 days.
+- **Service keeps going during an internet outage.** On a Windows or Mac till, ordering, kitchen and bar screens, payments and receipts keep running, for as long as the outage lasts, and everything syncs when the connection is back.
 - **You do not buy proprietary hardware.** Use the computers, phones and tablets you already have. LoungeOS works with touch and mouse on any screen size. On phones, a bottom navigation bar with a "More" sheet keeps every screen in reach. Your [plan](/pricing/) sets how many users and devices you can use: 2, 5, or 10 and more.
 - **Your data is kept safe in the cloud.** LoungeOS keeps a cloud copy of all your data and makes a full backup every day. Logos, images and documents you upload are stored securely in the cloud.
 
@@ -110,7 +110,7 @@ LoungeOS keeps a cloud copy of all your data and makes a full backup every day, 
 
 ### Does LoungeOS need internet to work?
 
-It depends on the app. The Windows and Mac apps keep selling without internet and sync automatically when the connection comes back. After 7 days without syncing, the till becomes read-only until it reconnects, and a warning shows during the last 2 days. Read-only means past orders, reports, printing and exports still work, but you cannot make new sales or edits. The web app and the Android app need internet.
+It depends on the app. The Windows and Mac apps keep selling without internet and sync automatically when the connection comes back. There is no time limit: they keep working fully offline for as long as needed. The web app and the Android app need internet.
 
 ### What devices can I use?
 

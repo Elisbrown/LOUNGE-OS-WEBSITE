@@ -21,7 +21,7 @@ alternates:
   en: /blog/wholesale-distribution-pos-software/
 takeaways:
   - "Un grossiste a besoin du crédit client avec paiements partiels, du stock en cartons et colis, de plusieurs dépôts dans une même vue et de la comptabilité."
-  - "**LoungeOS** couvre crédit, stock, dépôts, Mobile Money et comptabilité dès 10 US$ (6 000 FCFA) par mois. Unités et colis sur un même produit, grilles de prix, factures et bons de livraison arrivent bientôt."
+  - "**LoungeOS** couvre crédit, stock, dépôts, Mobile Money et comptabilité dès 10 US$ (6 000 FCFA) par mois, avec unités, packs et cartons sur un même produit."
   - "**Odoo** et **ERPNext** conviennent aux distributeurs qui ont besoin dès aujourd'hui des achats, de la facturation et des livraisons."
 related:
   - /fr/logiciel-gestion-commerce-de-gros/
@@ -45,7 +45,7 @@ Transparence : nous éditons LoungeOS. Nous disons quand un autre produit convie
 
 | | Idéal pour | Crédit client | Factures et bons de livraison | Prix |
 |---|---|---|---|---|
-| **LoungeOS** | Grossistes qui vendent au comptoir et à crédit | Oui, avec paiements partiels | Bientôt | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
+| **LoungeOS** | Grossistes qui vendent au comptoir et à crédit | Oui, avec paiements partiels | Non, reçus imprimés ou PDF | 10, 25 ou 50 US$ par mois (6 000, 15 000 ou 30 000 FCFA) |
 | **Odoo** | ERP complet | Oui | Oui | Licence plus intégrateur |
 | **ERPNext** | Équipes techniques, ERP open source | Oui | Oui | Gratuit en auto-hébergement, ou offres hébergées |
 | **Zoho Inventory** | Stock et commandes seulement | Via factures | Oui | 29 à 249 US$ par mois, sans caisse |
@@ -58,7 +58,7 @@ Transparence : nous éditons LoungeOS. Nous disons quand un autre produit convie
 - **Espèces, Mobile Money et virements**, paiements fractionnés.
 - **Dépenses et comptabilité en partie double** sur Business et Pro.
 
-**Bientôt :** unités et colis sur un même produit (bouteille, pack ou carton), grilles de prix par groupe de clients, devis, factures et bons de livraison.
+**Également inclus :** unités et colis sur un même produit (bouteille, pack ou carton), avec un seul stock. **Non inclus :** grilles de prix par groupe de clients, devis, factures et bons de livraison.
 
 Voir [LoungeOS pour les grossistes](/fr/logiciel-gestion-commerce-de-gros/) et [les tarifs](/fr/tarifs/).
 
