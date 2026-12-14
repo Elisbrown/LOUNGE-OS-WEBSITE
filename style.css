@@ -4976,3 +4976,21 @@ html[data-hv="c"] .page-hero .hero-video { display: none !important; }
   body.has-sticky-cta .setup-help-pill { display: none; }
   body.has-sticky-cta { padding-bottom: 72px; }
 }
+
+/* Phones: fewer floating buttons over the content.
+   The setup help pill repeats the WhatsApp button, so phones only keep
+   WhatsApp (and the sticky bar after the first screen). The country banner
+   moves to the top, under the menu, so it never covers buttons. */
+@media (max-width: 768px) {
+  .setup-help-pill { display: none !important; }
+  .locale-banner {
+    top: 64px; bottom: auto; left: 0.5rem; right: 0.5rem; transform: none;
+    max-width: none; font-size: 0.85rem; padding: 0.6rem 0.6rem 0.6rem 0.9rem;
+  }
+  .wa-float { bottom: 0.9rem; right: 0.9rem; }
+  .btn, .nav-menu a, .link-pills a, .faq summary { min-height: 44px; }
+  .link-pills a { display: inline-flex; align-items: center; }
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .section-title { font-size: clamp(1.5rem, 6.5vw, 2rem); }
+  .content-section, .faq, .pricing, .downloads, .ind-band { padding-left: 1.1rem; padding-right: 1.1rem; }
+}
