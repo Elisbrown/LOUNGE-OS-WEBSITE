@@ -4951,3 +4951,9 @@ html[data-hv="c"] .page-hero .hero-video { display: none !important; }
   html[data-hv="c"] .hero > .hv-only.hv-c { display: block; }
   .hv-why { padding: 2.75rem 1.25rem; }
 }
+.continent-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-top: 2rem; text-align: left; }
+.continent-card { background: var(--bg-primary); border: 1px solid var(--border-color, #e5e7eb); border-radius: 14px; padding: 1.5rem; }
+.continent-card h3 { font-size: 1.15rem; margin-bottom: 0.75rem; }
+.continent-card p { color: var(--text-secondary); line-height: 1.55; }
+.continent-card .link-pills { justify-content: flex-start; margin-top: 0.75rem; }
+.hero-subnote #heroPricingLink { font-weight: 600; }

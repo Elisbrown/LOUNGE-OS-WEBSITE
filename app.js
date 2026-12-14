@@ -895,42 +895,89 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   document.body.appendChild(a);
 })();
 
-// --- Lead tracking ---
-// Sends a Google Analytics event for each step towards a customer: trial and
-// sign-in clicks, app downloads, and contact clicks (email, phone, WhatsApp).
-// Mark them as key events in GA4 (Admin > Events) to see them as conversions.
+// --- Click tracking (every link and button) ---
+// Each click on a link or button sends one Google Analytics event, ui_click,
+// with what was clicked (click_id, link_text, link_url), the kind of click
+// (click_type: trial, demo, contact, download, pricing, language, nav, footer,
+// guide, outbound, internal or button) and where on the page (placement). The
+// same kind is sent to Microsoft Clarity as a custom event (click_<type>).
+// Lead steps also send their own events, as before: start_trial_click,
+// book_demo_click, contact_click, file_download, and generate_lead for a trial,
+// demo or contact click. Mark generate_lead and file_download as key events in
+// GA4 (Admin > Events); start_trial_click is then a detail of generate_lead.
+// Analytics and Clarity only run once the visitor has accepted the cookie
+// banner, which decides what loads.
 (function () {
-  function send(name, params) {
+  function ga(name, params) {
     try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
   }
-  function where(a) {
-    var tracked = a.closest('[data-track]');
-    if (tracked) return tracked.getAttribute('data-track');
-    var box = a.closest('section[id], nav, footer, header');
+  function cl(name) {
+    try { if (typeof window.clarity === 'function') window.clarity('event', name); } catch (e) {}
+  }
+  function where(el) {
+    var tracked = el.closest('[data-track-area]');
+    if (tracked) return tracked.getAttribute('data-track-area');
+    var box = el.closest('section[id], nav, footer, header, aside');
     if (!box) return 'page';
-    return box.id || box.tagName.toLowerCase();
+    return box.id || box.className.split(' ')[0] || box.tagName.toLowerCase();
+  }
+  function kind(el, href) {
+    var t = el.getAttribute('data-track');
+    if (t === 'book_demo') return 'demo';
+    if (/^https:\/\/app\.loungeos\.app/.test(href)) return 'trial';
+    if (/^(mailto:|tel:)|^https:\/\/(wa\.me|api\.whatsapp\.com)/.test(href)) return 'contact';
+    if (/releases\/(latest\/)?download\/|^\/(fr\/telecharger|download)\//.test(href)) return 'download';
+    if (/^\/(fr\/tarifs|pricing)\//.test(href)) return 'pricing';
+    if (el.closest('.lang-switch, .language-selector, [data-lang-option], #langMenu, .lang-menu') || el.hasAttribute('hreflang')) return 'language';
+    if (el.closest('footer')) return 'footer';
+    if (el.closest('nav, .nav-menu, .mobile-menu')) return 'nav';
+    if (/^\/(fr\/)?blog\//.test(href)) return 'guide';
+    if (/^https?:\/\//.test(href) && !/^https?:\/\/(www\.)?loungeos\.app/.test(href)) return 'outbound';
+    if (href) return 'internal';
+    return 'button';
   }
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href]');
-    if (!a) return;
-    var href = a.getAttribute('href') || '';
-    var base = { link_text: (a.textContent || '').trim().slice(0, 60), page_path: location.pathname, placement: where(a) };
-    if (/^https:\/\/app\.loungeos\.app/.test(href)) {
-      send('start_trial_click', base);
-      send('generate_lead', Object.assign({ method: 'trial' }, base));
+    var el = e.target.closest && e.target.closest('a[href], button, [role="button"], summary');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var type = kind(el, href);
+    var base = {
+      click_id: el.id || el.getAttribute('data-track') || '',
+      click_type: type,
+      link_text: (el.textContent || el.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim().slice(0, 80),
+      link_url: href.slice(0, 200),
+      page_path: location.pathname,
+      placement: where(el)
+    };
+    ga('ui_click', base);
+    cl('click_' + type);
+    if (type === 'trial') {
+      ga('start_trial_click', base); cl('start_trial_click');
+      ga('generate_lead', Object.assign({ method: 'trial' }, base));
+    } else if (type === 'demo') {
+      ga('book_demo_click', base); cl('book_demo_click');
+      ga('generate_lead', Object.assign({ method: 'demo' }, base));
+    } else if (type === 'contact') {
+      var method = /^mailto:/.test(href) ? 'email' : /^tel:/.test(href) ? 'phone' : 'whatsapp';
+      ga('contact_click', Object.assign({ method: method }, base)); cl('contact_click');
+      ga('generate_lead', Object.assign({ method: method }, base));
     } else if (/releases\/(latest\/)?download\//.test(href)) {
       var file = href.split('/').pop();
-      send('file_download', Object.assign({ file_name: file, platform: /\.exe$/.test(file) ? 'windows' : /\.dmg$/.test(file) ? 'mac' : /\.apk$/.test(file) ? 'android' : 'other' }, base));
-    } else if (/^mailto:/.test(href)) {
-      send('contact_click', Object.assign({ method: 'email', contact: href.slice(7).split('?')[0] }, base));
-    } else if (/^tel:/.test(href)) {
-      send('contact_click', Object.assign({ method: 'phone' }, base));
-    } else if (/^https:\/\/(wa\.me|api\.whatsapp\.com)/.test(href)) {
-      send('contact_click', Object.assign({ method: 'whatsapp' }, base));
+      ga('file_download', Object.assign({ file_name: file, platform: /\.exe$/.test(file) ? 'windows' : /\.dmg$/.test(file) ? 'mac' : /\.apk$/.test(file) ? 'android' : 'other' }, base));
+      cl('file_download');
     } else if (/^https:\/\/account\.loungeos\.app/.test(href)) {
-      send('account_click', base);
+      ga('account_click', base);
     }
   }, true);
+  // Language changes from the language menu (it calls window.changeLanguage)
+  var change = window.changeLanguage;
+  if (typeof change === 'function') {
+    window.changeLanguage = function (lang) {
+      ga('language_change', { language: lang, page_path: location.pathname });
+      cl('language_change');
+      return change.apply(this, arguments);
+    };
+  }
 })();
 
 // --- Article engagement tracking ---

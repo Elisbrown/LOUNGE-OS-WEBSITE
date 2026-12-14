@@ -51,7 +51,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/style.css?v=b7075f1fd6" />
+    <link rel="stylesheet" href="/style.css?v=8edf580fdb" />
     <link rel="preload" as="image" href="/images/video/launch-poster.webp" imagesrcset="/images/video/launch-poster-800.webp 800w, /images/video/launch-poster.webp 1600w" imagesizes="(max-width: 1100px) 100vw, 1100px" fetchpriority="high" />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -753,11 +753,12 @@
             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
             <polyline points="9 12 11.25 14.25 15 9" />
           </svg>
-          14-Day Free Trial &bull; No Payment Up Front &bull; Sells Offline on Windows &amp; Mac
+          Trusted by 30+ businesses &bull; 14-day free trial &bull; No payment up front
         </a>
 
         <h1 class="hero-title">
-          The POS and business app for every business that sells.
+          <span class="hv-hide-c">The POS and business app for every business that sells.</span>
+          <span class="hv-only hv-c">Keep selling when the internet drops, and see every sale at closing.</span>
         </h1>
 
         <p class="hero-subtitle hv-only hv-b hv-c">
@@ -868,12 +869,11 @@
               <polyline points="12 5 19 12 12 19" />
             </svg>
           </a>
-          <a href="/pricing/" class="btn btn-secondary btn-lg hv-hide-c" id="heroPricingBtn">See pricing</a>
-            <a href="https://wa.me/237689699688?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20LoungeOS." target="_blank" rel="noopener" class="btn btn-secondary btn-lg hv-only hv-c" id="heroWhatsappBtn">Ask us on WhatsApp</a>
+          <a href="https://wa.me/237689699688?text=Hello%2C%20I%20would%20like%20to%20book%20a%20one-on-one%20LoungeOS%20demo." target="_blank" rel="noopener" class="btn btn-secondary btn-lg" id="heroBookBtn" data-track="book_demo">Book a one-on-one</a>
         </div>
 
         <p class="hero-subnote">
-          Plans from US$10 (6,000 FCFA) a month after the free trial.
+          <a href="/pricing/" id="heroPricingLink">Plans from US$10 (6,000 FCFA) a month</a> after the free trial.
           <a href="/download/" id="heroDownloadLink">Download for Windows, Mac or Android</a>
           <br />
           Need help installing or setting up LoungeOS for your business? Message or call us on
@@ -1514,24 +1514,38 @@
       <!-- ============================================================
      8.5. COUNTRIES
      ============================================================ -->
-      <section class="hv-hide-b hv-hide-c content-section" id="countries" aria-label="LoungeOS in your country" style="background: var(--bg-secondary); padding: 5rem 1.5rem">
+      <section class="hv-hide-b content-section" id="countries" aria-labelledby="countries-title" style="background: var(--bg-secondary); padding: 5rem 1.5rem">
         <div class="container">
-          <p class="section-label">Built in Cameroon, used across Africa</p>
-          <h2 class="section-title">Set up for your country</h2>
+          <p class="section-label">Made in Cameroon, used across Africa and beyond</p>
+          <h2 class="section-title" id="countries-title">Works in your country and for your business</h2>
           <p class="section-subtitle">
-            Your own currency and taxes, mobile money as a payment method, and
-            English or French, with a page for each market.
+            Any business that sells, in almost any country: set your own currency, taxes and payment
+            methods, including mobile money, and work in English or French.
           </p>
-          <div class="link-pills">
-            <a href="/cameroon/">Cameroon</a>
-            <a href="/fr/cameroun/">Cameroun (FR)</a>
-            <a href="/fr/cote-divoire/">Côte d'Ivoire</a>
-            <a href="/fr/senegal/">Sénégal</a>
-            <a href="/nigeria/">Nigeria</a>
-            <a href="/ghana/">Ghana</a>
-            <a href="/south-africa/">South Africa</a>
-            <a href="/africa/">All of Africa</a>
-            <a href="/fr/">Version française</a>
+          <div class="continent-grid">
+            <div class="continent-card">
+              <h3><a href="/africa/">All of Africa</a></h3>
+              <p class="link-pills">
+                <a href="/blog/pos-software-central-africa-cemac/">Central Africa</a>
+                <a href="/blog/pos-software-west-africa/">West Africa</a>
+                <a href="/blog/pos-software-east-africa/">East Africa</a>
+                <a href="/south-africa/">Southern Africa</a>
+              </p>
+              <p class="link-pills">
+                <a href="/cameroon/">Cameroon</a>
+                <a href="/nigeria/">Nigeria</a>
+                <a href="/ghana/">Ghana</a>
+                <a href="/fr/cote-divoire/" hreflang="fr">Côte d'Ivoire</a>
+                <a href="/fr/senegal/" hreflang="fr">Sénégal</a>
+                <a href="/blog/best-pos-software-kenya/">Kenya</a>
+                <a href="/south-africa/">South Africa</a>
+              </p>
+            </div>
+            <div class="continent-card">
+              <h3>Europe, the Americas and Asia</h3>
+              <p>LoungeOS runs in the browser and on Windows, Mac and Android anywhere. Pick your currency and taxes when you set up, and start selling the same day.</p>
+              <p class="link-pills"><a href="/pricing/">Prices in US dollars</a><a href="/fr/" hreflang="fr">Version française</a></p>
+            </div>
           </div>
         </div>
       </section>
@@ -1868,6 +1882,6 @@
       }
     </script>
     <script defer type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-    <script defer src="/app.js?v=df0ec7b025"></script>
+    <script defer src="/app.js?v=245db3a599"></script>
   </body>
 </html>

@@ -1729,8 +1729,8 @@ def head_html(page, graph):
   </head>"""
 
 
-HV_WA_FR = ('\n          <a href="https://wa.me/237689699688?text=Bonjour%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20LoungeOS."'
-            ' target="_blank" rel="noopener" class="btn btn-secondary btn-lg hv-only hv-c" id="heroWhatsappBtn">Nous écrire sur WhatsApp</a>')
+HV_BOOK_FR = ('<a href="https://wa.me/237689699688?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20d%C3%A9mo%20LoungeOS%20en%20t%C3%AAte-%C3%A0-t%C3%AAte."'
+              ' target="_blank" rel="noopener" class="btn btn-secondary btn-lg" id="heroBookBtn" data-track="book_demo">Réserver une démo en tête-à-tête</a>')
 
 
 def hero_html(page, crumbs, minutes=None):
@@ -1767,9 +1767,9 @@ def hero_html(page, crumbs, minutes=None):
         sec_label, sec_url = page.get("hero_secondary") or (t["see_pricing"], "/fr/tarifs/" if lang == "fr" else "/pricing/")
         actions = f"""<div class="hero-actions">
           <a href="{SIGNUP}" class="btn btn-primary btn-lg">{t['start_trial']} {ARROW}</a>
-          <a href="{sec_url}" class="btn btn-secondary btn-lg{' hv-hide-c' if page['type'] == 'home-fr' else ''}">{sec_label}</a>{HV_WA_FR if page['type'] == 'home-fr' else ''}
+          {HV_BOOK_FR if page['type'] == 'home-fr' else f'<a href="{sec_url}" class="btn btn-secondary btn-lg">{sec_label}</a>'}
         </div>
-        <p class="trust-line">{t['trust']}</p>
+        <p class="trust-line">{page.get('trust') or t['trust']}</p>
         <p class="help-line">{t['setup_help']} {SUPPORT_LINK_FR if lang == 'fr' else SUPPORT_LINK}</p>""" if not page.get("no_hero_cta") else ""
         media = ""
         if page.get("video"):
@@ -1779,7 +1779,7 @@ def hero_html(page, crumbs, minutes=None):
     return f"""      <header class="page-hero">
         {bc}
         {label}
-        <h1>{page['h1']}</h1>
+        <h1>{(f'<span class="hv-hide-c">{page["h1"]}</span><span class="hv-only hv-c">{page["h1_c"]}</span>') if page.get('h1_c') else page['h1']}</h1>
         {lead}
         {meta}
         {actions}

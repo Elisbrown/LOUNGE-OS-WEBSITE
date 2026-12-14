@@ -5,6 +5,8 @@ lang: fr
 title: "LoungeOS : logiciel de caisse et gestion pour tous les commerces"
 description: "Caisse et gestion pour restaurants, bars, hôtels, boutiques et supermarchés : stocks, dépenses, comptabilité, Mobile Money. Web, Windows, Mac et Android."
 h1: "Le logiciel de caisse et de gestion pour tous les commerces"
+h1_c: "Continuez à vendre quand internet coupe, et voyez chaque vente à la fermeture."
+trust: "Plus de 30 commerces nous font confiance · Essai gratuit de 14 jours · Sans paiement à l'avance"
 label: "LoungeOS · Logiciel de caisse et de gestion"
 lead: "Restaurants, bars, lounges, cafés, boîtes de nuit, hôtels, boutiques et supermarchés : encaissez, envoyez les commandes en cuisine et au bar, suivez vos stocks et vos dépenses, et tenez vos comptes. Dans le navigateur ou avec les applications Windows, Mac et Android ; sur Windows et Mac, la vente continue même sans internet."
 lead_short: "Encaissez, suivez vos stocks et vos dépenses, et tenez vos comptes. Dans le navigateur ou sur Windows, Mac et Android, et la caisse continue de vendre sur ordinateur quand internet coupe."
@@ -96,14 +98,15 @@ Toutes les applications et les liens de téléchargement sont sur la page [Tél�
 
 Vous payez par Mobile Money (MTN, Orange), carte ou PayPal sur [account.loungeos.app](https://account.loungeos.app), où vous gérez aussi votre formule et vos factures. Voir tous les [tarifs](/fr/tarifs/).
 
-<div class="hv-hide-b hv-hide-c" markdown="1">
+<div class="hv-hide-b" markdown="1">
 
 ## LoungeOS dans votre pays
 
-- [Cameroun](/fr/cameroun/) : FCFA, MTN MoMo, Orange Money, TVA 19,25 %
-- [Côte d'Ivoire](/fr/cote-divoire/) : maquis, restaurants, lounges et commerces d'Abidjan
-- [Sénégal](/fr/senegal/) : restaurants, dibiteries et commerces de Dakar
-- [Afrique francophone](/fr/afrique/) : tous les pays de la zone FCFA et au-delà
+Presque tous les commerces qui vendent, dans presque tous les pays : choisissez votre devise, vos taxes et vos moyens de paiement, Mobile Money compris, en français ou en anglais.
+
+- **[Toute l'Afrique](/fr/afrique/)** : [Afrique centrale (CEMAC)](/fr/blog/logiciel-caisse-afrique-centrale-cemac/), [Afrique de l'Ouest](/fr/blog/logiciel-caisse-afrique-de-l-ouest/), [Afrique de l'Est](/fr/blog/logiciel-caisse-afrique-de-l-est/)
+- **Pays** : [Cameroun](/fr/cameroun/), [Côte d'Ivoire](/fr/cote-divoire/), [Sénégal](/fr/senegal/), [Nigeria](/fr/blog/meilleur-logiciel-caisse-nigeria/), [Ghana](/fr/blog/meilleur-logiciel-caisse-ghana/), [Kenya](/fr/blog/meilleur-logiciel-caisse-kenya/), [Centrafrique](/fr/blog/meilleur-logiciel-caisse-centrafrique/)
+- **Europe, Amériques et Asie** : LoungeOS fonctionne dans le navigateur et sur Windows, Mac et Android partout. Choisissez votre devise et vos taxes à l'installation.
 
 </div>
 
