@@ -1739,6 +1739,7 @@ def head_html(page, graph):
   </head>"""
 
 
+HOME_FR_DL = '<p class="help-line"><a href="/fr/telecharger/" id="heroDownloadLink">Télécharger pour Windows, Mac ou Android</a></p>'
 HV_BOOK_FR = ('<a href="https://wa.me/237689699688?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20d%C3%A9mo%20gratuite%20de%20LoungeOS."'
               ' target="_blank" rel="noopener" class="btn btn-secondary btn-lg" id="heroBookBtn" data-track="book_demo">Réserver une démo gratuite</a>')
 
@@ -1780,7 +1781,7 @@ def hero_html(page, crumbs, minutes=None):
           {HV_BOOK_FR if page['type'] == 'home-fr' else f'<a href="{sec_url}" class="btn btn-secondary btn-lg">{sec_label}</a>'}
         </div>
         <p class="trust-line">{page.get('trust') or t['trust']}</p>
-        <p class="help-line">{t['setup_help']} {SUPPORT_LINK_FR if lang == 'fr' else SUPPORT_LINK}</p>""" if not page.get("no_hero_cta") else ""
+        {HOME_FR_DL if page['type'] == 'home-fr' else f'<p class="help-line">{t["setup_help"]} {SUPPORT_LINK_FR if lang == "fr" else SUPPORT_LINK}</p>'}""" if not page.get("no_hero_cta") else ""
         media = ""
         if page.get("video"):
             media = video_html(lang)

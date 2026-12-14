@@ -4,12 +4,11 @@ type: home-fr
 lang: fr
 title: "LoungeOS : logiciel de caisse et gestion pour tous les commerces"
 description: "Caisse et gestion pour restaurants, bars, hôtels, boutiques et supermarchés : stocks, dépenses, comptabilité, Mobile Money. Web, Windows, Mac et Android."
-h1: "Le logiciel de caisse et de gestion pour tous les commerces"
-h1_c: "Continuez à vendre quand internet coupe, et voyez chaque vente à la fermeture."
-trust: "Plus de 30 commerces nous font confiance · Essai gratuit de 14 jours · Sans paiement à l'avance"
+h1: "Logiciel de caisse et de gestion pour restaurants, bars, hôtels et boutiques"
+h1_c: "La caisse qui continue de vendre quand internet coupe."
+trust: "Plus de 30 commerces nous font confiance · Essai gratuit de 14 jours"
 label: "LoungeOS · Logiciel de caisse et de gestion"
-lead: "Restaurants, bars, lounges, cafés, boîtes de nuit, hôtels, boutiques et supermarchés : encaissez, envoyez les commandes en cuisine et au bar, suivez vos stocks et vos dépenses, et tenez vos comptes. Dans le navigateur ou avec les applications Windows, Mac et Android ; sur Windows et Mac, la vente continue même sans internet."
-lead_short: "Encaissez, suivez vos stocks et vos dépenses, et tenez vos comptes. Dans le navigateur ou sur Windows, Mac et Android, et la caisse continue de vendre sur ordinateur quand internet coupe."
+lead: "Encaissez, suivez vos stocks et vos dépenses, et tenez vos comptes dans une seule application. Web, Windows, Mac et Android, et hors ligne sur ordinateur."
 image: loungeos-tableau-de-bord-francais
 video: true
 image_alt: "Tableau de bord LoungeOS en français avec chiffre d'affaires en FCFA, commandes et tables actives"
@@ -22,7 +21,7 @@ related:
   - /fr/blog/logiciel-caisse-restaurant-afrique/
 ---
 
-**LoungeOS** est un logiciel de caisse (point de vente) et de gestion pour tous les commerces qui vendent : restaurants, snack-bars, bars, lounges, boîtes de nuit, maquis, fast-foods, hôtels, boutiques, supermarchés et bien d'autres. Vous l'utilisez dans n'importe quel navigateur récent sur [app.loungeos.app](https://app.loungeos.app/login), ou avec les applications Windows, Mac et Android. Un seul compte LoungeOS suffit partout.
+**LoungeOS** est un logiciel de caisse et de gestion pour tous les commerces qui vendent, partout dans le monde. Un seul compte suffit, dans le navigateur sur [app.loungeos.app](https://app.loungeos.app/login) ou dans les applications.
 
 <div class="hv-hide-b" markdown="1">
 

@@ -997,10 +997,10 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   var bar = document.createElement('div');
   bar.className = 'sticky-cta';
   bar.setAttribute('data-track-area', 'sticky_bar');
-  bar.setAttribute('aria-label', fr ? 'Essai gratuit et WhatsApp' : 'Free trial and WhatsApp');
+  bar.setAttribute('aria-label', fr ? 'Essai gratuit et démo' : 'Free trial and demo');
   bar.innerHTML = '<a class="btn btn-primary" id="stickyTrialBtn" href="https://app.loungeos.app/login">' + (fr ? 'Essai gratuit' : 'Start free trial') + '</a>'
-    + '<a class="btn btn-secondary" id="stickyWhatsappBtn" target="_blank" rel="noopener" href="https://wa.me/237689699688?text='
-    + encodeURIComponent(fr ? 'Bonjour, je souhaite en savoir plus sur LoungeOS.' : 'Hello, I would like to know more about LoungeOS.') + '">WhatsApp</a>';
+    + '<a class="btn btn-secondary" id="stickyDemoBtn" data-track="book_demo" target="_blank" rel="noopener" href="https://wa.me/237689699688?text='
+    + encodeURIComponent(fr ? 'Bonjour, je souhaite réserver une démo gratuite de LoungeOS.' : 'Hello, I would like to book a free LoungeOS demo.') + '">' + (fr ? 'Démo gratuite' : 'Free demo') + '</a>';
   document.body.appendChild(bar);
   var shown = false;
   function check() {

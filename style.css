@@ -4994,3 +4994,9 @@ html[data-hv="c"] .page-hero .hero-video { display: none !important; }
   .section-title { font-size: clamp(1.5rem, 6.5vw, 2rem); }
   .content-section, .faq, .pricing, .downloads, .ind-band { padding-left: 1.1rem; padding-right: 1.1rem; }
 }
+
+/* Hero kept short: on phones the chips go, so title, line, buttons fit the first screen */
+@media (max-width: 768px) {
+  .hero > .hero-benefits { display: none; }
+  .hero > .hero-subnote { margin-bottom: 0.5rem; }
+}
