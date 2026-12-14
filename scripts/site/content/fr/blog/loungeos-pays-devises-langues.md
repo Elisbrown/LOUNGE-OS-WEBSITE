@@ -47,6 +47,8 @@ Cette page est écrite par l'équipe LoungeOS de Sigalix, au Cameroun. Elle rép
 | Essai gratuit ? | 14 jours avec les fonctions Business, sans paiement |
 | Pour quels commerces ? | Restaurants, bars, lounges, boîtes de nuit, snacks et fast-foods, hôtels, boutiques, supermarchés, pharmacies, quincailleries et grossistes |
 
+[[figure:photo-g8|Trois femmes d'affaires discutent autour d'un ordinateur portable|Photo : <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les pays, continent par continent
 
 ### Afrique

@@ -43,6 +43,8 @@ Disclosure: we make LoungeOS, in Cameroon. LoungeOS does not connect to any East
 
 Rates and rules change with finance acts. Confirm with your tax adviser before setting anything in a till.
 
+[[figure:photo-g9|A confident businesswoman in a blue shirt and headscarf|Photo: <a href="https://unsplash.com/@raystudiosgh" rel="noopener">Raymond Owusu-Afriyie</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Fiscal rules: check these before anything else
 
 ### Kenya: eTIMS

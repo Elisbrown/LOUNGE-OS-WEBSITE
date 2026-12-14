@@ -44,6 +44,8 @@ Transparence : nous faisons LoungeOS. Nous parlons aussi plus bas des plateforme
 - **Le noir, le bruit et le turn-over** : nouveaux serveurs, musique forte, peu de temps pour vérifier.
 - **Un réseau saturé** : une salle pleine sature le réseau mobile et l'internet du club.
 
+[[figure:photo-nightclub|Une foule danse lors d'une soirée animée en boîte de nuit|Photo : <a href="https://unsplash.com/@jpics626" rel="noopener">Jared Pizarro</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les modules dont une boîte a besoin
 
 ### 1. Des commandes de boissons à fort débit

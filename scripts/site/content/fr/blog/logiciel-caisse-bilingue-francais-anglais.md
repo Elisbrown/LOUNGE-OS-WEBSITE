@@ -44,6 +44,8 @@ Transparence : nous faisons LoungeOS, conçu au Cameroun en français et en angl
 - **Les propriétaires à distance.** Une boutique à Bafoussam tenue par un parent, avec un propriétaire qui lit les rapports depuis Lagos, Paris ou Houston.
 - **Les entreprises à plusieurs sites**, un dans le Nord-Ouest et un autre dans le Littoral par exemple.
 
+[[figure:photo-g8|Trois femmes d'affaires discutent autour d'un ordinateur portable|Photo : <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La liste de contrôle
 
 | À vérifier | Pourquoi | La question à poser |

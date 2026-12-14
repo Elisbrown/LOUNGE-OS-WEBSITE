@@ -50,6 +50,8 @@ La data mobile est une vraie ligne de dépense pour un petit commerce tchadien. 
 
 Demandez à chaque éditeur ce qui marche vraiment sans internet : nouvelles commandes, bons cuisine, encaissements, remboursements, annulations validées par le gérant, niveaux de stock, rapport de fin de journée. Beaucoup ne gardent que la vente et bloquent le reste.
 
+[[figure:photo-g4|Une vendeuse range ses tomates et piments sur son étal dans un marché animé|Photo : <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qu'il faut aussi à un commerce tchadien
 
 1. **Airtel Money et Moov Money**, comme deux moyens de paiement séparés, avec la référence de transaction saisie en caisse pour pointer chaque paiement sur le relevé marchand.

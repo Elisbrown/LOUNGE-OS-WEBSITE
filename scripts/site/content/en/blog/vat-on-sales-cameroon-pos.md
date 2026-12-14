@@ -44,6 +44,8 @@ The DGI's own [VAT fact sheet](https://impots.cm/sites/default/files/documents/F
 
 The same fact sheet gives a zero rate (0%) for exports. The 2026 finance law also introduced a reduced 10% rate for some social-housing operations, which does not concern shops, bars or restaurants.
 
+[[figure:photo-g8|Three businesswomen discussing work around a laptop|Photo: <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Who has to charge VAT?
 
 According to the DGI fact sheet and international tax summaries, VAT applies to businesses under the real regime with an annual turnover of **50 million FCFA or more**. Smaller businesses are generally taxed under other regimes and do not add VAT to their prices.

@@ -47,6 +47,8 @@ La [fiche TVA de la DGI](https://impots.cm/sites/default/files/documents/FICHE%2
 
 La même fiche prévoit un taux zéro pour les exportations. La loi de finances 2026 a aussi créé un taux réduit de 10 % pour certaines opérations de logement social, qui ne concerne ni les boutiques, ni les bars, ni les restaurants.
 
+[[figure:photo-g8|Trois femmes d'affaires discutent autour d'un ordinateur portable|Photo : <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Qui doit facturer la TVA ?
 
 Selon la fiche de la DGI et les synthèses fiscales internationales, la TVA s'applique aux entreprises du régime du réel dont le chiffre d'affaires annuel est **égal ou supérieur à 50 millions de FCFA**. Les plus petites relèvent en général d'autres régimes et n'ajoutent pas de TVA à leurs prix.

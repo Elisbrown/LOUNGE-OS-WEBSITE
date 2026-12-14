@@ -42,6 +42,8 @@ Transparence : nous faisons LoungeOS, à Yaoundé. Nous présentons les alternat
 - **Un courant instable** hors des centres-villes, et un internet qui tombe avec lui.
 - **Les espèces et le Mobile Money** avant la carte bancaire.
 
+[[figure:photo-g1|Une commerçante souriante derrière le comptoir de sa petite épicerie|Photo : <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Pays par pays
 
 | Pays | Villes | Portefeuilles à enregistrer | TVA normale (à vérifier) | Notre guide |

@@ -46,6 +46,8 @@ Transparence : nous faisons LoungeOS, qui inclut la comptabilité dans ses formu
 6. **Exporter** pour le comptable, en PDF et en tableur.
 7. **Fonctionner en FCFA**, en français et en anglais, sur le matériel que vous avez.
 
+[[figure:photo-g8|Trois femmes d'affaires discutent autour d'un ordinateur portable|Photo : <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qui reste au comptable
 
 Le logiciel tient les comptes ; votre comptable ou votre cabinet s'occupe de :

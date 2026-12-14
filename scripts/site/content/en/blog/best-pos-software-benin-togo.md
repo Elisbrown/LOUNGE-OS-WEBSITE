@@ -41,6 +41,8 @@ The top search results for "logiciel de caisse Cotonou" or "Lomé" are mostly ag
 4. **Credit customers.** Shops and buvettes sell on credit to regulars; the notebook gets lost or disputed.
 5. **French interface, CFA prices, no commission.**
 
+[[figure:photo-g4|A trader arranging tomatoes and peppers at her stall in a busy open-air market|Photo: <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The shortlist at a glance
 
 | | Through cuts | MoMo / Moov / Mixx / Flooz | Normalised invoices | Best for |

@@ -40,6 +40,8 @@ Disclosure: we make LoungeOS, and our team works in Yaoundé. For the full compa
 - **Two languages.** Staff and customers from every region, so screens and receipts in French and English.
 - **Power and internet.** Cuts are less frequent in some neighbourhoods than others, but nobody can afford a till that stops when they happen.
 
+[[figure:photo-g2|A smiling shop owner standing with arms crossed in front of his store|Photo: <a href="https://unsplash.com/@olarewajub" rel="noopener">Blessing Olarewaju</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Business by business
 
 | Yaoundé business | Typical areas | What it needs | In LoungeOS |

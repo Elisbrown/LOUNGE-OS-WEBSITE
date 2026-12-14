@@ -45,6 +45,8 @@ En cherchant « logiciel de caisse Abidjan », on trouve surtout des agences qui
 5. **Le français partout**, sur les écrans, les reçus et les rapports.
 6. **Un prix clair.** Sans commission sur les ventes et sans matériel imposé.
 
+[[figure:photo-g2|Un commerçant souriant, bras croisés, devant son magasin|Photo : <a href="https://unsplash.com/@olarewajub" rel="noopener">Blessing Olarewaju</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La sélection en un coup d'œil
 
 | | Pendant les coupures | Wave / OM / MTN / Moov | Stock au casier | FNE | Idéal pour |

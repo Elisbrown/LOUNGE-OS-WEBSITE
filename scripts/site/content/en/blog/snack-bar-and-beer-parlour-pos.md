@@ -45,6 +45,8 @@ Disclosure: we make LoungeOS, a POS developed in Cameroon by Sigalix. This guide
 | Night shift | The owner leaves at 10 p.m.; the cash box is short at 2 a.m. | One account per person, activity log, cash counted per shift |
 | Credit notebook | Regulars drink now and pay at the end of the month | Customer tabs with balances and dates |
 
+[[figure:photo-beerbar|Friends cheering with beers at an outdoor bar|Photo: <a href="https://unsplash.com/@chriscreations__" rel="noopener">Christian Agbede</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Bottles, crates and packs
 
 Beer in Cameroon is delivered by the **crate** (usually 12 large bottles) and sold by the **bottle**. Some customers and off-licence buyers take a whole crate. In LoungeOS, create the beer once, for example "Lager 65 cl", and turn on **Units and packs** to add a pack called "Crate of 12" with its own price and barcode. The till asks *one bottle or a crate*, and selling a crate takes 12 bottles from the same stock count. The count never disagrees between the bottle and the crate.

@@ -42,6 +42,8 @@ Most "best POS" rankings you find for Kinshasa are either directory pages listin
 5. **Tax compliance.** Since the generalisation of the facture normalisée, VAT-registered businesses need invoices issued through a DGI-approved device or platform.
 6. **Cost you can predict.** A monthly price in US$, with no percentage on sales.
 
+[[figure:photo-g1|A shop owner smiling behind the counter of her small grocery shop|Photo: <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The shortlist at a glance
 
 | | Through cuts | M-Pesa / Orange / Airtel | Currency handling | Best for |

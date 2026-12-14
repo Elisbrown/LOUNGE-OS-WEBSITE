@@ -42,6 +42,8 @@ Cet article s'adresse aux lecteurs francophones qui ouvrent ou gèrent un commer
 
 C'est le rôle du **logiciel de caisse** : prendre les commandes, les envoyer en cuisine et au bar, suivre le stock, contrôler remises et annulations, produire les rapports. Vous gardez votre terminal et ses frais ; le logiciel note par quel moyen chaque addition a été réglée : terminal, virement ou espèces.
 
+[[figure:photo-team|Une équipe d'entreprise en réunion autour d'une table|Photo : <a href="https://unsplash.com/@ninthgrid_" rel="noopener">Ninthgrid</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qui compte au Nigeria
 
 1. **Le courant et internet.** Coupures du réseau, groupes électrogènes qui consomment du gasoil, fournisseurs internet qui lâchent à 21 h. La caisse doit vendre, imprimer et envoyer les bons cuisine sans internet.

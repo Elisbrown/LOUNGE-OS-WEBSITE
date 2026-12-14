@@ -43,6 +43,8 @@ Les classements en ligne sont écrits pour la France et ne disent rien de Librev
 5. **Le contrôle du personnel.** Annulations, tournées offertes, remises et remboursements validés par le gérant et notés dans un journal. Dans un bar, c'est là que part l'argent.
 6. **Le stock.** Casiers de Régab, bouteilles d'alcool, ingrédients de cuisine, articles de boutique avec code-barres.
 
+[[figure:photo-g2|Un commerçant souriant, bras croisés, devant son magasin|Photo : <a href="https://unsplash.com/@olarewajub" rel="noopener">Blessing Olarewaju</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La sélection en un coup d'œil
 
 | | Pendant les coupures | Airtel / Moov Money | Prix | Français | Idéal pour |

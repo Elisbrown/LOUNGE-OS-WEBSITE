@@ -40,6 +40,8 @@ Disclosure: we make LoungeOS. We include the other options Ghanaian owners ask a
 5. **Cedi or dollar billing.** Know what a full year costs, add-ons included, and how you will pay for it.
 6. **Support.** Someone who answers quickly when a printer stops at 8 pm on a Saturday.
 
+[[figure:photo-event|A festival crowd celebrating with drums in the street|Photo: <a href="https://unsplash.com/@ozzzyphotos" rel="noopener">Oswald Elsaboath</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The options compared
 
 | | Sells through dumsor | MoMo with IDs | VAT and levies as lines | Pricing | Best for |

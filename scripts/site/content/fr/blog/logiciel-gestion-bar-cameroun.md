@@ -47,6 +47,8 @@ Demandez à un gérant de snack-bar ou de cabaret à Douala ou à Bafoussam, la 
 
 Le logiciel n'empêche pas les gens d'essayer. Il rend chaque cas visible, avec un nom et une heure.
 
+[[figure:photo-bartender|Une barmaid sert une boisson derrière le bar le soir|Photo : <a href="https://unsplash.com/@alejandrosoti" rel="noopener">Alejandro Sotillet</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce que doit faire un logiciel de gestion de bar
 
 ### 1. Compter casiers et bouteilles comme vous vendez

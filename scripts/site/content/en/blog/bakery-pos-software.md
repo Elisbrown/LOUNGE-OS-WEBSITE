@@ -39,6 +39,8 @@ Disclosure: we make LoungeOS, a POS developed in Cameroon by Sigalix. Below we e
 - **Special orders.** Wedding and birthday cakes are ordered days in advance, often with a deposit, a name to write on the cake and a pickup time.
 - **Mixed shelves.** Many bakeries also resell yoghurt, juice, soft drinks and packaged biscuits, which have barcodes and expiry dates.
 
+[[figure:photo-bakery|Bakers preparing pastries behind the counter of a busy bakery|Photo: <a href="https://unsplash.com/@rawkkim" rel="noopener">rawkkim</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Bakery POS features checklist
 
 | Need | What to look for | LoungeOS |

@@ -42,6 +42,8 @@ Most search results for "logiciel de caisse Dakar" are agency articles with pric
 5. **Hotels and tourism.** On the Petite Côte and in Saint-Louis, hotels need rooms and bookings tied to the restaurant and bar.
 6. **French, and a clear price.** French screens and receipts, and a monthly price without a percentage on sales.
 
+[[figure:photo-g10|A street vendor roasting plantains on a busy market street|Photo: <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The shortlist at a glance
 
 | | Through cuts | Wave / OM / Mixx | Stock | Hotels | Best for |

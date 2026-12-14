@@ -41,6 +41,8 @@ Most independent pharmacies and drugstores (officines, pharmacies de quartier, p
 
 Agencies that build custom software for pharmacies in Douala and Yaoundé often quote budgets in the millions of FCFA. An off-the-shelf tool that does the essentials costs far less, as long as it handles the things below.
 
+[[figure:photo-pharmacy|A pharmacist explaining a prescription to a customer at the counter|Photo: <a href="https://unsplash.com/@nci" rel="noopener">National Cancer Institute</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What pharmacy software must do
 
 ### Batches and expiry dates

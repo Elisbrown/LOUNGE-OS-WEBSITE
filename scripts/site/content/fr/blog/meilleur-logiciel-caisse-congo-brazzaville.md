@@ -54,6 +54,8 @@ Des prix en FCFA sans centimes. Le taux normal de TVA est de 18 %, et un centime
 
 Un bar perd de l'argent par les tournées offertes et les commandes annulées ; une boutique par le stock qui disparaît ; un grossiste par le crédit jamais recouvré. Il faut des rôles, la validation du gérant et un journal, le stock à la bouteille et au casier, et le solde de chaque client.
 
+[[figure:photo-g8|Trois femmes d'affaires discutent autour d'un ordinateur portable|Photo : <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les solutions comparées
 
 | | Pendant les coupures | MTN MoMo / Airtel Money | Prix | Idéal pour |

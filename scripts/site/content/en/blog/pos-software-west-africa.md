@@ -45,6 +45,8 @@ Disclosure: we make LoungeOS. We are a Cameroonian company, and we describe othe
 
 Tax rates change with finance laws. Confirm the rate that applies to you with your adviser before setting it in any till.
 
+[[figure:photo-g10|A street vendor roasting plantains on a busy market street|Photo: <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The UEMOA zone (XOF)
 
 Côte d'Ivoire, Senegal, Benin, Togo, Burkina Faso, Mali, Niger and Guinea-Bissau share the West African CFA franc (XOF), at the same parity as the Central African XAF. In LoungeOS you add XOF as a custom currency with "FCFA" after the amount, and set your VAT rate as the default.

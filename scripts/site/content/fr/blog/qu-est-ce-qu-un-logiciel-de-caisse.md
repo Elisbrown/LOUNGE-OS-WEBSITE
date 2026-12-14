@@ -51,6 +51,8 @@ Transparence : nous faisons LoungeOS, un logiciel de caisse fait au Cameroun. No
 
 Le logiciel est l'élément qui compte. Le matériel, lui, est devenu ordinaire : la plupart des logiciels modernes tournent sur un portable ou une tablette que vous avez déjà.
 
+[[figure:photo-till|La main d'une caissière sur une caisse à écran tactile au comptoir|Photo : <a href="https://unsplash.com/@simonkadula" rel="noopener">Simon Kadula</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce que fait un logiciel de caisse au quotidien
 
 1. **Prend la commande ou la vente** : toucher l'article à l'écran, scanner le code-barres, ou choisir la table au restaurant.

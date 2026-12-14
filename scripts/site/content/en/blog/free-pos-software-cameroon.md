@@ -41,6 +41,8 @@ Disclosure: we make LoungeOS. We are not free after the trial, and we say so. Be
 | **Notebook and cash box** | Almost everything | Missing cash and stock you never see | Yes | Kiosks with one person |
 | **LoungeOS trial** | 14 days with Business features, no payment up front | From 6,000 FCFA a month after | Yes, fully on Windows and Mac | Bars, restaurants, shops, hotels |
 
+[[figure:photo-g5|Young people working together on laptops in a busy office|Photo: <a href="https://unsplash.com/@disruptxn" rel="noopener">X</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## 1. Loyverse: free to start, paid to grow
 
 [Loyverse](https://loyverse.com/pricing) is the free POS most Cameroonian owners find first. Its free plan is generous: point of sale on a phone or tablet, essential inventory, sales analytics for the last 31 days, a loyalty program, a customer display and a kitchen display.

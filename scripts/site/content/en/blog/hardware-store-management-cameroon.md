@@ -42,6 +42,8 @@ Walk into any quincaillerie at Mboppi, Akwa, Mokolo or Mvog-Mbi and you see the 
 - **Prices in the owner's head.** When the owner travels, the seller guesses and the margin leaves.
 - **Stock in the yard.** Cement, sand and rods are heavy, bulky and easy to lose a few units at a time.
 
+[[figure:photo-hardware|A tradesman in a hard hat working with tools on an electrical panel|Photo: <a href="https://unsplash.com/@emmages" rel="noopener">Emmanuel Ikwuegbu</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What the software must do
 
 ### Find any item in seconds

@@ -43,6 +43,8 @@ Transparence : nous faisons LoungeOS, au Cameroun. Pour le comparatif complet de
 - **Le crédit sans le cahier.** Habitués, maçons et revendeurs achètent à crédit. Le solde doit être dans le système, pas dans un cahier qui disparaît.
 - **Le français et l'anglais.** Des employés de toutes les régions, des reçus et rapports dans les deux langues.
 
+[[figure:photo-g3|Une rue animée d'une ville africaine, avec circulation et commerçants au bord de la route|Photo : <a href="https://unsplash.com/@fahd_" rel="noopener">Fahd Aminu</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Commerce par commerce
 
 | Commerce à Douala | Quartiers typiques | À vérifier | Réponse LoungeOS |

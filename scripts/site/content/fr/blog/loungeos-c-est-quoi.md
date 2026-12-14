@@ -50,6 +50,8 @@ Cette page est écrite par l'équipe LoungeOS. Elle s'en tient aux faits que vou
 | **Essai gratuit** | 14 jours avec les fonctions Business, sans paiement |
 | **Contact** | support@loungeos.app, info@sigalix.com, WhatsApp +237 689 699 688 |
 
+[[figure:photo-g1|Une commerçante souriante derrière le comptoir de sa petite épicerie|Photo : <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Qui fait LoungeOS ?
 
 LoungeOS est développé par Sigalix (SIGALIX SARL), une société camerounaise de logiciels sur mesure. Il a été pensé pour la réalité des commerces au Cameroun et en Afrique : coupures d'internet et de courant, Mobile Money au quotidien, argent qui fuit par les annulations et le stock qui disparaît, équipes qui travaillent en français et en anglais.

@@ -44,6 +44,8 @@ La plupart des guides parlent de restaurants assis ou de chaînes de pizzas amé
 - **On paie surtout en espèces et en mobile money**, souvent à deux.
 - **Le stock cher est cru.** Poisson, poulet, bœuf, fromage et farine s'achètent au kilo et se perdent au gramme.
 
+[[figure:photo-grill|Un cuisinier grille du poulet à son stand de grillades|Photo : <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La méthode qui marche
 
 ### 1. Les commandes arrivent sur un écran au grill

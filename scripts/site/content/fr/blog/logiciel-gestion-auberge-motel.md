@@ -46,6 +46,8 @@ Les propriétaires de petits établissements nous disent tous la même chose :
 
 Un logiciel conçu pour un hôtel de 200 chambres noie tout cela sous des modules jamais ouverts. Une simple caisse restaurant ignore les chambres. Une auberge a besoin du juste milieu.
 
+[[figure:photo-hotelroom|Un client assis sur le lit d'une chambre d'hôtel le matin|Photo : <a href="https://unsplash.com/@ethanders" rel="noopener">ethan</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## L'indispensable, point par point
 
 ### 1. L'état des chambres d'un coup d'œil

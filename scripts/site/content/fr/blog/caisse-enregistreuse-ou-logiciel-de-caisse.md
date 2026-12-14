@@ -50,6 +50,8 @@ Transparence : nous faisons LoungeOS, un logiciel de caisse fait au Cameroun. No
 | **Plusieurs boutiques** | Une caisse chacune, aucune vue d'ensemble | Sites avec une vue regroupée |
 | **Coupure de courant ou d'internet** | Marche tant qu'il y a du courant | Selon le logiciel ; LoungeOS sur Windows ou Mac vend hors ligne |
 
+[[figure:photo-g6|Une caissière sert des clients à un étal de fruits et légumes|Photo : <a href="https://unsplash.com/@rumanamin" rel="noopener">Rumman Amin</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce que la caisse enregistreuse fait bien
 
 Elle est simple, solide et ne coûte presque rien à l'usage. Rien à apprendre, pas d'abonnement, pas d'internet. Pour un kiosque où le propriétaire vend seul quelques produits sans faire crédit, une caisse enregistreuse, ou même un cahier, peut suffire.

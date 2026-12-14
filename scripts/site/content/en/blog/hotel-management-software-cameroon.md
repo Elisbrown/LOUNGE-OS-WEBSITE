@@ -44,6 +44,8 @@ Disclosure: we make LoungeOS. Hotels in Cameroon also use international hotel sy
 
 The same software has to work for a 50-room business hotel in Douala and a 10-room auberge in Dschang. That is why we built it around a few simple screens instead of a heavy PMS.
 
+[[figure:photo-hotelroom|A guest sitting on the bed of a hotel room in the morning|Photo: <a href="https://unsplash.com/@ethanders" rel="noopener">ethan</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What a Cameroonian hotel needs from its software
 
 ### Prices in FCFA, with seasons

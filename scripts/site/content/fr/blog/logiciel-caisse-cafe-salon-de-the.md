@@ -46,6 +46,8 @@ Ce guide concerne les cafés, coffee shops et salons de thé, où la boisson fai
 - **Les habitués** : les mêmes visages chaque matin, dont certains règlent à la semaine ou au mois.
 - **Des emballages qui coûtent** : gobelets, couvercles, manchons, touillettes, sacs en papier.
 
+[[figure:photo-cafe|Une barista sert une cliente au comptoir d'un café|Photo : <a href="https://unsplash.com/@silverkblack" rel="noopener">Vitaly Gariev</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les fonctions qui comptent, et comment LoungeOS les gère
 
 ### 1. La vitesse au comptoir

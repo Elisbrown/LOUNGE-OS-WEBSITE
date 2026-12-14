@@ -51,6 +51,8 @@ Au Cameroun, on le cherche sous plusieurs noms : *logiciel de gestion commercial
 
 Tout l'intérêt est dans les liens. Quand une vente fait baisser le stock et s'inscrit automatiquement au compte caisse ou mobile money, les chiffres concordent, et le gérant suit son affaire depuis son téléphone.
 
+[[figure:photo-team|Une équipe d'entreprise en réunion autour d'une table|Photo : <a href="https://unsplash.com/@ninthgrid_" rel="noopener">Ninthgrid</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Caisse tout-en-un ou ERP ?
 
 | | Caisse tout-en-un (LoungeOS) | ERP complet (Odoo, Sage et équivalents) |

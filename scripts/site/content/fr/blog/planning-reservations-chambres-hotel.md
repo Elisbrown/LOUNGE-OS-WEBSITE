@@ -43,6 +43,8 @@ Ouvrez **Chambres**, puis l'onglet **Planning**. Chaque ligne est une chambre, c
 3. **Les chambres hors service** : une chambre mise hors service jusqu'à une date quitte le planning jusque-là, impossible de la réserver par erreur.
 4. **Les week-ends et les événements** : si vendredi et samedi sont pleins et mardi vide, il est temps de revoir vos prix.
 
+[[figure:photo-hotelreception|Des clients à la réception d'un hall d'hôtel moderne|Photo : <a href="https://unsplash.com/@lastmanpaul" rel="noopener">Pavel Gromov</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Faire une réservation
 
 1. Appuyez sur **Nouvelle réservation**.

@@ -48,6 +48,8 @@ Avec des milliers de références, les produits phares manquent pendant que d'au
 
 Trois caissiers, trois caisses, des espèces, du MoMo et de l'OM. À la clôture, il manque de l'argent, et sans une caisse par personne personne ne sait où.
 
+[[figure:photo-supermarket|Une cliente pousse un chariot dans un rayon de supermarché|Photo : <a href="https://unsplash.com/@ninthgrid_" rel="noopener">Ninthgrid</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce que le logiciel doit faire
 
 ### Un encaissement rapide sur plusieurs caisses

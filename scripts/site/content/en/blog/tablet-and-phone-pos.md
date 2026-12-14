@@ -42,6 +42,8 @@ Disclosure: we make LoungeOS. We explain below where a phone is enough and where
 | **Any phone or tablet on your Wi-Fi** | Browser pointed at the Windows or Mac till | Venues with frequent internet cuts |
 | **Windows or Mac computer** | Windows or Mac app | The main counter till, offline selling, direct printing |
 
+[[figure:photo-tablet|A barista taking an order on a tablet till at a coffee shop counter|Photo: <a href="https://unsplash.com/@nate_dumlao" rel="noopener">Nathan Dumlao</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What the Android app does on a phone or tablet
 
 The Android app is the full LoungeOS sized for a small screen: the till, tables, kitchen and bar screens, stock, customer tabs, reports and settings. It adds what only a phone can do:

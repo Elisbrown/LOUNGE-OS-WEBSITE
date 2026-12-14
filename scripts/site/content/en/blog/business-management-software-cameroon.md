@@ -48,6 +48,8 @@ In Cameroon people search for it under several names: *logiciel de gestion comme
 
 The value is in the connections. When a sale lowers the stock and posts to the cash or mobile money account automatically, the numbers agree with each other, and the owner can check the business from a phone.
 
+[[figure:photo-team|A business team in a meeting around a conference table|Photo: <a href="https://unsplash.com/@ninthgrid_" rel="noopener">Ninthgrid</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## All-in-one POS or ERP?
 
 | | All-in-one POS (LoungeOS) | Full ERP (Odoo, Sage and similar) |

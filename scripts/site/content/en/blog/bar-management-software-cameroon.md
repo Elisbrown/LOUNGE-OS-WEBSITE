@@ -44,6 +44,8 @@ Ask any snack-bar or cabaret owner in Douala or Bafoussam and the list is the sa
 
 Software does not stop people from trying. It makes each of these visible, with a name and a time.
 
+[[figure:photo-bartender|A bartender pouring a drink behind the bar at night|Photo: <a href="https://unsplash.com/@alejandrosoti" rel="noopener">Alejandro Sotillet</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What bar management software should do
 
 ### 1. Count crates and bottles the way you sell

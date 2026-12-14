@@ -47,6 +47,8 @@ There are two ways to build a POS:
 
 Cloud POS is a fine design where the internet is reliable. Where it drops several times a week, a system that assumes internet means limits during every outage.
 
+[[figure:photo-rural|A shopkeeper standing in his small local shop|Photo: <a href="https://unsplash.com/@planeteelevene" rel="noopener">Muhammad-Taha Ibrahim</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What cloud POS systems stop doing offline
 
 From their own documentation:

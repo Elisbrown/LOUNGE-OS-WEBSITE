@@ -49,6 +49,8 @@ The hotel then lives in a few screens:
 | **Events** | Manager, sales | Conferences, weddings, banquets |
 | **Inventory, Expenses, Accounting, Reports** | Manager, stock keeper, accountant | Stock, spending, the books |
 
+[[figure:photo-hotelreception|Guests at the reception desk of a modern hotel lobby|Photo: <a href="https://unsplash.com/@lastmanpaul" rel="noopener">Pavel Gromov</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## 1. Rooms and room statuses
 
 The **Rooms** screen opens on today. Four counters sit at the top: **In house** (for example 1/5, with the share of rooms taken), **Arriving today**, **Leaving today** and **To clean**. Below, every room has a card with its number, its type, its price per night and its status:

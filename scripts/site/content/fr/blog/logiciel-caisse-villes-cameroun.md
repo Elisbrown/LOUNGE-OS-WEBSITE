@@ -43,6 +43,8 @@ Une caisse qui tourne bien à Akwa ou à Bastos n'est pas forcément la bonne à
 3. **La langue.** Dans le Nord-Ouest et le Sud-Ouest, le personnel et les clients travaillent surtout en anglais. Ailleurs, le français domine. La caisse, les reçus et les rapports doivent suivre.
 4. **La distance du support.** Peu de revendeurs ont du personnel à Bertoua ou à Ebolowa. Un logiciel qu'on installe soi-même, avec un support sur WhatsApp, évite des jours d'attente.
 
+[[figure:photo-g4|Une vendeuse range ses tomates et piments sur son étal dans un marché animé|Photo : <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qui est pareil partout
 
 Dans toutes les villes, les clients paient en espèces, en MTN MoMo et en Orange Money, et beaucoup demandent le crédit. Une caisse qui sépare chaque moyen, exige la référence de la transaction et tient un [compte client](/fr/fonctionnalites/ventes-a-credit/) pour ceux qui paient plus tard règle la plupart des disputes de fin de journée. LoungeOS enregistre le paiement et sa référence ; l'argent arrive directement sur votre propre compte MoMo ou OM. Plus de détails dans notre guide [caisse et mobile money](/fr/blog/caisse-mobile-money-momo-orange-money/).

@@ -43,6 +43,8 @@ A closing answers four questions:
 
 Most shortages are found in question 3, but most are *explained* by questions 1 and 4: an order cancelled after payment, a refund paid in cash, a regular who "will pay tomorrow".
 
+[[figure:photo-accounting|Hands taking banknotes out of a wallet|Photo: <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Before you count: prepare the drawer
 
 - **Start every day with the same float.** For example 20,000 FCFA in small notes and coins, written down. The float is not sales.

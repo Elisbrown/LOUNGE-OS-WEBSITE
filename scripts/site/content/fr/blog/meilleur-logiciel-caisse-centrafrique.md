@@ -45,6 +45,8 @@ Transparence : nous faisons LoungeOS, au Cameroun. Nous présentons aussi les au
 5. **Des comptes clairs.** Propriétaires à l'étranger, services financiers d'ONG et bailleurs veulent des rapports fiables : qui a vendu quoi, qui a annulé quoi, ce qui est parti à crédit.
 6. **Le français à l'écran**, pour le personnel et les documents.
 
+[[figure:photo-g10|Une vendeuse de rue grille des plantains dans une rue commerçante animée|Photo : <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Les solutions comparées
 
 | | Sans internet | Orange Money | Rapports pour la compta | Prix | Idéal pour |

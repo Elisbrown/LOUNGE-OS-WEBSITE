@@ -42,6 +42,8 @@ Kenyan "best POS" articles are often written by a vendor ranking itself first, o
 5. **Branches.** Many owners run more than one outlet, for example a restaurant in Westlands and a bar in Kilimani.
 6. **Real cost.** Monthly fees, hardware, revenue share or commission, and eTIMS onboarding.
 
+[[figure:photo-g9|A confident businesswoman in a blue shirt and headscarf|Photo: <a href="https://unsplash.com/@raystudiosgh" rel="noopener">Raymond Owusu-Afriyie</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The shortlist at a glance
 
 | | eTIMS | M-Pesa | Through cuts | Best for |

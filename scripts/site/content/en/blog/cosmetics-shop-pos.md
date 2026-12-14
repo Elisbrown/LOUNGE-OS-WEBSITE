@@ -38,6 +38,8 @@ Disclosure: we make LoungeOS, a POS developed in Cameroon by Sigalix. Here is wh
 3. **Prices that change at the counter.** "She is a regular, I gave her 1,000 off." Multiply by a month.
 4. **Credit and WhatsApp orders.** Customers order by message, a delivery goes out, and the payment is promised "on Friday". The record lives in a phone chat.
 
+[[figure:photo-cosmetics|A beauty shop with skincare products on wooden shelves|Photo: <a href="https://unsplash.com/@eladepure" rel="noopener">Ela De Pure</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Features checklist for a cosmetics shop
 
 | Need | What to check | LoungeOS |

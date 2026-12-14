@@ -55,6 +55,8 @@ Power and internet cuts happen in Malabo and Bata, and away from the large hotel
 
 Spanish is the main language of business and daily life. French and Portuguese are also official languages. Staff who work only in Spanish will need a few hours of training on an English or French interface.
 
+[[figure:photo-g9|A confident businesswoman in a blue shirt and headscarf|Photo: <a href="https://unsplash.com/@raystudiosgh" rel="noopener">Raymond Owusu-Afriyie</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## The options compared
 
 | | Spanish interface | Card with reference | Hotel rooms and housekeeping | Works through cuts | Best for |

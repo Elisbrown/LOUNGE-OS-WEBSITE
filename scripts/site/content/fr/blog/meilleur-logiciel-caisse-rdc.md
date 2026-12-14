@@ -45,6 +45,8 @@ Quand on cherche « logiciel de caisse Kinshasa », on tombe surtout sur des ann
 5. **La conformité fiscale.** Depuis la généralisation de la facture normalisée, les assujettis à la TVA doivent passer par un dispositif agréé par la DGI.
 6. **Un coût prévisible.** Un abonnement mensuel clair, sans pourcentage sur les ventes.
 
+[[figure:photo-g1|Une commerçante souriante derrière le comptoir de sa petite épicerie|Photo : <a href="https://unsplash.com/@mkumbwajr" rel="noopener">Ali Mkumbwa</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La sélection en un coup d'œil
 
 | | Pendant les coupures | M-Pesa / Orange / Airtel | Devises | Idéal pour |

@@ -43,6 +43,8 @@ Disclosure: we make LoungeOS, which includes accounting on its Business and Pro 
 6. **Export** for your accountant, in PDF and a spreadsheet format.
 7. **Work in FCFA**, in French and English, and on the devices you have.
 
+[[figure:photo-g8|Three businesswomen discussing work around a laptop|Photo: <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What stays with your accountant
 
 Software keeps the books; your accountant is responsible for:

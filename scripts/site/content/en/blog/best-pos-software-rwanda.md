@@ -51,6 +51,8 @@ So there are two honest paths for a POS in Rwanda:
 
 Confirm which applies to you with the RRA or your accountant before you buy anything. Rates and rules change, so check the current VAT rate and thresholds with the RRA too.
 
+[[figure:photo-g8|Three businesswomen discussing work around a laptop|Photo: <a href="https://unsplash.com/@iwaria" rel="noopener">Iwaria Inc.</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What else matters in Kigali
 
 - **Mobile money.** MTN MoMo and Airtel Money are everyday payments in Kigali, often next to cash and cards on the same bill. You need each as its own payment method, with the transaction reference, so the cashier cannot hide a "MoMo" payment that never arrived.

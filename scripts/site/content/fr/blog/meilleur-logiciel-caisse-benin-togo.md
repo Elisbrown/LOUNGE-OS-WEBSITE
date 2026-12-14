@@ -44,6 +44,8 @@ Les premiers résultats pour « logiciel de caisse Cotonou » ou « Lomé » son
 4. **Les clients à crédit.** Boutiques et buvettes vendent à crédit aux habitués ; le cahier se perd ou fait des disputes.
 5. **Le français, des prix en FCFA, aucune commission.**
 
+[[figure:photo-g4|Une vendeuse range ses tomates et piments sur son étal dans un marché animé|Photo : <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La sélection en un coup d'œil
 
 | | Pendant les coupures | MoMo / Moov / Mixx / Flooz | Factures normalisées | Idéal pour |

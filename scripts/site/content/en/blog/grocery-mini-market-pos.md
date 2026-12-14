@@ -39,6 +39,8 @@ Disclosure: we make LoungeOS, a POS developed in Cameroon by Sigalix. Below is w
 - **Credit customers.** Neighbours and regular families often buy on credit and settle at the end of the month.
 - **Several cashiers.** Even a mini-market often has two people at the till on a busy evening.
 
+[[figure:photo-grocery|A shopper browsing the shelves of a small grocery store|Photo: <a href="https://unsplash.com/@nixiesh" rel="noopener">Galih Jelih</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Checklist: grocery POS features
 
 | Feature | Why you need it | LoungeOS |

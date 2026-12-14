@@ -47,6 +47,8 @@ Transparence : nous faisons LoungeOS, au Cameroun. Nous présentons les autres o
 
 Les taux évoluent avec les lois de finances : confirmez celui qui s'applique à votre activité avec votre conseiller avant de le régler.
 
+[[figure:photo-g10|Une vendeuse de rue grille des plantains dans une rue commerçante animée|Photo : <a href="https://unsplash.com/@tundeburemo" rel="noopener">Tunde Buremo</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La zone UEMOA et le franc CFA (XOF)
 
 Côte d'Ivoire, Sénégal, Bénin, Togo, Burkina Faso, Mali, Niger et Guinée-Bissau partagent le franc CFA de l'Afrique de l'Ouest (XOF), à la même parité que le XAF. Dans LoungeOS, vous ajoutez le XOF comme devise personnalisée avec « FCFA » après le montant, et réglez votre TVA comme taux par défaut.

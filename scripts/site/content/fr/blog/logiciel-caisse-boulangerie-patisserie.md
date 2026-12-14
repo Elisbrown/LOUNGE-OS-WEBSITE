@@ -42,6 +42,8 @@ Transparence : nous faisons LoungeOS, un logiciel de caisse développé au Camer
 - **Les commandes spéciales.** Gâteaux de mariage ou d'anniversaire commandés à l'avance, souvent avec un acompte, un prénom à écrire et une heure de retrait.
 - **Des rayons mixtes.** Beaucoup de boulangeries revendent yaourts, jus, boissons et biscuits emballés, avec codes-barres et dates de péremption.
 
+[[figure:photo-bakery|Des boulangers préparent des pâtisseries derrière le comptoir d'une boulangerie animée|Photo : <a href="https://unsplash.com/@rawkkim" rel="noopener">rawkkim</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## La liste de contrôle d'une caisse de boulangerie
 
 | Besoin | Ce qu'il faut chercher | LoungeOS |

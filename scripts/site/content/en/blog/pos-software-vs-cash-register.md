@@ -47,6 +47,8 @@ Disclosure: we make LoungeOS, POS software made in Cameroon. We say below when a
 | **Several shops** | One register each, no overview | Branches with a combined view |
 | **Power or internet cut** | Works on power only | Depends on the system; LoungeOS on Windows or Mac keeps selling offline |
 
+[[figure:photo-g6|A cashier serving customers at a fruit and vegetable stall|Photo: <a href="https://unsplash.com/@rumanamin" rel="noopener">Rumman Amin</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What a cash register does well
 
 Cash registers are simple, sturdy and cheap to run. There is nothing to learn, no subscription and no internet. For a small kiosk where the owner is the only seller, sells a handful of products and does not give credit, a register (or even a notebook) can be enough.

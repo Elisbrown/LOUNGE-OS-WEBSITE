@@ -44,6 +44,8 @@ International guides about festival POS are mostly about card terminals and rent
 
 The tools are the same. What changes is how many points of sale you run and who pays the bill at the end.
 
+[[figure:photo-event|A festival crowd celebrating with drums in the street|Photo: <a href="https://unsplash.com/@ozzzyphotos" rel="noopener">Oswald Elsaboath</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## What an event POS needs
 
 1. **Works without internet.** Orders, payments, receipts and stock must not depend on a signal that disappears at 10 p.m.

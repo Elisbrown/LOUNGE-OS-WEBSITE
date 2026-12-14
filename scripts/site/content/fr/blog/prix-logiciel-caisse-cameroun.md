@@ -41,6 +41,8 @@ Transparence : nous faisons LoungeOS, donc ses prix ci-dessous sont exacts. Les 
 
 Un troisième coût se cache dans certaines caisses étrangères : un pourcentage sur chaque paiement par carte. LoungeOS ne prend aucune commission. Le client vous paie en espèces, MoMo, Orange Money ou carte par votre propre banque ou opérateur, et LoungeOS enregistre le paiement et sa référence.
 
+[[figure:photo-g2|Un commerçant souriant, bras croisés, devant son magasin|Photo : <a href="https://unsplash.com/@olarewajub" rel="noopener">Blessing Olarewaju</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Le prix du logiciel en FCFA
 
 [[include:price_table]]

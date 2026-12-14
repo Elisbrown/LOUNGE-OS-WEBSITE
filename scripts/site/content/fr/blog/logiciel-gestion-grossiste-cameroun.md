@@ -41,6 +41,8 @@ Transparence : nous faisons LoungeOS, un logiciel de caisse et de gestion conçu
 - **Les demi-grossistes** qui servent à la fois les boutiques de quartier et les particuliers.
 - **Les propriétaires de deux ou trois dépôts** qui ne voient le vrai total qu'en fin de mois.
 
+[[figure:photo-warehouse|Un employé à côté de cartons empilés dans un entrepôt de distribution|Photo : <a href="https://unsplash.com/@kiefer" rel="noopener">Kiefer Likens</a> sur <a href="https://unsplash.com/" rel="noopener">Unsplash</a>]]
+
 ## Ce qui fait perdre de l'argent à un grossiste
 
 ### Les cartons qui disparaissent un par un
