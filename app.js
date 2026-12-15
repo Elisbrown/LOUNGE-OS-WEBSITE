@@ -908,7 +908,7 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     return box.id || (box.className && String(box.className).split(' ')[0]) || box.tagName.toLowerCase();
   }
   function eventFor(el, href) {
-    if (el.getAttribute('data-track') === 'book_demo') return ['book_demo', 'demo'];
+    if (el.getAttribute('data-track') === 'book_demo' || /^https:\/\/meet\.sigalix\.com\/b\//.test(href)) return ['book_demo', 'demo'];
     if (/^https:\/\/app\.loungeos\.app/.test(href)) return ['start_trial', 'trial'];
     if (/^https:\/\/(wa\.me|api\.whatsapp\.com)/.test(href)) return ['whatsapp_click', 'whatsapp'];
     if (/^tel:/.test(href)) return ['phone_click', 'phone'];
@@ -980,8 +980,8 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   bar.setAttribute('data-track-area', 'sticky_bar');
   bar.setAttribute('aria-label', fr ? 'Essai gratuit et démo' : 'Free trial and demo');
   bar.innerHTML = '<a class="btn btn-primary" id="stickyTrialBtn" href="https://app.loungeos.app/login">' + (fr ? 'Essai gratuit' : 'Start free trial') + '</a>'
-    + '<a class="btn btn-secondary" id="stickyDemoBtn" data-track="book_demo" target="_blank" rel="noopener" href="https://wa.me/237689699688?text='
-    + encodeURIComponent(fr ? 'Bonjour, je souhaite réserver une démo gratuite de LoungeOS.' : 'Hello, I would like to book a free LoungeOS demo.') + '">' + (fr ? 'Démo gratuite' : 'Free demo') + '</a>';
+    + '<a class="btn btn-secondary" id="stickyDemoBtn" data-track="book_demo" target="_blank" rel="noopener" href="https://meet.sigalix.com/b/elisbrown/loungeos-demo'
+    + '">' + (fr ? 'Démo gratuite' : 'Free demo') + '</a>';
   document.body.appendChild(bar);
   var shown = false;
   function check() {

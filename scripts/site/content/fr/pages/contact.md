@@ -54,7 +54,7 @@ Quand vous contactez le support, indiquez le **nom de votre entreprise**, l'**ad
 
 ## Réserver une démonstration
 
-Vous voulez voir LoungeOS avec vos propres produits ? Choisissez **Réserver une démonstration** dans le formulaire ci-dessus, ou écrivez-nous sur [WhatsApp](https://wa.me/237689699688), en indiquant votre type d'activité (restaurant, bar, hôtel, boutique, supermarché ou autre), votre ville et la taille de votre équipe : nous organiserons une démonstration individuelle. Vous pouvez aussi [commencer l'essai gratuit](https://app.loungeos.app/login) tout de suite : 14 jours avec les fonctions Business, sans rien payer à l'avance.
+Vous voulez voir LoungeOS avec vos propres produits ? [Réservez une démo gratuite](https://meet.sigalix.com/b/elisbrown/loungeos-demo){: target="_blank" rel="noopener" data-track="book_demo" } et choisissez un créneau de 30 minutes en appel vidéo. Vous pouvez aussi choisir **Réserver une démonstration** dans le formulaire ci-dessus, ou écrire sur [WhatsApp](https://wa.me/237689699688), en indiquant votre type d'activité (restaurant, bar, hôtel, boutique, supermarché ou autre), votre ville et la taille de votre équipe : nous organiserons une démonstration individuelle. Vous pouvez aussi [commencer l'essai gratuit](https://app.loungeos.app/login) tout de suite : 14 jours avec les fonctions Business, sans rien payer à l'avance.
 
 ## Où nous trouver
 
