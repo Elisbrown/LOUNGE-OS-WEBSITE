@@ -60,11 +60,13 @@ If the account has no plan or trial yet, the till says **Choose a plan to start 
 Next, the till asks who signs in on it.
 
 - **A new business** (you have no business online yet): type the business name, **your mobile number** (country code first, then the number), your name, your email and a **PIN** of 4 to 6 digits. Press **Start using LoungeOS**.
-- **Your business is already online**: the till picks it up, and you only choose your till PIN.
+- **Your business is already online**: the till picks it up with its name, logo, address and settings, and you only choose your till PIN. If someone already set up a PIN on the till before it synced, the till still takes your online business and keeps that PIN.
 
 [[figure:loungeos-help-till-setup|Set up this till: business name, mobile number with country code, name, email and PIN|The PIN is what you type to sign in on this till. Forgot it? Set a new one in your LoungeOS account.]]
 
 From then on, each person signs in on the till by tapping their name and typing their PIN. See [Add your team](/help/add-your-team/).
+
+Your business name, logo, address and phone are set once online, in **Business settings**, **General**, and every till shows them. Change them online or on a till: the others get it at their next sync. A till that already had sales of its own puts them online and takes the name, logo and address from the web.
 
 If the till shows **Connect this till**, it found a business on the till and another one online. Choose **Put this till's business online** to keep the till's data, or **Use (business) on this till** to replace the till's data with the online business. Only an owner or manager can do this.
 
