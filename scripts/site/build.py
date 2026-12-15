@@ -1740,8 +1740,8 @@ def head_html(page, graph):
 
 
 HOME_FR_DL = '<p class="help-line"><a href="/fr/telecharger/" id="heroDownloadLink">Télécharger pour Windows, Mac ou Android</a></p>'
-HV_BOOK_FR = ('<a href="https://wa.me/237689699688?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20d%C3%A9mo%20gratuite%20de%20LoungeOS."'
-              ' target="_blank" rel="noopener" class="btn btn-secondary btn-lg" id="heroBookBtn" data-track="book_demo">Réserver une démo gratuite</a>')
+DEMO_URL = 'https://meet.sigalix.com/b/elisbrown/loungeos-demo'
+HV_BOOK_FR = ('<a href="' + DEMO_URL + '" target="_blank" rel="noopener" class="btn btn-secondary btn-lg" id="heroBookBtn" data-track="book_demo">Réserver une démo gratuite</a>')
 
 
 def hero_html(page, crumbs, minutes=None):

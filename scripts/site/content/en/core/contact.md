@@ -53,7 +53,7 @@ When you contact support, please include your **business name**, the **email add
 
 ## Book a demo
 
-Want to see LoungeOS with your own products? Choose **Book a demo** in the form above, or message us on [WhatsApp](https://wa.me/237689699688), with your business type (restaurant, bar, hotel, shop, supermarket or other), your city and your number of staff, and we will arrange a one-to-one demo. You can also [start the free trial](https://app.loungeos.app/login) straight away: 14 days with Business features, and no payment up front.
+Want to see LoungeOS with your own products? [Book a free demo](https://meet.sigalix.com/b/elisbrown/loungeos-demo){: target="_blank" rel="noopener" data-track="book_demo" } and pick a 30-minute slot on a video call. You can also choose **Book a demo** in the form above, or message us on [WhatsApp](https://wa.me/237689699688), with your business type (restaurant, bar, hotel, shop, supermarket or other), your city and your number of staff, and we will arrange a one-to-one demo. You can also [start the free trial](https://app.loungeos.app/login) straight away: 14 days with Business features, and no payment up front.
 
 ## Where we are
 
