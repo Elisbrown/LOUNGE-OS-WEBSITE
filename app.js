@@ -1232,10 +1232,28 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     new MutationObserver(function () {
       var now = root.classList.contains('is-open');
       if (now && !open) track('chat_open', { page_path: location.pathname, chat_provider: 'dayline' });
+      if (now) checkConsentDone();
       open = now;
       document.body.classList.toggle('dayline-chat-open', now);
     }).observe(root, { attributes: true, attributeFilter: ['class'] });
   }
+  // The cookie (privacy) button sits bottom-left and, on phones, lands on the
+  // chat's message box. While the chat is open we tuck it away (style.css),
+  // but only once the visitor has already answered the cookie banner: the
+  // banner itself is never hidden, so consent always comes first.
+  // uc-consent-done is set only when Usercentrics says no banner is showing.
+  function consentDone(done) { document.body.classList.toggle('uc-consent-done', done); }
+  function checkConsentDone() {
+    try {
+      if (window.UC_UI && typeof window.UC_UI.isConsentRequired === 'function' && window.UC_UI.isConsentRequired() === false) consentDone(true);
+    } catch (e) {}
+  }
+  window.addEventListener('UC_UI_VIEW_CHANGED', function (e) {
+    var view = String(e && e.detail && e.detail.view || '');
+    if (view === 'PRIVACY_BUTTON' || view === 'NONE') consentDone(true);
+    else if (view) consentDone(false);
+  });
+  window.addEventListener('UC_UI_INITIALIZED', checkConsentDone);
   function start() {
     if (started) return;
     started = true;

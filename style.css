@@ -3131,6 +3131,13 @@ body.menu-open .locale-banner {
   body.has-sticky-cta [data-dayline-chat-root] { --lo-chat-bottom: 84px; }
 }
 body.menu-open [data-dayline-chat-root] { display: none; }
+/* While the chat is open, keep the bottom-left buttons off its message box:
+   the cookie (privacy) button, only once the cookie banner has been answered
+   (app.js sets uc-consent-done), and the "Need help installing?" button.
+   Both come back when the chat closes. */
+body.dayline-chat-open.uc-consent-done #usercentrics-root,
+body.dayline-chat-open.uc-consent-done #usercentrics-cmp-ui,
+body.dayline-chat-open .setup-help-pill { display: none !important; }
 @media print { [data-dayline-chat-root] { display: none !important; } }
 /* Keep the footer's last row clear of the chat button */
 .footer { padding-bottom: 6rem; }
