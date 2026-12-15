@@ -3150,6 +3150,20 @@ body.menu-open .locale-banner {
   body:has(.locale-banner) .wa-float { bottom: 5.5rem; }
 }
 @media print { .wa-float { display: none; } }
+/* Website chat (Dayline, injected by app.js): sits bottom-right, the WhatsApp button stacks above it */
+[data-dayline-chat-root] { --lo-chat-bottom: 20px; }
+body.has-dayline-chat .wa-float { bottom: 6rem; }
+@media (max-width: 640px) {
+  body.has-dayline-chat .wa-float { bottom: 5.4rem; }
+  body.has-dayline-chat:has(.locale-banner) .wa-float { bottom: 10rem; }
+  body:has(.locale-banner) [data-dayline-chat-root] { --lo-chat-bottom: 5.5rem; }
+}
+@media (max-width: 768px) {
+  body.has-sticky-cta [data-dayline-chat-root] { --lo-chat-bottom: 84px; }
+}
+body.menu-open [data-dayline-chat-root],
+body.dayline-chat-open .wa-float { display: none; }
+@media print { [data-dayline-chat-root] { display: none !important; } }
 /* Keep the footer's last row clear of the WhatsApp button */
 .footer { padding-bottom: 6rem; }
 
