@@ -876,25 +876,6 @@ var gtBannerObserver = new MutationObserver(function() {
 });
 gtBannerObserver.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'style'] });
 
-// --- WhatsApp chat button ---
-// One button on every page that opens a WhatsApp chat with the LoungeOS team,
-// with a first message in the page's language.
-(function () {
-  if (document.querySelector('.wa-float')) return;
-  var fr = (document.documentElement.lang || '').slice(0, 2) === 'fr';
-  var text = fr
-    ? 'Bonjour, je souhaite en savoir plus sur LoungeOS. (Page : ' + location.pathname + ')'
-    : 'Hello, I would like to know more about LoungeOS. (Page: ' + location.pathname + ')';
-  var a = document.createElement('a');
-  a.className = 'wa-float';
-  a.href = 'https://wa.me/237689699688?text=' + encodeURIComponent(text);
-  a.target = '_blank';
-  a.rel = 'noopener';
-  a.setAttribute('aria-label', fr ? 'Discuter avec nous sur WhatsApp' : 'Chat with us on WhatsApp');
-  a.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.94.95-3.48-.22-.36a9.43 9.43 0 0 1-1.44-5.02c0-5.21 4.24-9.45 9.46-9.45a9.4 9.4 0 0 1 6.68 2.77 9.39 9.39 0 0 1 2.77 6.69c0 5.21-4.24 9.45-9.46 9.45zm8.04-17.49A11.3 11.3 0 0 0 12.05.67C5.78.67.68 5.77.68 12.04c0 2 .52 3.96 1.52 5.68L.58 23.33l5.74-1.5a11.33 11.33 0 0 0 5.72 1.46h.01c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.89-3.33-8.04z"/></svg><span>WhatsApp</span>';
-  document.body.appendChild(a);
-})();
-
 // --- Click tracking (every link and button) ---
 // Full list and setup steps: seo/tracking-events.md
 // Each click on a link or button sends one named event to Google Analytics
@@ -1251,10 +1232,28 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     new MutationObserver(function () {
       var now = root.classList.contains('is-open');
       if (now && !open) track('chat_open', { page_path: location.pathname, chat_provider: 'dayline' });
+      if (now) checkConsentDone();
       open = now;
       document.body.classList.toggle('dayline-chat-open', now);
     }).observe(root, { attributes: true, attributeFilter: ['class'] });
   }
+  // The cookie (privacy) button sits bottom-left and, on phones, lands on the
+  // chat's message box. While the chat is open we tuck it away (style.css),
+  // but only once the visitor has already answered the cookie banner: the
+  // banner itself is never hidden, so consent always comes first.
+  // uc-consent-done is set only when Usercentrics says no banner is showing.
+  function consentDone(done) { document.body.classList.toggle('uc-consent-done', done); }
+  function checkConsentDone() {
+    try {
+      if (window.UC_UI && typeof window.UC_UI.isConsentRequired === 'function' && window.UC_UI.isConsentRequired() === false) consentDone(true);
+    } catch (e) {}
+  }
+  window.addEventListener('UC_UI_VIEW_CHANGED', function (e) {
+    var view = String(e && e.detail && e.detail.view || '');
+    if (view === 'PRIVACY_BUTTON' || view === 'NONE') consentDone(true);
+    else if (view) consentDone(false);
+  });
+  window.addEventListener('UC_UI_INITIALIZED', checkConsentDone);
   function start() {
     if (started) return;
     started = true;

@@ -3122,49 +3122,24 @@ body.menu-open .locale-banner {
   }
 }
 
-/* WhatsApp chat button (injected by app.js) */
-.wa-float {
-  position: fixed;
-  right: 1.25rem;
-  bottom: 1.25rem;
-  z-index: 1400;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  background: #25d366;
-  color: #fff;
-  padding: 0.75rem 1.1rem 0.75rem 0.9rem;
-  border-radius: var(--radius-pill);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
-  font-weight: 600;
-  font-size: 0.9375rem;
-  text-decoration: none;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-.wa-float:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25); color: #fff; }
-.wa-float:focus-visible { outline: 3px solid #128c7e; outline-offset: 3px; }
-.wa-float svg { width: 24px; height: 24px; flex-shrink: 0; }
-@media (max-width: 640px) {
-  .wa-float { padding: 0.85rem; right: 1rem; bottom: 1rem; }
-  .wa-float span { display: none; }
-  body:has(.locale-banner) .wa-float { bottom: 5.5rem; }
-}
-@media print { .wa-float { display: none; } }
-/* Website chat (Dayline, injected by app.js): sits bottom-right, the WhatsApp button stacks above it */
+/* Website chat (Dayline, injected by app.js): the one floating contact button, bottom-right on every page */
 [data-dayline-chat-root] { --lo-chat-bottom: 20px; }
-body.has-dayline-chat .wa-float { bottom: 6rem; }
 @media (max-width: 640px) {
-  body.has-dayline-chat .wa-float { bottom: 5.4rem; }
-  body.has-dayline-chat:has(.locale-banner) .wa-float { bottom: 10rem; }
   body:has(.locale-banner) [data-dayline-chat-root] { --lo-chat-bottom: 5.5rem; }
 }
 @media (max-width: 768px) {
   body.has-sticky-cta [data-dayline-chat-root] { --lo-chat-bottom: 84px; }
 }
-body.menu-open [data-dayline-chat-root],
-body.dayline-chat-open .wa-float { display: none; }
+body.menu-open [data-dayline-chat-root] { display: none; }
+/* While the chat is open, keep the bottom-left buttons off its message box:
+   the cookie (privacy) button, only once the cookie banner has been answered
+   (app.js sets uc-consent-done), and the "Need help installing?" button.
+   Both come back when the chat closes. */
+body.dayline-chat-open.uc-consent-done #usercentrics-root,
+body.dayline-chat-open.uc-consent-done #usercentrics-cmp-ui,
+body.dayline-chat-open .setup-help-pill { display: none !important; }
 @media print { [data-dayline-chat-root] { display: none !important; } }
-/* Keep the footer's last row clear of the WhatsApp button */
+/* Keep the footer's last row clear of the chat button */
 .footer { padding-bottom: 6rem; }
 
 /* ---------- Homepage story: one evening with LoungeOS ---------- */
@@ -4444,8 +4419,7 @@ body.dayline-chat-open .wa-float { display: none; }
   }
 }
 
-/* The open phone menu is not covered by the floating help and WhatsApp buttons */
-body.menu-open .wa-float,
+/* The open phone menu is not covered by the floating help button */
 body.menu-open .setup-help-pill {
   display: none;
 }
@@ -4986,14 +4960,13 @@ html[data-hv="c"] .page-hero .hero-video { display: none !important; }
   .sticky-cta .btn { flex: 1; min-height: 46px; padding: 0.6rem 0.8rem; font-size: 0.95rem; }
   .sticky-cta .btn-secondary { flex: 0 0 38%; }
   body.has-sticky-cta .sticky-cta { transform: none; }
-  body.has-sticky-cta .wa-float,
   body.has-sticky-cta .setup-help-pill { display: none; }
   body.has-sticky-cta { padding-bottom: 72px; }
 }
 
 /* Phones: fewer floating buttons over the content.
-   The setup help pill repeats the WhatsApp button, so phones only keep
-   WhatsApp (and the sticky bar after the first screen). The country banner
+   The setup help pill is hidden, so phones only keep the chat button
+   (and the sticky bar after the first screen). The country banner
    moves to the top, under the menu, so it never covers buttons. */
 @media (max-width: 768px) {
   .setup-help-pill { display: none !important; }
@@ -5001,7 +4974,6 @@ html[data-hv="c"] .page-hero .hero-video { display: none !important; }
     top: 64px; bottom: auto; left: 0.5rem; right: 0.5rem; transform: none;
     max-width: none; font-size: 0.85rem; padding: 0.6rem 0.6rem 0.6rem 0.9rem;
   }
-  .wa-float { bottom: 0.9rem; right: 0.9rem; }
   .btn, .nav-menu a, .link-pills a, .faq summary { min-height: 44px; }
   .link-pills a { display: inline-flex; align-items: center; }
   table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
