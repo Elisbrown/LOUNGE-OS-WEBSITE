@@ -1217,6 +1217,59 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   }
 })();
 
+// --- Website chat (Dayline AI assistant) ---
+// Loads the Dayline chat widget after the visitor's first interaction (or after a few
+// seconds) so it never slows the first paint. The widget keeps its own state in
+// localStorage and sets no cookies. Opening it is tracked as `chat_open` in GA4,
+// Clarity and Bing.
+(function () {
+  var WIDGET_KEY = 'dlw_b29IYQzXCutR_OYKcH6lkCl77pub3u9oIRaOjC6_VsA';
+  var SRC = 'https://dayline.social/app/chat-widget.js';
+  if (!WIDGET_KEY || WIDGET_KEY.indexOf('dlw_') !== 0) return;
+  if (window.DaylineChat || document.querySelector('script[data-dayline-chat]')) return;
+  var started = false;
+  var events = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+  function track(name, params) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
+    try { if (typeof window.clarity === 'function') window.clarity('event', name); } catch (e) {}
+    try { window.uetq = window.uetq || []; window.uetq.push('event', name, { event_category: 'chat', event_label: params && params.page_path }); } catch (e) {}
+  }
+  function watch(tries) {
+    var host = document.querySelector('[data-dayline-chat-root]');
+    if (!host || !host.shadowRoot) {
+      if (tries < 40) setTimeout(function () { watch(tries + 1); }, 250);
+      return;
+    }
+    document.body.classList.add('has-dayline-chat');
+    var css = document.createElement('style');
+    css.textContent = '.root{bottom:var(--lo-chat-bottom,20px)!important}' +
+      '@media (max-width:768px){.teaser{display:none!important}}';
+    host.shadowRoot.appendChild(css);
+    var root = host.shadowRoot.querySelector('.root');
+    if (!root) return;
+    var open = root.classList.contains('is-open');
+    new MutationObserver(function () {
+      var now = root.classList.contains('is-open');
+      if (now && !open) track('chat_open', { page_path: location.pathname, chat_provider: 'dayline' });
+      open = now;
+      document.body.classList.toggle('dayline-chat-open', now);
+    }).observe(root, { attributes: true, attributeFilter: ['class'] });
+  }
+  function start() {
+    if (started) return;
+    started = true;
+    events.forEach(function (ev) { window.removeEventListener(ev, start, true); });
+    var s = document.createElement('script');
+    s.src = SRC;
+    s.async = true;
+    s.setAttribute('data-dayline-chat', WIDGET_KEY);
+    s.onload = function () { watch(0); };
+    document.body.appendChild(s);
+  }
+  events.forEach(function (ev) { window.addEventListener(ev, start, { capture: true, passive: true, once: true }); });
+  setTimeout(start, 4000);
+})();
+
 // --- Job application form (careers pages) ---
 // Checks every field as people fill it in and shows the problem under the
 // field, in the page's language (messages come from the form's data-msgs).
