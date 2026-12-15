@@ -1,0 +1,14 @@
+Pages audited: 293
+Pages with errors: 257
+Pages with warnings: 24
+Problem instances: 346
+
+Errors (pages per problem type):
+  og_locale_alternate_missing              251
+  description_length                       53
+  title_length                             17
+  webpage_description_differs              1
+
+Warnings (pages per problem type):
+  description_short_warning                21
+  title_short_warning                      3

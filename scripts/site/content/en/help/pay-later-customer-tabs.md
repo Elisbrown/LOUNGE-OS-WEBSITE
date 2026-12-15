@@ -4,7 +4,7 @@ type: help
 section: "Selling"
 order: 4
 title: "Customer Tabs and Pay Later (Credit Sales) in LoungeOS"
-description: "Put a sale on a customer's tab with Pay later, see who owes what and since when, and take tab payments in cash or mobile money in LoungeOS."
+description: "Put a sale on a customer's tab with Pay later in LoungeOS, see who owes what and since when, and take tab payments in cash or mobile money. Step-by-step guide."
 h1: "Customer tabs: pay later"
 lead: "Regulars who pay at the end of the month, a club with a running account, a shop's credit book: Pay later replaces the notebook."
 card_title: "Customer tabs (pay later)"

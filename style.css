@@ -4922,3 +4922,81 @@ body.menu-open .setup-help-pill {
   }
   .menu-toggle span { pointer-events: none; }
 }
+
+/* ============================================================
+   Home page test (seo/home-ab-test.md)
+   The script in the home page <head> sets html[data-hv] to a, b or c.
+   a: the full page (control). b: short page. c: business types first,
+   with WhatsApp as the second button. Other pages never get data-hv.
+   ============================================================ */
+.hv-only { display: none; }
+html[data-hv="b"] .hv-only.hv-b,
+html[data-hv="c"] .hv-only.hv-c { display: block; }
+html[data-hv="b"] .hero-actions .hv-only.hv-b,
+html[data-hv="c"] .hero-actions .hv-only.hv-c { display: inline-flex; }
+html[data-hv="b"] .hv-hide-b,
+html[data-hv="c"] .hv-hide-c,
+html[data-hv="b"] .hero .hero-video,
+html[data-hv="c"] .hero .hero-video,
+html[data-hv="b"] .page-hero .hero-video,
+html[data-hv="c"] .page-hero .hero-video { display: none !important; }
+.hv-why { padding: 4rem 1.5rem; background: var(--bg-secondary); }
+.hv-why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+.hv-why-card { background: var(--bg-primary); border: 1px solid var(--border-color, #e5e7eb); border-radius: 14px; padding: 1.5rem; text-align: left; }
+.hv-why-card h3 { font-size: 1.125rem; margin-bottom: 0.5rem; }
+.hv-why-card p { font-size: 0.95rem; line-height: 1.55; color: var(--text-secondary); margin: 0; }
+.hv-why-more { text-align: center; margin-top: 1.75rem; font-weight: 600; }
+@media (max-width: 768px) {
+  html[data-hv="b"] .hero > .hv-only.hv-b,
+  html[data-hv="c"] .hero > .hv-only.hv-c { display: block; }
+  .hv-why { padding: 2.75rem 1.25rem; }
+}
+.continent-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-top: 2rem; text-align: left; }
+.continent-card { background: var(--bg-primary); border: 1px solid var(--border-color, #e5e7eb); border-radius: 14px; padding: 1.5rem; }
+.continent-card h3 { font-size: 1.15rem; margin-bottom: 0.75rem; }
+.continent-card p { color: var(--text-secondary); line-height: 1.55; }
+.continent-card .link-pills { justify-content: flex-start; margin-top: 0.75rem; }
+.hero-subnote #heroPricingLink { font-weight: 600; }
+
+/* Sticky bar on phones (app.js), shown after the first screen */
+.sticky-cta { display: none; }
+@media (max-width: 768px) {
+  .hero > .hero-subnote { margin-top: 0; }
+  .sticky-cta {
+    position: fixed; left: 64px; right: 0; bottom: 0; z-index: 1450; border-top-left-radius: 14px;
+    display: flex; gap: 0.6rem; padding: 0.65rem 0.9rem calc(0.65rem + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.97); border-top: 1px solid var(--border-color, #e5e7eb);
+    box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.08);
+    transform: translateY(110%); transition: transform 0.25s ease;
+  }
+  .sticky-cta .btn { flex: 1; min-height: 46px; padding: 0.6rem 0.8rem; font-size: 0.95rem; }
+  .sticky-cta .btn-secondary { flex: 0 0 38%; }
+  body.has-sticky-cta .sticky-cta { transform: none; }
+  body.has-sticky-cta .wa-float,
+  body.has-sticky-cta .setup-help-pill { display: none; }
+  body.has-sticky-cta { padding-bottom: 72px; }
+}
+
+/* Phones: fewer floating buttons over the content.
+   The setup help pill repeats the WhatsApp button, so phones only keep
+   WhatsApp (and the sticky bar after the first screen). The country banner
+   moves to the top, under the menu, so it never covers buttons. */
+@media (max-width: 768px) {
+  .setup-help-pill { display: none !important; }
+  .locale-banner {
+    top: 64px; bottom: auto; left: 0.5rem; right: 0.5rem; transform: none;
+    max-width: none; font-size: 0.85rem; padding: 0.6rem 0.6rem 0.6rem 0.9rem;
+  }
+  .wa-float { bottom: 0.9rem; right: 0.9rem; }
+  .btn, .nav-menu a, .link-pills a, .faq summary { min-height: 44px; }
+  .link-pills a { display: inline-flex; align-items: center; }
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .section-title { font-size: clamp(1.5rem, 6.5vw, 2rem); }
+  .content-section, .faq, .pricing, .downloads, .ind-band { padding-left: 1.1rem; padding-right: 1.1rem; }
+}
+
+/* Hero kept short: on phones the chips go, so title, line, buttons fit the first screen */
+@media (max-width: 768px) {
+  .hero > .hero-benefits { display: none; }
+  .hero > .hero-subnote { margin-bottom: 0.5rem; }
+}

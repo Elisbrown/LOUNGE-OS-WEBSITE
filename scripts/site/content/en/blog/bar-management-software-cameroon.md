@@ -2,7 +2,7 @@
 url: /blog/bar-management-software-cameroon/
 type: blog
 title: "Bar Management Software in Cameroon: Crates, Bottles, Cash"
-description: "Bar management software for Cameroon: track crates and bottles, brewery deliveries, free drinks, waiter tabs and MoMo or Orange Money, even when the internet cuts."
+description: "Bar management software for Cameroon: track crates and bottles, brewery deliveries, free drinks, waiter tabs and MoMo or Orange Money, even when internet cuts."
 h1: "Bar management software in Cameroon: count every crate, bottle and franc"
 category: "Operations"
 lead: "A bar in Cameroon makes its money on volume and loses it in small amounts: a free round, a bottle declared broken, a MoMo payment that never arrived. Bar management software is how you see those leaks."

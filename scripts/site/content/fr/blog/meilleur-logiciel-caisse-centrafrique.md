@@ -3,7 +3,7 @@ url: /fr/blog/meilleur-logiciel-caisse-centrafrique/
 type: blog
 lang: fr
 title: "Meilleur logiciel de caisse en Centrafrique (2026) : Bangui"
-description: "Logiciels de caisse à Bangui en 2026 : caisses hors ligne malgré internet limité et groupes électrogènes, Orange Money, FCFA, boutiques, bars, cantines, auberges."
+description: "Logiciels de caisse à Bangui en 2026 : caisses hors ligne malgré internet limité et groupes électrogènes, Orange Money, FCFA, boutiques, bars et auberges."
 h1: "Les meilleurs logiciels de caisse en Centrafrique en 2026"
 category: "Guides d’achat"
 lead: "À Bangui, internet est limité, le groupe électrogène prend le relais du réseau et les espèces dominent encore. Une caisse pour la Centrafrique doit faire avec les trois, et laisser des comptes clairs pour le propriétaire, le gérant et les bailleurs."

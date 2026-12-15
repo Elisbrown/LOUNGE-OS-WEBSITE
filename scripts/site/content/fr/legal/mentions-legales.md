@@ -2,7 +2,7 @@
 url: /fr/mentions-legales/
 type: core
 lang: fr
-title: "Mentions légales | LoungeOS"
+title: "Mentions légales : éditeur, hébergement et marques | LoungeOS"
 description: "Mentions légales de LoungeOS et loungeos.app : éditeur Sigalix, hébergement, propriété intellectuelle, marques, traduction automatique et avertissements."
 h1: "Mentions légales"
 label: "Mentions légales"

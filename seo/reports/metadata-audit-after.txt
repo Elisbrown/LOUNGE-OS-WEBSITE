@@ -1,0 +1,10 @@
+Pages audited: 293
+Pages with errors: 0
+Pages with warnings: 0
+Problem instances: 0
+
+Errors (pages per problem type):
+  none
+
+Warnings (pages per problem type):
+  none

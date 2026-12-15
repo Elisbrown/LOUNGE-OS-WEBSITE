@@ -3,7 +3,7 @@ url: /fr/blog/alternatives-a-square/
 type: blog
 lang: fr
 title: "Alternatives à Square pour restaurants et bars (2026)"
-description: "Square n'encaisse les cartes que dans huit pays et vous lie à ses paiements. Les meilleures alternatives à Square pour restaurants et bars."
+description: "Square n'encaisse les cartes que dans huit pays et vous lie à ses paiements. Les meilleures alternatives à Square pour restaurants, bars et boutiques en 2026."
 h1: "Alternatives à Square : que choisir quand Square n'est pas vendu dans votre pays"
 category: "Guides d’achat"
 lead: "Square est soigné et rapide à installer, mais ses paiements par carte ne fonctionnent que dans huit pays et ses fonctions restaurant passent par des formules payantes et des options par appareil. Voici les alternatives, prix vérifiés en novembre 2026."

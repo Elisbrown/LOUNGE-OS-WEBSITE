@@ -2,7 +2,7 @@
 url: /blog/best-pos-software-kenya/
 type: blog
 title: "Best POS Software in Kenya (2026): M-Pesa, eTIMS, Offline"
-description: "The best POS software in Kenya in 2026 for restaurants, bars, shops and hotels: M-Pesa till and paybill references, eTIMS explained honestly, KES and offline tills."
+description: "The best POS software in Kenya in 2026 for restaurants, bars, shops and hotels: M-Pesa till and paybill references, eTIMS explained, KES and offline tills."
 h1: "The best POS software in Kenya in 2026"
 category: "Africa"
 lead: "In Nairobi and Mombasa every POS conversation turns to two words: M-Pesa and eTIMS. Here is how to choose a POS that controls your staff, stock and cash, and how eTIMS fits next to it, without pretending one tool does everything."

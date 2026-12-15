@@ -3,7 +3,7 @@ url: /fr/blog/commande-qr-code-restaurant/
 type: blog
 lang: fr
 title: "Commande par QR code au restaurant et au bar : le guide pratique"
-description: "Faut-il laisser vos clients commander avec un QR code ? Comment ça marche, ce que ça coûte, où ça échoue, et comment le lancer sans perdre le contrôle de la salle."
+description: "Faut-il laisser vos clients commander par QR code ? Comment ça marche, ce que ça coûte, où ça échoue et comment le lancer sans perdre le contrôle de la salle."
 h1: "La commande par QR code au restaurant et au bar : le guide pratique"
 category: "Opérations"
 lead: "Le menu QR est passé de solution de crise à un moyen de vendre plus de tournées sur une terrasse pleine. Bien fait, le client commande plus vite et l'équipe marche moins. Mal fait, la cuisine reçoit des commandes fantômes."

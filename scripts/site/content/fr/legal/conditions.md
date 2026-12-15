@@ -2,7 +2,7 @@
 url: /fr/conditions/
 type: core
 lang: fr
-title: "Conditions d'utilisation | LoungeOS"
+title: "Conditions d'utilisation du logiciel de caisse LoungeOS"
 description: "Conditions d'utilisation de LoungeOS : essai gratuit, formules, paiements et frais de plateforme, lecture seule, hors ligne, vos données et responsabilité."
 h1: "Conditions d'utilisation"
 label: "Mentions légales"

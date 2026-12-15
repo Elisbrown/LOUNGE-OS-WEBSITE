@@ -2,7 +2,7 @@
 url: /blog/wholesale-distribution-pos-software/
 type: blog
 title: "Wholesale and Distribution POS Software (2026)"
-description: "What a wholesaler needs: customer credit, cartons and packs, several depots and accounting. LoungeOS, Odoo, Zoho and ERPNext compared."
+description: "What a wholesaler or distributor needs: customer credit, cartons and packs, several depots and accounting. LoungeOS, Odoo, Zoho and ERPNext compared for 2026."
 h1: "Wholesale and distribution POS software in 2026"
 category: "POS buying guides"
 lead: "A wholesaler lives on credit: retailers take goods all week and pay in parts. The right software tracks every balance, every carton and every depot. Here is how the options compare."

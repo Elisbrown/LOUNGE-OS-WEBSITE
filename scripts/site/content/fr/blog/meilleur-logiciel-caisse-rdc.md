@@ -3,7 +3,7 @@ url: /fr/blog/meilleur-logiciel-caisse-rdc/
 type: blog
 lang: fr
 title: "Meilleur logiciel de caisse en RDC (2026) : Kinshasa"
-description: "Le meilleur logiciel de caisse en RDC en 2026 pour restaurants, bars et boutiques : coupures, M-Pesa, Orange et Airtel Money, dollars et francs, facture normalisée."
+description: "Le meilleur logiciel de caisse en RDC en 2026 pour restaurants, bars et boutiques : coupures, M-Pesa, Orange et Airtel Money, dollars et francs congolais."
 h1: "Le meilleur logiciel de caisse en RDC en 2026"
 category: "Afrique"
 lead: "À Kinshasa, une caisse doit tenir pendant les délestages de la SNEL, enregistrer M-Pesa, Orange Money et Airtel Money, et vivre avec des prix affichés en dollars et payés en francs. Voici comment se comparent les solutions, et comment les paramétrer honnêtement."

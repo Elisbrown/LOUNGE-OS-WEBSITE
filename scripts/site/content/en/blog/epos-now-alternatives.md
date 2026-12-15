@@ -2,7 +2,7 @@
 url: /blog/epos-now-alternatives/
 type: blog
 title: "Epos Now Alternatives for Restaurants and Bars (2026)"
-description: "Epos Now sells POS hardware bundles with its own payments. Alternatives for restaurants, bars and shops that want to use their own devices."
+description: "Epos Now sells POS hardware bundles tied to its own payments. The best Epos Now alternatives for restaurants, bars and shops that want to use their own devices."
 h1: "Epos Now alternatives: a restaurant POS without buying a hardware bundle"
 category: "POS buying guides"
 lead: "Epos Now is a hardware-first point of sale sold in the UK, US, Nigeria, the UAE and other markets. If you want software that runs on the computers and tablets you already have, here are the alternatives, checked in November 2026."

@@ -895,42 +895,121 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
   document.body.appendChild(a);
 })();
 
-// --- Lead tracking ---
-// Sends a Google Analytics event for each step towards a customer: trial and
-// sign-in clicks, app downloads, and contact clicks (email, phone, WhatsApp).
-// Mark them as key events in GA4 (Admin > Events) to see them as conversions.
+// --- Click tracking (every link and button) ---
+// Full list and setup steps: seo/tracking-events.md
+// Each click on a link or button sends one named event to Google Analytics
+// and the same name to Microsoft Clarity (custom event):
+//   start_trial, book_demo, whatsapp_click, phone_click, email_click,
+//   download_windows, download_mac, download_android, download_page_click,
+//   pricing_click, plan_select, language_switch, nav_click, footer_click,
+//   guide_click, outbound_click, internal_click, button_click
+// Trial, demo and contact clicks also send generate_lead (method = trial,
+// demo, whatsapp, phone or email). Page events: pricing_view (pricing page
+// opened or the home pricing section seen) and compare_view (comparison pages).
+// Every event carries placement (where on the page, e.g. hero, nav, footer,
+// pricing, sticky_bar), page_path, page_lang, click_id, link_text and link_url;
+// home_variant is added to every event by the home page test.
+// Analytics and Clarity only run once the visitor accepts the cookie banner.
 (function () {
+  var lang = (document.documentElement.lang || 'en').slice(0, 2);
   function send(name, params) {
+    params = Object.assign({ page_path: location.pathname, page_lang: lang }, params || {});
     try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
+    try { if (typeof window.clarity === 'function') window.clarity('event', name); } catch (e) {}
   }
-  function where(a) {
-    var tracked = a.closest('[data-track]');
-    if (tracked) return tracked.getAttribute('data-track');
-    var box = a.closest('section[id], nav, footer, header');
+  window.loTrack = send;
+  function where(el) {
+    var tracked = el.closest('[data-track-area]');
+    if (tracked) return tracked.getAttribute('data-track-area');
+    if (el.closest('.hero, .page-hero')) return 'hero';
+    var box = el.closest('section[id], nav, footer, header, aside');
     if (!box) return 'page';
-    return box.id || box.tagName.toLowerCase();
+    return box.id || (box.className && String(box.className).split(' ')[0]) || box.tagName.toLowerCase();
+  }
+  function eventFor(el, href) {
+    if (el.getAttribute('data-track') === 'book_demo') return ['book_demo', 'demo'];
+    if (/^https:\/\/app\.loungeos\.app/.test(href)) return ['start_trial', 'trial'];
+    if (/^https:\/\/(wa\.me|api\.whatsapp\.com)/.test(href)) return ['whatsapp_click', 'whatsapp'];
+    if (/^tel:/.test(href)) return ['phone_click', 'phone'];
+    if (/^mailto:/.test(href)) return ['email_click', 'email'];
+    if (/releases\/(latest\/)?download\//.test(href)) {
+      var f = href.split('/').pop();
+      return [/\.exe$/.test(f) ? 'download_windows' : /\.dmg$/.test(f) ? 'download_mac' : /\.apk$/.test(f) ? 'download_android' : 'download_other'];
+    }
+    if (/^\/(fr\/telecharger|download)\//.test(href)) return ['download_page_click'];
+    if (/^\/(fr\/tarifs|pricing)\//.test(href)) return ['pricing_click'];
+    if (el.closest('.lang-switch, .language-selector, .lang-menu, #langMenu, [data-lang-option]') || (el.hasAttribute('hreflang') && el.getAttribute('hreflang') !== lang)) return ['language_switch'];
+    if (el.closest('footer')) return ['footer_click'];
+    if (el.closest('nav, .nav-menu, .mobile-menu')) return ['nav_click'];
+    if (/^\/(fr\/)?blog\//.test(href)) return ['guide_click'];
+    if (/^https?:\/\//.test(href) && !/^https?:\/\/(www\.)?loungeos\.app/.test(href)) return ['outbound_click'];
+    if (href && href.charAt(0) !== '#') return ['internal_click'];
+    return ['button_click'];
   }
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href]');
-    if (!a) return;
-    var href = a.getAttribute('href') || '';
-    var base = { link_text: (a.textContent || '').trim().slice(0, 60), page_path: location.pathname, placement: where(a) };
-    if (/^https:\/\/app\.loungeos\.app/.test(href)) {
-      send('start_trial_click', base);
-      send('generate_lead', Object.assign({ method: 'trial' }, base));
-    } else if (/releases\/(latest\/)?download\//.test(href)) {
-      var file = href.split('/').pop();
-      send('file_download', Object.assign({ file_name: file, platform: /\.exe$/.test(file) ? 'windows' : /\.dmg$/.test(file) ? 'mac' : /\.apk$/.test(file) ? 'android' : 'other' }, base));
-    } else if (/^mailto:/.test(href)) {
-      send('contact_click', Object.assign({ method: 'email', contact: href.slice(7).split('?')[0] }, base));
-    } else if (/^tel:/.test(href)) {
-      send('contact_click', Object.assign({ method: 'phone' }, base));
-    } else if (/^https:\/\/(wa\.me|api\.whatsapp\.com)/.test(href)) {
-      send('contact_click', Object.assign({ method: 'whatsapp' }, base));
-    } else if (/^https:\/\/account\.loungeos\.app/.test(href)) {
-      send('account_click', base);
+    var el = e.target.closest && e.target.closest('a[href], button, [role="button"], summary');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var ev = eventFor(el, href);
+    var params = {
+      click_id: el.id || el.getAttribute('data-track') || '',
+      link_text: (el.textContent || el.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim().slice(0, 80),
+      link_url: href.slice(0, 200),
+      placement: where(el)
+    };
+    send(ev[0], params);
+    if (ev[0] === 'start_trial') {
+      var card = el.closest('.pricing-card, .plan-card, .plan, [data-plan]');
+      if (card) {
+        var h = card.querySelector('h3, h2, .plan-name');
+        send('plan_select', Object.assign({ plan: card.getAttribute('data-plan') || (h ? h.textContent.trim().slice(0, 40) : '') }, params));
+      }
     }
+    if (ev[1]) send('generate_lead', Object.assign({ method: ev[1] }, params));
   }, true);
+  // Language menu (it calls window.changeLanguage)
+  var change = window.changeLanguage;
+  if (typeof change === 'function') {
+    window.changeLanguage = function (to) {
+      send('language_switch', { language: to, placement: 'language_menu' });
+      return change.apply(this, arguments);
+    };
+  }
+  // Page events
+  if (/^\/(fr\/tarifs|pricing)\/$/.test(location.pathname)) send('pricing_view', { placement: 'pricing_page' });
+  if (/^\/(fr\/)?(compare|comparer|comparatif)\//.test(location.pathname)) send('compare_view', { placement: 'compare_page' });
+  var pricing = document.getElementById('pricing') || document.getElementById('tarifs');
+  if (pricing && 'IntersectionObserver' in window) {
+    var seen = false, io = new IntersectionObserver(function (list) {
+      if (!seen && list[0].isIntersecting) { seen = true; send('pricing_view', { placement: 'home_pricing' }); io.disconnect(); }
+    }, { threshold: 0.3 });
+    io.observe(pricing);
+  }
+})();
+
+// --- Sticky bar on phones ---
+// After the visitor scrolls past the first screen, phones show a bar at the
+// bottom with the free trial and WhatsApp. Clicks are tracked with
+// placement = sticky_bar.
+(function () {
+  if (document.querySelector('.sticky-cta')) return;
+  var fr = (document.documentElement.lang || '').slice(0, 2) === 'fr';
+  var bar = document.createElement('div');
+  bar.className = 'sticky-cta';
+  bar.setAttribute('data-track-area', 'sticky_bar');
+  bar.setAttribute('aria-label', fr ? 'Essai gratuit et démo' : 'Free trial and demo');
+  bar.innerHTML = '<a class="btn btn-primary" id="stickyTrialBtn" href="https://app.loungeos.app/login">' + (fr ? 'Essai gratuit' : 'Start free trial') + '</a>'
+    + '<a class="btn btn-secondary" id="stickyDemoBtn" data-track="book_demo" target="_blank" rel="noopener" href="https://wa.me/237689699688?text='
+    + encodeURIComponent(fr ? 'Bonjour, je souhaite réserver une démo gratuite de LoungeOS.' : 'Hello, I would like to book a free LoungeOS demo.') + '">' + (fr ? 'Démo gratuite' : 'Free demo') + '</a>';
+  document.body.appendChild(bar);
+  var shown = false;
+  function check() {
+    var on = window.innerWidth <= 768 && window.scrollY > window.innerHeight * 0.9;
+    if (on !== shown) { shown = on; document.body.classList.toggle('has-sticky-cta', on); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  window.addEventListener('resize', check);
+  check();
 })();
 
 // --- Article engagement tracking ---
@@ -990,7 +1069,7 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
     } else if (a.closest('[data-track="related"]')) {
       send('related_click', { link_url: href, link_text: text });
     } else if (a.closest('[data-track="cta"]')) {
-      send('article_cta_click', { link_url: href, link_text: text });
+      send('guide_cta', { link_url: href, link_text: text });
     } else if (art.contains(a) && href.charAt(0) === '/') {
       send('internal_link_click', { link_url: href, link_text: text });
     } else if (art.contains(a) && /^https?:/.test(href)) {
@@ -1450,4 +1529,48 @@ gtBannerObserver.observe(document.documentElement, { childList: true, subtree: t
       try { if (typeof window.gtag === 'function') window.gtag('event', 'video_play', { video_id: id, page_path: location.pathname }); } catch (x) {}
     });
   });
+})();
+
+// --- Home page test (seo/home-ab-test.md) ---
+// The home page picks version a, b or c in its <head> (window.loHomeVariant).
+// Every page then tags Google Analytics (home_variant on every event, and a
+// user property) and Microsoft Clarity (custom tag home_variant) so trial and
+// contact clicks can be compared per version, on the home page and on the pages
+// visitors open after it. The version is kept in a first-party cookie (lo_hv,
+// 90 days) only once the visitor has accepted analytics in the cookie banner.
+(function () {
+  var NAMES = { a: 'a_full', b: 'b_short', c: 'c_business_first' };
+  var forced = /[?&]hv=[abc](?:&|$)/.test(location.search);
+  var fromCookie = (document.cookie.match(/(?:^|; )lo_hv=([abc])/) || [])[1];
+  var v = window.loHomeVariant || fromCookie;
+  if (!v || !NAMES[v]) return;
+  var label = NAMES[v];
+  try {
+    if (typeof window.gtag === 'function') {
+      window.gtag('set', { home_variant: label });
+      window.gtag('set', 'user_properties', { home_variant: label });
+      if (window.loHomeVariant) window.gtag('event', 'home_variant_view', { home_variant: label, page_path: location.pathname, forced: forced ? 'yes' : 'no' });
+    }
+  } catch (e) {}
+  try { if (typeof window.clarity === 'function') window.clarity('set', 'home_variant', label); } catch (e) {}
+  if (!window.loHomeVariant || forced || fromCookie) return;
+
+  function consented() {
+    try {
+      var list = window.UC_UI && window.UC_UI.getServicesBaseInfo && window.UC_UI.getServicesBaseInfo();
+      return !!(list && list.some(function (s) {
+        return /clarity|google analytics/i.test(s.name || '') && s.consent && s.consent.status;
+      }));
+    } catch (e) { return false; }
+  }
+  function keep() {
+    if (!consented()) return false;
+    document.cookie = 'lo_hv=' + v + '; Max-Age=7776000; Path=/; SameSite=Lax; Secure';
+    return true;
+  }
+  if (keep()) return;
+  ['UC_UI_INITIALIZED', 'UC_UI_CMP_EVENT', 'UC_UI_VIEW_CHANGED', 'ucEvent'].forEach(function (n) {
+    window.addEventListener(n, function () { setTimeout(keep, 300); });
+  });
+  var tries = 0, timer = setInterval(function () { if (keep() || ++tries > 40) clearInterval(timer); }, 3000);
 })();

@@ -3,7 +3,7 @@ url: /fr/blog/logiciel-gestion-boite-de-nuit/
 type: blog
 lang: fr
 title: "Logiciel de gestion de boîte de nuit : le guide pratique"
-description: "Logiciel de gestion de boîte de nuit : commandes rapides au bar, tables VIP, service bouteille, entrées à la porte, plusieurs bars, contrôle de caisse et clôture."
+description: "Logiciel de gestion de boîte de nuit : commandes rapides au bar, tables VIP, service bouteille, entrées, plusieurs bars, contrôle de caisse et clôture du soir."
 h1: "Logiciel de gestion de boîte de nuit : boissons rapides, carré VIP et clôture nette"
 category: "Opérations"
 lead: "Une boîte de nuit fait l'essentiel de son chiffre en quatre heures, dans le noir, avec la musique à fond et du monde à chaque bar. Son logiciel doit aller plus vite que la file d'attente et être plus strict que le barman le plus pressé."

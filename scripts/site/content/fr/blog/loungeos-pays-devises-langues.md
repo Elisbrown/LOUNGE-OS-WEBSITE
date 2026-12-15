@@ -2,7 +2,7 @@
 url: /fr/blog/loungeos-pays-devises-langues/
 type: blog
 lang: fr
-title: "LoungeOS : dans quels pays, quelles devises, langues et paiements ?"
+title: "LoungeOS : pays, devises, langues et moyens de paiement acceptés"
 description: "Dans quels pays utiliser LoungeOS, quelles devises et langues, comment payer en FCFA ou en dollars, quels appareils, et ce que le logiciel ne fait pas."
 h1: "Où fonctionne LoungeOS : pays, devises, langues et facturation"
 category: "Afrique"

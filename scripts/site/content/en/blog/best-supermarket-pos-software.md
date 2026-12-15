@@ -2,7 +2,7 @@
 url: /blog/best-supermarket-pos-software/
 type: blog
 title: "Best Supermarket and Grocery POS Software (2026)"
-description: "What a supermarket or mini-market needs from its POS: fast barcode checkout, several tills, stock and cash control. LoungeOS, Loyverse, Odoo and uniCenta compared."
+description: "What a supermarket or mini-market needs from its POS: fast barcode checkout, several tills, stock and cash control. LoungeOS, Loyverse, Odoo, uniCenta compared."
 h1: "The best supermarket and grocery POS software in 2026"
 category: "POS buying guides"
 lead: "In a supermarket the till decides everything: how long the queue is, whether the shelves are full, and whether the cash balances at closing. Here is how the main options compare, checked in November 2026."

@@ -22,7 +22,7 @@ from bs4 import BeautifulSoup
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
-from seo_update import social_tags, version_links  # noqa: E402
+from seo_update import og_slug, social_tags, version_links  # noqa: E402
 CONTENT = os.path.join(HERE, "content")
 SITE = "https://loungeos.app"
 TODAY = dt.date(2026, 10, 8)
@@ -40,6 +40,9 @@ WIN_DOWNLOAD = "/download/"
 SUPPORT_PHONE = "+237 689 699 688"
 SUPPORT_LINK = ('<a href="https://wa.me/237689699688" target="_blank" rel="noopener">WhatsApp '
                 + SUPPORT_PHONE + '</a> (<a href="tel:+237689699688">call</a>)')
+SUPPORT_LINK_FR = SUPPORT_LINK.replace(">call<", ">appeler<")
+# Home page test (seo/home-ab-test.md): the script that picks version a, b or c
+AB_HEAD = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ab_head.html"), encoding="utf-8").read()
 # Hand-maintained pages that generated pages may reference as hreflang alternates
 MANUAL_PAGES = {"/", "/solutions/", "/fr/solutions/"}
 LENIENT = bool(os.environ.get("LENIENT"))
@@ -744,6 +747,13 @@ SOFTWARE = {
                    SITE + "/images/screens/loungeos-inventory-dashboard.webp"],
     "offers": plan_offers(),
 }
+
+
+def share_card(url):
+    """Absolute URL of the page's 1200x630 share card (images/og/<slug>.webp), or None."""
+    slug = og_slug(url)
+    path = os.path.join(HERE, "..", "..", "images", "og", slug + ".webp")
+    return f"{SITE}/images/og/{slug}.webp" if os.path.exists(path) else None
 
 
 def breadcrumb_node(url, crumbs):
@@ -1522,7 +1532,7 @@ def solutions_index(lang):
         "alternates": {"en": SOLUTIONS_URL["en"], "fr": SOLUTIONS_URL["fr"]},
         "title": ("Logiciel de caisse pour chaque type de commerce | LoungeOS" if fr else
                   "POS for Every Kind of Business: Food, Shops, Hotels | LoungeOS"),
-        "description": ("Restaurant, bar, hôtel, boutique de vêtements, supermarché, pharmacie, quincaillerie ou commerce de gros : choisissez votre activité et voyez ses écrans et ses prix."
+        "description": ("Restaurant, bar, hôtel, boutique, supermarché, pharmacie, quincaillerie ou commerce de gros : choisissez votre activité et voyez ses écrans et ses prix."
                         if fr else
                         "Restaurant, bar, hotel, clothes shop, supermarket, pharmacy, hardware store or wholesale: pick your kind of business and see its screens and its prices."),
         "h1": "Une caisse taillée pour votre activité" if fr else "A point of sale made for your kind of business",
@@ -1674,6 +1684,9 @@ def head_html(page, graph):
         lines.append(f'    <link rel="alternate" hreflang="x-default" href="{SITE}{default}" />')
         alts = "\n".join(lines) + "\n"
     og_type = "article" if page["type"] == "blog" else "website"
+    # og:locale:alternate for each translation, so share previews know the other language
+    loc_alts = "".join(f'    <meta property="og:locale:alternate" content="{T[l]["og_locale"]}" />\n'
+                       for l in sorted(page["alternates"]) if l != lang and l in T)
     art = ""
     if page["type"] == "blog":
         art = (f'    <meta property="article:published_time" content="{page["published"]}" />\n'
@@ -1689,14 +1702,14 @@ def head_html(page, graph):
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{esc(page['title'])}</title>
+{AB_HEAD if page.get("type") == "home-fr" else ""}    <title>{esc(page['title'])}</title>
     <meta name="description" content="{esc(page['description'])}" />
     <meta name="robots" content="{robots}" />
     <link rel="canonical" href="{url}" />
 {alts}    <meta property="og:type" content="{og_type}" />
     <meta property="og:site_name" content="LoungeOS" />
     <meta property="og:locale" content="{t['og_locale']}" />
-    <meta property="og:title" content="{esc(og_title)}" />
+{loc_alts}    <meta property="og:title" content="{esc(og_title)}" />
     <meta property="og:description" content="{esc(page['description'])}" />
     <meta property="og:url" content="{url}" />
     <meta property="og:image" content="{SITE}/images/og-loungeos.jpg" />
@@ -1726,6 +1739,11 @@ def head_html(page, graph):
   </head>"""
 
 
+HOME_FR_DL = '<p class="help-line"><a href="/fr/telecharger/" id="heroDownloadLink">Télécharger pour Windows, Mac ou Android</a></p>'
+HV_BOOK_FR = ('<a href="https://wa.me/237689699688?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20d%C3%A9mo%20gratuite%20de%20LoungeOS."'
+              ' target="_blank" rel="noopener" class="btn btn-secondary btn-lg" id="heroBookBtn" data-track="book_demo">Réserver une démo gratuite</a>')
+
+
 def hero_html(page, crumbs, minutes=None):
     lang = page["lang"]
     t = T[lang]
@@ -1739,6 +1757,9 @@ def hero_html(page, crumbs, minutes=None):
     bc = f'<nav class="breadcrumbs" aria-label="Breadcrumb">{bc}</nav>' if len(crumbs) > 1 else ""
     label = f'<p class="section-label">{page.get("category") or page.get("label", "")}</p>' if (page.get("category") or page.get("label")) else ""
     lead = f'<p class="lead">{page["lead"]}</p>' if page.get("lead") else ""
+    if page.get("lead_short"):
+        lead = (f'<p class="lead hv-only hv-b hv-c">{page["lead_short"]}</p>\n        '
+                + lead.replace('<p class="lead">', '<p class="lead hv-hide-b hv-hide-c">', 1))
     if page["type"] == "help":
         meta = (f'<div class="article-meta"><span>{t["help_for"]} LoungeOS {APP_VERSION}</span>'
                 f'<span>{t["updated"]} <time datetime="{page["modified"]}" data-auto="modified">{fmt_date(page["modified"], lang)}</time></span>'
@@ -1757,10 +1778,10 @@ def hero_html(page, crumbs, minutes=None):
         sec_label, sec_url = page.get("hero_secondary") or (t["see_pricing"], "/fr/tarifs/" if lang == "fr" else "/pricing/")
         actions = f"""<div class="hero-actions">
           <a href="{SIGNUP}" class="btn btn-primary btn-lg">{t['start_trial']} {ARROW}</a>
-          <a href="{sec_url}" class="btn btn-secondary btn-lg">{sec_label}</a>
+          {HV_BOOK_FR if page['type'] == 'home-fr' else f'<a href="{sec_url}" class="btn btn-secondary btn-lg">{sec_label}</a>'}
         </div>
-        <p class="trust-line">{t['trust']}</p>
-        <p class="help-line">{t['setup_help']} {SUPPORT_LINK}</p>""" if not page.get("no_hero_cta") else ""
+        <p class="trust-line">{page.get('trust') or t['trust']}</p>
+        {HOME_FR_DL if page['type'] == 'home-fr' else f'<p class="help-line">{t["setup_help"]} {SUPPORT_LINK_FR if lang == "fr" else SUPPORT_LINK}</p>'}""" if not page.get("no_hero_cta") else ""
         media = ""
         if page.get("video"):
             media = video_html(lang)
@@ -1769,7 +1790,7 @@ def hero_html(page, crumbs, minutes=None):
     return f"""      <header class="page-hero">
         {bc}
         {label}
-        <h1>{page['h1']}</h1>
+        <h1>{(f'<span class="hv-hide-c">{page["h1"]}</span><span class="hv-only hv-c">{page["h1_c"]}</span>') if page.get('h1_c') else page['h1']}</h1>
         {lead}
         {meta}
         {actions}
@@ -1838,8 +1859,10 @@ def build_page(page, by_url, pages):
         graph.append(video_ld(lang, SITE + url))
     if page["type"] == "blog":
         img = f"{SITE}/images/screens/{page.get('image', 'loungeos-pos-order-screen')}.webp"
+        card = share_card(url)
         art = {"@type": "BlogPosting", "@id": SITE + url + "#article", "headline": page["h1"],
-               "description": page["description"], "image": [img, SITE + "/images/og-loungeos.jpg"],
+               "description": page["description"],
+               "image": [x for x in (card, img, SITE + "/images/og-loungeos.jpg") if x],
                "datePublished": page["published"], "dateModified": page["modified"],
                "author": {"@type": "Organization", "@id": ORG_ID, "name": "LoungeOS", "url": SITE + "/about/"},
                "publisher": {"@id": ORG_ID}, "mainEntityOfPage": {"@id": SITE + url + "#webpage"},
@@ -1855,7 +1878,8 @@ def build_page(page, by_url, pages):
                       "dateModified": page["modified"], "datePublished": page.get("published", page["modified"]),
                       "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
                       "mainEntityOfPage": {"@id": SITE + url + "#webpage"},
-                      "image": f"{SITE}/images/screens/{page.get('image', 'loungeos-pos-order-screen')}.webp",
+                      "image": [x for x in (share_card(url),
+                                            f"{SITE}/images/screens/{page.get('image', 'loungeos-pos-order-screen')}.webp") if x],
                       "about": {"@id": SOFTWARE_ID}, "proficiencyLevel": "Beginner"})
     if page.get("job"):
         page["_html"] = body
@@ -2013,7 +2037,7 @@ def blog_index(pages, by_url):
     page = {
         "url": "/blog/", "lang": "en", "type": "blog-index", "alternates": {},
         "title": "LoungeOS Blog: Restaurant, Bar & Lounge Management Guides",
-        "description": "Practical guides on restaurant POS systems, offline operations, theft prevention, inventory, food cost, kitchen display systems, mobile money and running hospitality businesses in Africa.",
+        "description": "Practical guides for restaurants, bars, hotels and shops in Africa: choosing a POS, offline selling, theft, stock, food cost, mobile money and accounting.",
         "h1": "Guides for running a tighter restaurant, bar or lounge",
         "lead": "Practical, numbers-first guides on POS systems, loss prevention, inventory, accounting and running service when the power or internet goes down.",
         "label": "LoungeOS Blog", "modified": max(p["modified"] for p in posts),
@@ -2102,9 +2126,9 @@ def main():
         open(path, "w", encoding="utf-8").write(social_tags(version_links(out, repo), repo))
     for r in sorted(report):
         flag = ""
-        if r[4] > 65:
-            flag += " TITLE>65"
-        if not 110 <= r[5] <= 165:
+        if not 30 <= r[4] <= 65:
+            flag += f" TITLE={r[4]}"
+        if not 110 <= r[5] <= 160:
             flag += f" DESC={r[5]}"
         print(f"{r[0]:55} {r[1]} {r[2]:8} {r[3]:5}w{flag}")
     print(len(report), "pages")

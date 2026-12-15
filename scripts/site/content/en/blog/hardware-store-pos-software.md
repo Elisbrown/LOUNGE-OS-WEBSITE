@@ -2,7 +2,7 @@
 url: /blog/hardware-store-pos-software/
 type: blog
 title: "Hardware Store POS and Inventory Software (2026)"
-description: "What a hardware store needs: thousands of items, builder credit, fixed prices and several shops. Four POS and inventory options compared."
+description: "What a hardware store needs from its POS: thousands of items, builder credit, fixed prices, stock counts and several shops. Four POS and stock apps compared."
 h1: "Hardware store POS and inventory software in 2026"
 category: "POS buying guides"
 lead: "A hardware store sells thousands of items, gives credit to builders and depends on the owner knowing every price. Software has to replace that memory. Here is how the options compare."

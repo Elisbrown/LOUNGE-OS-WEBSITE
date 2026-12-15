@@ -5,7 +5,7 @@ lang: fr
 section: "Argent et rapports"
 order: 2
 title: "Comptabilité LoungeOS : journaux, compte de résultat, bilan"
-description: "Comment LoungeOS tient vos comptes : écritures automatiques pour les ventes, paiements et dépenses, plan comptable, compte de résultat, bilan et flux de trésorerie."
+description: "Comment LoungeOS tient vos comptes : écritures automatiques des ventes, paiements et dépenses, plan comptable, compte de résultat, bilan et flux de trésorerie."
 h1: "Comptabilité : journaux et états financiers"
 lead: "Chaque vente, paiement sur compte, remboursement et dépense passe sa propre écriture en partie double. Votre comptable obtient compte de résultat, bilan et flux de trésorerie sans rien ressaisir."
 card_title: "Comptabilité et états financiers"

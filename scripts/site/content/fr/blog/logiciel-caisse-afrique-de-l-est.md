@@ -2,7 +2,7 @@
 url: /fr/blog/logiciel-caisse-afrique-de-l-est/
 type: blog
 lang: fr
-title: "Logiciel de caisse en Afrique de l'Est et RDC : M-Pesa, eTIMS, EBM"
+title: "Logiciel de caisse en Afrique de l'Est et RDC : M-Pesa et eTIMS"
 description: "Choisir un logiciel de caisse en RDC, au Rwanda, au Burundi, au Kenya ou en Ouganda : M-Pesa, MTN MoMo, Airtel Money, hors ligne et règles fiscales."
 h1: "Logiciel de caisse en Afrique de l'Est et en RDC : paiements, hors ligne et fiscalité"
 category: "Afrique"

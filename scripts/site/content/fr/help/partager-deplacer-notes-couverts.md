@@ -5,7 +5,7 @@ lang: fr
 section: "Vendre"
 order: 3
 title: "Partager l'addition, changer de table, notes et couverts"
-description: "Partager l'addition (parts égales, montants, par article), payer avec deux moyens, changer de table, fusionner, notes et couverts."
+description: "Dans LoungeOS : partager l'addition (parts égales, montants, par article), payer avec deux moyens, changer de table, fusionner des notes, notes et couverts."
 h1: "Partager, déplacer, notes et couverts"
 lead: "Tout ce qui arrive à une table pendant le service : l'addition partagée, le changement de table, la note pour la cuisine."
 card_title: "Partager, déplacer, notes et couverts"

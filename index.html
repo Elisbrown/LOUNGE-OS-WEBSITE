@@ -3,6 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Home page test (seo/home-ab-test.md): picks version a, b or c before the page draws -->
+    <script>
+      (function () {
+        var d = document.documentElement, v,
+          q = location.search.match(/[?&]hv=([abc])(?:&|$)/),
+          c = document.cookie.match(/(?:^|; )lo_hv=([abc])/);
+        if (/bot|crawl|spider|slurp|bingpreview|yandex|duckduck|baidu|facebookexternalhit|lighthouse|headless|preview/i.test(navigator.userAgent)) v = "a";
+        else if (q) v = q[1];
+        else if (c) v = c[1];
+        else v = "abc".charAt(Math.floor(Math.random() * 3));
+        d.setAttribute("data-hv", v);
+        window.loHomeVariant = v;
+        if (q) { var m = document.createElement("meta"); m.name = "robots"; m.content = "noindex, follow"; document.head.appendChild(m); }
+      })();
+    </script>
     <title>LoungeOS | POS for Restaurants, Bars, Hotels, Shops &amp; More</title>
     <meta name="description" content="POS and business management for restaurants, bars, hotels, shops and supermarkets. Web, Windows, Mac and Android. Sells offline on desktop. 14-day free trial." />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -36,7 +51,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/style.css?v=1bee1ef275" />
+    <link rel="stylesheet" href="/style.css?v=3c01b8dd42" />
     <link rel="preload" as="image" href="/images/video/launch-poster.webp" imagesrcset="/images/video/launch-poster-800.webp 800w, /images/video/launch-poster.webp 1600w" imagesizes="(max-width: 1100px) 100vw, 1100px" fetchpriority="high" />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -433,7 +448,7 @@
       "@id": "https://loungeos.app/#webpage",
       "url": "https://loungeos.app/",
       "name": "LoungeOS | POS for Restaurants, Bars, Hotels, Shops & More",
-      "description": "POS and business management for every business that sells, on the web, Windows, Mac and Android.",
+      "description": "POS and business management for restaurants, bars, hotels, shops and supermarkets. Web, Windows, Mac and Android. Sells offline on desktop. 14-day free trial.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://loungeos.app/#website"
@@ -738,18 +753,17 @@
             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
             <polyline points="9 12 11.25 14.25 15 9" />
           </svg>
-          14-Day Free Trial &bull; No Payment Up Front &bull; Sells Offline on Windows &amp; Mac
+          Trusted by 30+ businesses &bull; 14-day free trial
         </a>
 
         <h1 class="hero-title">
-          The POS and business app for every business that sells.
+          <span class="hv-hide-c">POS and business software for restaurants, bars, hotels and shops.</span>
+          <span class="hv-only hv-c">The POS that keeps selling when the internet drops.</span>
         </h1>
 
         <p class="hero-subtitle">
-          For restaurants, bars, lounges, cafés, nightclubs, hotels, shops and supermarkets:
-          sell at the till, send orders to kitchen and bar screens, track stock and expenses,
-          and keep your accounts. In the browser or the <strong>LoungeOS</strong> apps for
-          Windows, Mac and Android, which keep selling when the internet is down.
+          Sell, track stock and expenses, and keep your accounts in one app. Web, Windows, Mac
+          and Android, and it works offline on desktop.
         </p>
 
         <div class="hero-benefits">
@@ -848,17 +862,10 @@
               <polyline points="12 5 19 12 12 19" />
             </svg>
           </a>
-          <a href="/pricing/" class="btn btn-secondary btn-lg" id="heroPricingBtn">See pricing</a>
+          <a href="https://wa.me/237689699688?text=Hello%2C%20I%20would%20like%20to%20book%20a%20free%20LoungeOS%20demo." target="_blank" rel="noopener" class="btn btn-secondary btn-lg" id="heroBookBtn" data-track="book_demo">Book a free demo</a>
         </div>
 
-        <p class="hero-subnote">
-          Plans from US$10 (6,000 FCFA) a month after the free trial.
-          <a href="/download/" id="heroDownloadLink">Download for Windows, Mac or Android</a>
-          <br />
-          Need help installing or setting up LoungeOS for your business? Message or call us on
-          <a href="https://wa.me/237689699688" target="_blank" rel="noopener" id="heroSetupHelp">WhatsApp +237 689 699 688</a>
-          (<a href="tel:+237689699688">call</a>).
-        </p>
+        <p class="hero-subnote"><a href="/download/" id="heroDownloadLink">Download for Windows, Mac or Android</a></p>
 
         <!-- hero-video:start -->
         <div class="hero-video"><a class="video-facade" href="https://www.youtube.com/watch?v=1qPBLQ_GUu8" data-yt="1qPBLQ_GUu8" data-title="Meet LoungeOS: The POS That Runs Your Whole Business" aria-label="Play the LoungeOS film (2 min 55 s)"><img src="/images/video/launch-poster.webp" srcset="/images/video/launch-poster-800.webp 800w, /images/video/launch-poster.webp 1600w" sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="900" alt="" fetchpriority="high" decoding="async" /><span class="video-play" aria-hidden="true"><span class="video-ripple"></span><span class="video-ripple"></span><span class="video-play-core"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.9-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z" fill="currentColor"/></svg></span></span><span class="video-caption" aria-hidden="true"><strong>Meet LoungeOS</strong><span>Watch the film · 2:55</span></span></a></div>
@@ -866,7 +873,7 @@
       </header>
 
       <!-- Business types: one landing page each (tiles generated by scripts/site/build.py) -->
-      <section class="ind-band" id="business-types" aria-labelledby="types-title">
+      <section class="hv-hide-b ind-band" id="business-types" aria-labelledby="types-title">
         <div class="container">
           <p class="section-label">Made for your kind of business</p>
           <h2 class="section-title" id="types-title">What kind of business do you run?</h2>
@@ -890,7 +897,7 @@
       <!-- ============================================================
      3. STORY: ONE EVENING WITH LOUNGEOS (replaces problem, ecosystem, pillars, features, gallery)
      ============================================================ -->
-      <section class="story" id="features" aria-labelledby="story-title">
+      <section class="hv-hide-b hv-hide-c story" id="features" aria-labelledby="story-title">
         <div class="container">
           <p class="section-label">A night with LoungeOS</p>
           <h2 class="section-title" id="story-title">One evening at Viona Lounge</h2>
@@ -1089,7 +1096,7 @@
      5.7. DEMO CTA
      ============================================================ -->
       <section
-        class="demo-cta-section"
+        class="demo-cta-section hv-hide-b hv-hide-c"
         id="demo"
         style="
           background: linear-gradient(135deg, var(--bg-dark), #0f172a);
@@ -1175,6 +1182,19 @@
               Download for Windows
             </a>
           </div>
+        </div>
+      </section>
+
+            <!-- Home page test: short "why" block shown in versions b and c in place of the long story -->
+      <section class="hv-only hv-b hv-c hv-why" id="why" aria-labelledby="why-title">
+        <div class="container">
+          <h2 class="section-title" id="why-title">Why businesses switch to LoungeOS</h2>
+          <div class="hv-why-grid">
+            <div class="hv-why-card"><h3>Keeps selling offline</h3><p>On Windows and Mac the till works without internet for as long as needed, and syncs when the connection is back.</p></div>
+            <div class="hv-why-card"><h3>Stops losses</h3><p>Every sale, stock movement and refund is saved with the name of the staff member who made it.</p></div>
+            <div class="hv-why-card"><h3>Cash and Mobile Money</h3><p>Take cash, MTN Mobile Money, Orange Money, card or bank transfer, and see every total at closing.</p></div>
+          </div>
+          <p class="hv-why-more"><a href="/features/" id="whyFeaturesLink">See everything LoungeOS does</a></p>
         </div>
       </section>
 
@@ -1480,24 +1500,38 @@
       <!-- ============================================================
      8.5. COUNTRIES
      ============================================================ -->
-      <section class="content-section" id="countries" aria-label="LoungeOS in your country" style="background: var(--bg-secondary); padding: 5rem 1.5rem">
+      <section class="hv-hide-b content-section" id="countries" aria-labelledby="countries-title" style="background: var(--bg-secondary); padding: 5rem 1.5rem">
         <div class="container">
-          <p class="section-label">Built in Cameroon, used across Africa</p>
-          <h2 class="section-title">Set up for your country</h2>
+          <p class="section-label">Made in Cameroon, used across Africa and beyond</p>
+          <h2 class="section-title" id="countries-title">Works in your country and for your business</h2>
           <p class="section-subtitle">
-            Your own currency and taxes, mobile money as a payment method, and
-            English or French, with a page for each market.
+            Any business that sells, in almost any country: set your own currency, taxes and payment
+            methods, including mobile money, and work in English or French.
           </p>
-          <div class="link-pills">
-            <a href="/cameroon/">Cameroon</a>
-            <a href="/fr/cameroun/">Cameroun (FR)</a>
-            <a href="/fr/cote-divoire/">Côte d'Ivoire</a>
-            <a href="/fr/senegal/">Sénégal</a>
-            <a href="/nigeria/">Nigeria</a>
-            <a href="/ghana/">Ghana</a>
-            <a href="/south-africa/">South Africa</a>
-            <a href="/africa/">All of Africa</a>
-            <a href="/fr/">Version française</a>
+          <div class="continent-grid">
+            <div class="continent-card">
+              <h3><a href="/africa/">All of Africa</a></h3>
+              <p class="link-pills">
+                <a href="/blog/pos-software-central-africa-cemac/">Central Africa</a>
+                <a href="/blog/pos-software-west-africa/">West Africa</a>
+                <a href="/blog/pos-software-east-africa/">East Africa</a>
+                <a href="/south-africa/">Southern Africa</a>
+              </p>
+              <p class="link-pills">
+                <a href="/cameroon/">Cameroon</a>
+                <a href="/nigeria/">Nigeria</a>
+                <a href="/ghana/">Ghana</a>
+                <a href="/fr/cote-divoire/" hreflang="fr">Côte d'Ivoire</a>
+                <a href="/fr/senegal/" hreflang="fr">Sénégal</a>
+                <a href="/blog/best-pos-software-kenya/">Kenya</a>
+                <a href="/south-africa/">South Africa</a>
+              </p>
+            </div>
+            <div class="continent-card">
+              <h3>Europe, the Americas and Asia</h3>
+              <p>LoungeOS runs in the browser and on Windows, Mac and Android anywhere. Pick your currency and taxes when you set up, and start selling the same day.</p>
+              <p class="link-pills"><a href="/pricing/">Prices in US dollars</a><a href="/fr/" hreflang="fr">Version française</a></p>
+            </div>
           </div>
         </div>
       </section>
@@ -1505,7 +1539,7 @@
       <!-- ============================================================
      8.6. GUIDES
      ============================================================ -->
-      <section class="related-section" id="guides" aria-label="Guides" style="background: var(--bg-primary)">
+      <section class="hv-hide-b hv-hide-c related-section" id="guides" aria-label="Guides" style="background: var(--bg-primary)">
         <p class="section-label">From the blog</p>
         <h2 class="section-title">Guides for owners and managers</h2>
         <div class="card-grid">
@@ -1834,6 +1868,6 @@
       }
     </script>
     <script defer type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-    <script defer src="/app.js?v=e3c0d9de4d"></script>
+    <script defer src="/app.js?v=8d8c9cd9fc"></script>
   </body>
 </html>

@@ -3,7 +3,7 @@ url: /fr/blog/logiciel-caisse-boulangerie-patisserie/
 type: blog
 lang: fr
 title: "Logiciel de caisse boulangerie-pâtisserie : guide pratique"
-description: "La caisse d'une boulangerie-pâtisserie : vente rapide au comptoir, production du jour et invendus, stock de farine, commandes de gâteaux avec acompte, Mobile Money."
+description: "La caisse d'une boulangerie-pâtisserie : vente rapide au comptoir, production du jour et invendus, stock de farine, gâteaux sur commande avec acompte."
 h1: "Logiciel de caisse pour boulangerie et pâtisserie"
 category: "Opérations"
 lead: "Une boulangerie fait des centaines de petits tickets avant 9 h, jette ce qui reste le soir et prend des commandes de gâteaux au téléphone entre les deux. La bonne caisse fait avancer la file du matin et vous montre où part l'argent de la farine."

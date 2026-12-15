@@ -5,7 +5,7 @@ lang: fr
 section: "Compte, données et dépannage"
 order: 4
 title: "Dépannage LoungeOS : impression, connexion, synchronisation"
-description: "Solutions aux problèmes courants de LoungeOS : reçus qui ne s'impriment pas, code PIN oublié, caisse non synchronisée, installation."
+description: "Solutions aux problèmes courants de LoungeOS : reçus qui ne s'impriment pas, code PIN oublié, caisse non synchronisée, connexion impossible et installation."
 h1: "Dépannage"
 lead: "Les problèmes que les gérants nous signalent le plus, et quoi faire. Toujours bloqué ? WhatsApp +237 689 699 688."
 card_title: "Dépannage"

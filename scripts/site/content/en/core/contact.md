@@ -3,7 +3,7 @@ url: /contact/
 type: core
 schema_type: ContactPage
 title: "Contact LoungeOS: Sales, Support & Billing"
-description: "Talk to the LoungeOS team at Sigalix about plans, demos, setup or billing. Email and phone in English and French, based in Cameroon."
+description: "Contact the LoungeOS team at Sigalix in Cameroon about plans, demos, setup or billing: contact form, email and WhatsApp +237 689 699 688, in English and French."
 h1: "Talk to the LoungeOS team"
 label: "Contact"
 lead: "Questions before you start, help with setup, or a billing question. Write or call us in English or French."

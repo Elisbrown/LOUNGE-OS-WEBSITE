@@ -3,7 +3,7 @@ url: /fr/blog/logiciel-gestion-stock-cameroun/
 type: blog
 lang: fr
 title: "Logiciel de gestion de stock au Cameroun : le guide 2026"
-description: "Choisir un logiciel de gestion de stock au Cameroun pour un bar, un restaurant ou une boutique : fonctions utiles, comptages et pertes."
+description: "Choisir un logiciel de gestion de stock au Cameroun pour un bar, un restaurant ou une boutique : fonctions utiles, unités locales, comptages et pertes."
 h1: "Logiciel de gestion de stock au Cameroun : le guide pour bars, restaurants et boutiques"
 category: "Guides d’achat"
 lead: "Les casiers qui disparaissent, le poisson jeté, la bouteille « offerte » : le stock est souvent la plus grosse fuite d'un commerce. Un bon logiciel ne compte pas à votre place, mais il dit où regarder."

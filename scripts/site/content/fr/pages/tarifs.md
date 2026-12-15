@@ -3,7 +3,7 @@ url: /fr/tarifs/
 type: core
 lang: fr
 title: "Tarifs LoungeOS : Starter, Business et Pro selon votre activité"
-description: "Starter, Business et Pro, au prix de votre type d'activité. Choisissez-le pour voir son prix en FCFA ou en dollars US. 2 mois offerts à l'année, essai de 14 jours."
+description: "Formules Starter, Business et Pro au prix de votre type d'activité, en FCFA ou en dollars US. Deux mois offerts à l'année et essai gratuit de 14 jours."
 h1: "Des tarifs simples pour tous les commerces"
 label: "Tarifs"
 lead: "Trois formules pour restaurants, bars, cafés, hôtels, boutiques et supermarchés. Chaque formule commence par un essai gratuit de 14 jours avec les fonctionnalités Business, sans paiement à l'avance. Payez à l'année et profitez de 2 mois offerts."
