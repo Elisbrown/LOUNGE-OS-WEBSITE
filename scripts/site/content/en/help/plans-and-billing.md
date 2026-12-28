@@ -49,7 +49,7 @@ Your 14-day trial starts when you finish the setup wizard. During the trial you 
 
 1. Open [account.loungeos.app](https://account.loungeos.app) and sign in with the same account.
 2. Choose the plan, monthly or yearly. Have a discount code? Type it there.
-3. Pay on Taramoney by mobile money or card. LoungeOS unlocks within a minute, and the receipt is emailed to you.
+3. Pay on our secure payment page by mobile money or card. LoungeOS unlocks within a minute, and the receipt is emailed to you.
 
 Paying early loses nothing: the new period starts when the current one ends. Customers outside Cameroon see US$ for reference and pay the FCFA amount.
 
