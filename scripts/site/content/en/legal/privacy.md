@@ -60,7 +60,7 @@ These companies process data for us, only to provide their service:
 | Cloudflare | File storage and backups (R2) |
 | Clerk | Sign-in, passwords and Continue with Google |
 | Google | Continue with Google; push notifications and crash reports in the Android app (Firebase); web analytics on this website |
-| SaaSPay (saspay.me) | Subscription payments by Mobile Money and card |
+| SasPay (saspay.me) | Subscription payments by Mobile Money and card |
 | TaraMoney | Subscription payments by Mobile Money, card and PayPal |
 | Microsoft Clarity, Usercentrics, ipapi | This website only: visit analytics, cookie consent and an approximate country for prices and language |
 

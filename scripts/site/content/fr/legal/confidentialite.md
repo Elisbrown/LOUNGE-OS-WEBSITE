@@ -60,7 +60,7 @@ Ces entreprises traitent des données pour nous, uniquement pour fournir leur se
 | Cloudflare | Stockage des fichiers et sauvegardes (R2) |
 | Clerk | Connexion, mots de passe et Continuer avec Google |
 | Google | Continuer avec Google ; notifications et rapports de plantage de l'application Android (Firebase) ; statistiques de ce site |
-| SaaSPay (saspay.me) | Paiement des abonnements par Mobile Money et carte |
+| SasPay (saspay.me) | Paiement des abonnements par Mobile Money et carte |
 | TaraMoney | Paiement des abonnements par Mobile Money, carte et PayPal |
 | Microsoft Clarity, Usercentrics, ipapi | Ce site uniquement : statistiques de visite, consentement aux cookies et pays approximatif pour les prix et la langue |
 
