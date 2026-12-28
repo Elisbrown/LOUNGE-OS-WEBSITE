@@ -50,7 +50,7 @@ Votre essai de 14 jours commence quand vous terminez l'assistant de configuratio
 
 1. Ouvrez [account.loungeos.app](https://account.loungeos.app) et connectez-vous avec le même compte.
 2. Choisissez la formule, au mois ou à l'année. Vous avez un code de réduction ? Tapez-le à cette étape.
-3. Payez sur Taramoney par mobile money ou carte. LoungeOS se débloque en moins d'une minute, et le reçu vous est envoyé par e-mail.
+3. Payez sur notre page de paiement sécurisée par mobile money ou carte. LoungeOS se débloque en moins d'une minute, et le reçu vous est envoyé par e-mail.
 
 Payer en avance ne fait rien perdre : la nouvelle période commence à la fin de la période en cours. Hors du Cameroun, le prix en US$ est indicatif et vous payez le montant en FCFA.
 
