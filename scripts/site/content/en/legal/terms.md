@@ -32,7 +32,7 @@ Your plan sets how many users and devices can use LoungeOS and which features ar
 
 ## 5. Payments, the platform fee and renewals
 
-You pay on account.loungeos.app by Mobile Money (MTN, Orange) or card, through our payment providers SaaSPay and TaraMoney. Amounts are charged in FCFA; US$ prices are shown for information. A platform fee (currently 3%) that covers payment processing may be added on top, and is always shown before you pay. Invoices and receipts are emailed to you. Nothing is charged automatically: you renew by paying for the next month or year. Questions: [billing@sigalix.com](mailto:billing@sigalix.com).
+You pay on account.loungeos.app by Mobile Money (MTN, Orange), card or PayPal, through our payment providers SaaSPay and TaraMoney. Amounts are charged in FCFA; US$ prices are shown for information. A platform fee (currently 3%) that covers payment processing may be added on top, and is always shown before you pay. Invoices and receipts are emailed to you. Nothing is charged automatically: you renew by paying for the next month or year. Questions: [billing@sigalix.com](mailto:billing@sigalix.com).
 
 ## 6. When a trial or plan ends
 

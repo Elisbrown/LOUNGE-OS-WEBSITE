@@ -32,7 +32,7 @@ Votre formule fixe le nombre d'utilisateurs et d'appareils et les fonctionnalit�
 
 ## 5. Paiements, frais de plateforme et renouvellement
 
-Vous payez sur account.loungeos.app par Mobile Money (MTN, Orange) ou carte, via nos prestataires de paiement SaaSPay et TaraMoney. Les montants sont débités en FCFA ; les prix en US$ sont indicatifs. Des frais de plateforme (actuellement 3 %) couvrant le traitement du paiement peuvent s'ajouter et sont toujours affichés avant de payer. Factures et reçus vous sont envoyés par e-mail. Rien n'est débité automatiquement : vous renouvelez en payant le mois ou l'année suivante. Questions : [billing@sigalix.com](mailto:billing@sigalix.com).
+Vous payez sur account.loungeos.app par Mobile Money (MTN, Orange), carte ou PayPal, via nos prestataires de paiement SaaSPay et TaraMoney. Les montants sont débités en FCFA ; les prix en US$ sont indicatifs. Des frais de plateforme (actuellement 3 %) couvrant le traitement du paiement peuvent s'ajouter et sont toujours affichés avant de payer. Factures et reçus vous sont envoyés par e-mail. Rien n'est débité automatiquement : vous renouvelez en payant le mois ou l'année suivante. Questions : [billing@sigalix.com](mailto:billing@sigalix.com).
 
 ## 6. À la fin d'un essai ou d'une formule
 
